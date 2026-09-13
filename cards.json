@@ -201397,6 +201397,2354 @@
                         ],
                         "code": "AVL",
                         "name": "Attack on Velmardia"
+                    },
+					{
+                        "cards": [
+                            {
+                                "abilities": [
+                                    "[Enraging] (Whenever this card attacks >>> Target J/resonator must block this turn if able and it gains \"This card can block while rested.\" until end of turn.)",
+                                    "[Reunited] \"Matelda\"\n- {Rest}: Put a [200/200] fire Knight resonator token into the field.",
+                                    "[Enter] or whenever a Knight resonator you control attacks >>> Remove target regalia you don't control from the game."
+                                ],
+                                "artist": "M ganzy",
+                                "ATK": "600",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{R}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"They appear where they are least expected, protecting the helpless, disarming violent knights.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-009",
+                                "name": "Armsmelter Militia",
+                                "race": [
+                                    "Knight"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Quickcast]",
+                                    "Copy target chant spell you don't control. You may choose new targets for the copy.",
+                                    "[Reunited] \"Fabre\"\n- You may remove five strength counters from J/rulers you control. If you do, this card deals X00 damage to that spell's controller, where X is the total cost of that spell plus the number of resonators you control."
+                                ],
+                                "artist": "touge369",
+                                "ATK": "",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{R}",
+                                "DEF": "",
+                                "divinity": 3,
+                                "flavour": "\"It's not what you know, but who you know.\" -Fabre",
+                                "fowID": "",
+                                "id": "QSK-011",
+                                "name": "Call In the Professionals!",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Chant",
+                                    "Master Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "At end of turn >>> Put the top card of your deck into your graveyard. Put a strength counter on a J/ruler you control.",
+                                    "[Anathema] (This card has the following text in all zones as long as you control cards in your graveyard with four different card types.)\n- {Rest}: Recover a Dragonoid J/ruler. Put a card named \"The Master Key\" from your hand or graveyard into the field."
+                                ],
+                                "artist": "noki",
+                                "ATK": "300",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{1}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"My mother's illness is incurable. Take the key and leave.\" \"What?\" \"LEAVE, I'VE SAID!\" \"You are a good guy. Blinded by pride, but a good guy, after all. Thanks, Threvn.\" \"...\" -Threvn and Siphone",
+                                "fowID": "",
+                                "id": "QSK-012",
+                                "name": "Dragonoid Doctor",
+                                "race": [
+                                    "Doctor",
+                                    "Dragonoid"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Divinity] (6)",
+                                    "You cannot play wind spells or abilities from wind sources.",
+                                    "This card cannot have more than strength counters on it.",
+                                    "At the beginning of the game or at end of turn >>> Put two strength counters on this card.",
+                                    "[Judgment] {R}{R}{1}"
+                                ],
+                                "artist": "SO",
+                                "ATK": "",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"My children are a bunch of useless kids. And yet, my loyalty is to them.\"",
+                                "fowID": "",
+                                "id": "QSK-013",
+                                "name": "Elitist Dragonoid Matriarch, Fabre",
+                                "race": [
+                                    "Dragonoid",
+                                    "Subjugator"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Divinity] (6)",
+                                    "[Blood Trail]",
+                                    "[Aegis]",
+                                    "[Enter] >>> Put ten strength counts on this card. Put the top six cards of your deck into your graveyard.",
+                                    "[Anathema]\n- {R}, remove four strength counters from this card: This card deals 400 damage to target player or resonator.\n- {R}, remove four strength counters from this card: Non-fire resonators gain \"This card cannot block.\" until end of turn."
+                                ],
+                                "artist": "SO",
+                                "ATK": "1000",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "",
+                                "DEF": "1000",
+                                "divinity": "",
+                                "flavour": "\"If anything happens in Sylthmir, I am aware of it. And if I am aware of it, in one way or another, it belongs to me.\"",
+                                "fowID": "",
+                                "id": "QSK-013J",
+                                "name": "Fabre, Vile Eminence of the Alleys",
+                                "race": [
+                                    "Dragonoid",
+                                    "Subjugator"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "J-Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Enter] >>> Gain control of target resonator you don't control and up to one target entity you don't control with [Bestow] until end of turn. If you do, recover them, and all target resonators gain [Swiftness] until end of turn.",
+                                    "[Solo Mode]",
+                                    "Whenever a source you control deals 600 damage to another player >>> You may remove four strength counters from J/rulers you control. If you do, draw a card."
+                                ],
+                                "artist": "Nagi-nyan",
+                                "ATK": "",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{1}",
+                                "DEF": "",
+                                "divinity": 6,
+                                "flavour": "\"Everyone has a price.\" -Fabre",
+                                "fowID": "",
+                                "id": "QSK-014",
+                                "name": "Glyph of Irresistible Bribery",
+                                "race": [
+                                    "Glyph"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Addition",
+                                    "Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Quickcast]",
+                                    "As an additional cost to play this card, remove X strength counters from J/rulers you control.",
+                                    "This card deals X00 damage to target J/resonator."
+                                ],
+                                "artist": "AKI",
+                                "ATK": "",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"I've always known that Yomidgard's fire runs through the veins of every dragonoid.\" -Fabre",
+                                "fowID": "",
+                                "id": "QSK-015",
+                                "name": "Hell Flame",
+                                "race": [
+                                    "Battle Arts"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "You pay {1} less to play this card for each strength counter on J/rulers you control.",
+                                    "{Rest}, remove two strength counters from J/rulers you control: Put two [+100/+100] counters on target resonator.",
+                                    "[Anathema]\n- Dragonoid or Minion resonator cards you control gain [Blood Trail], [First Strike], and [Aegis] in all zones."
+                                ],
+                                "artist": "Misa Tsutsui",
+                                "ATK": "",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{9}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"It confers a sense of resoluteness, similar to that of being a hero. It's a shame that it's only coveted by those who least deserve it.\" -Fabre",
+                                "fowID": "",
+                                "id": "QSK-016",
+                                "name": "Hero's Bracelet",
+                                "race": [
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Players gain \"If you are not the turn player, as an additional cost to play wind spells with [Quickcast], pay {2}.\".",
+                                    "Whenever this spell is targeted by a wind spell or ability you don't control >>> Cancel that spell unless its controller pays {2}.",
+                                    "[Solo Mode]",
+                                    "[Quickcast]",
+                                    "[Aegis]",
+                                    "{Rest}, {R} or remove two strength counters from J/rulers you control: Return this card to its owner's hand."
+                                ],
+                                "artist": "SAGAWA ASUKA",
+                                "ATK": "",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{R}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Pay your debts, or someone you love will pay them for you, tripled, and in blood.\" -Fabre",
+                                "fowID": "",
+                                "id": "QSK-017",
+                                "name": "Involuntary Bloody Tithe",
+                                "race": [
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Addition"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "You may remove two strength counters from J/rulers you control rather than pay {1} up to X times to play this card. If you do and X is 1 or more, this card cannot be canceled.",
+                                    "{Rest} or {R}{R}, discard two cards: Draw a card.",
+                                    "[Anathema]\n- At end of turn >>> This card deals X00 damage multiplied by two to each other player. If you are the turn player, draw X cards."
+                                ],
+                                "artist": "IWAO",
+                                "ATK": "600",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{R}{X}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"He's my dear Nameless One. The one I trust when I want something done well but I don't want to do it myself.\" -Fabre",
+                                "fowID": "",
+                                "id": "QSK-018",
+                                "name": "Mr. Nameless, Covetous Troublemaker",
+                                "race": [
+                                    "Dragonoid",
+                                    "Minion"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Bloodlust]",
+                                    "[Enter] >>> This card deals 300 damage to each other resonator.",
+                                    "[Anathema]\n- Whenever this card's [Enter] ability destroys one or more resonators >>> Trigger this card's [Enter] abilities. You may remove two strength counters from J/rulers you control. If you do, put target card from your graveyard into your hand."
+                                ],
+                                "artist": "yuhki lily",
+                                "ATK": "600",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{R}",
+                                "DEF": "500",
+                                "divinity": "",
+                                "flavour": "\"This city is controlled with crazed minions, much money, and a bad reputation. I have plenty of those.\" -Fabre",
+                                "fowID": "",
+                                "id": "QSK-019",
+                                "name": "Skraz, Fabre's Whiptail Executioner",
+                                "race": [
+                                    "Dragonoid",
+                                    "Minion"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "This card or Key spells you control cannot be canceled.",
+                                    "{Rest} or {R}: Remove the top X cards of your deck from the game, where X is the number of Key cards you control in public zones. They gain \"You may play this card from your removed area.\" as long as they are in your removed area."
+                                ],
+                                "artist": "M ganzy",
+                                "ATK": "",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{R}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"With this key I've accessed wherever I wanted, whenever I wanted. Why should I give it to you. What do you have that interests me?\" -Fabre",
+                                "fowID": "",
+                                "id": "QSK-020",
+                                "name": "The Master Key",
+                                "race": [
+                                    "Arcane Item",
+                                    "Key"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Blood Trail]",
+                                    "[Belligerence]",
+                                    "[First Strike]",
+                                    "Remove four strength counters from J/rulers you control: Put X [+X00/+X00] counters on this card, where X is the number of card types among cards in all graveyards.",
+                                    "[Anathema]\n- Whenever this card attacks >>> Each player that controls more magic stones than any other player or that is tied as the player that controls more magic stones banishes to magic stones."
+                                ],
+                                "artist": "yuuiguchi",
+                                "ATK": "500",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{R}{1}",
+                                "DEF": "500",
+                                "divinity": "",
+                                "flavour": "\"I captured her in the fields of thorns created by Moloch. It's fun to watch her feed. And she's omnivorous.\" -Fabre",
+                                "fowID": "",
+                                "id": "QSK-021",
+                                "name": "Thornspine Wurm",
+                                "race": [
+                                    "Demon",
+                                    "Wurm"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Choose up to two;\n- Put a card named \"The Road to the Princess of Love\" or \"The Mirage Key\" from your hand or graveyard into the field.\n- Put X [200/200] water Doll resonator tokens with \"[Demise] >>> You lose 400 life.\" into the field under each player's control.\n- Search your deck for a warden card with \"Morgana\" in its name and put it into your ruler area, then shuffle your deck. If you do, put X willpower counters on it."
+                                ],
+                                "artist": "Muraichi Suzume",
+                                "ATK": "",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{U}{X}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"As Overlord, I welcome anyone who wants to join my cause. Join me, Nero! Let's depose Gill Lapis and take over everything!\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-024",
+                                "name": "Close Ranks, Puppet Dolls!",
+                                "race": [
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Rise] (Whenever this card attacks >>> Foresee 1. Reveal the top card of your deck. If it is a water card or if it has [Rise], put two [+100/+100] counters on this card.)",
+                                    "[Enter] >>> Target resonator gains [+X00/+X00] until end of turn, where X is the number of Doll entities you control.",
+                                    "Banish this card: Produce {U} or {2}. Spend this will only to play cards with X in their cost."
+                                ],
+                                "artist": "Miko Yamazaki",
+                                "ATK": "500",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{1}",
+                                "DEF": "500",
+                                "divinity": "",
+                                "flavour": "\"My dear audience, my time in Yomidgard has been more exciting thanks to you.\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-025",
+                                "name": "Doll Audience",
+                                "race": [
+                                    "Doll"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Doll cards you control gain [Quickcast] in all zones.",
+                                    "You pay {1} less to play the first water spell with {X} in its cost you play this turn for each Doll entity you control.",
+                                    "[Judgment] {U}{1}",
+                                    "[Solo Mode]",
+                                    "[Divinity] (8)",
+                                    "At the end of your turn >>> If you control an entity with \"Gleipnir\" in its name, draw a card."
+                                ],
+                                "artist": "ishishou",
+                                "ATK": "",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"My faithful will not abandon me, no matter how much I lie to them.\"",
+                                "fowID": "",
+                                "id": "QSK-026",
+                                "name": "False Goddess of Yomidgard, Valentina",
+                                "race": [
+                                    "Conqueror",
+                                    "Warlock"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Divinity] (8)",
+                                    "[Rise]",
+                                    "[Imperishable]",
+                                    "[Vileborn] (5)",
+                                    "Doll cards you control gain [Quickcast] in all zones.",
+                                    "[Enter] >>> Gain control of each entity you own but don't control. Up to six target Doll entities become [1000/1000] resonators until end of game. They are still their original type.",
+                                    "{Rest} or {U}{U}: Target two non-magic stone, non-J-ruler entities. If they share a type, swap the control of those entities. You may put this card into your ruler area with its ruler side face up."
+                                ],
+                                "artist": "ishishou",
+                                "ATK": "700",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "",
+                                "DEF": "1100",
+                                "divinity": "",
+                                "flavour": "\"Dance for me, puppets! Dance until you die!\"",
+                                "fowID": "",
+                                "id": "QSK-026J",
+                                "name": "Valentina, Overlord of Yomidgard",
+                                "race": [
+                                    "Conqueror",
+                                    "Overlord",
+                                    "Warlock"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "J-Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Valentina\"\n- Whenever another player plays a [Demise] ability of a Doll entity you own >>> That player copies that ability.",
+                                    "{Rest} or {U}, discard a Doll card: Put target Doll card from your graveyard into your hand. Foresee 1.",
+                                    "{1}: Produce {U} or {B}."
+                                ],
+                                "artist": "sasaki kounosuke",
+                                "ATK": "",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{1}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Love, the soft rope that binds everyone's neck, tightening the more you try to break free.\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-027",
+                                "name": "Gleipnir, Bleeding Knot",
+                                "race": [
+                                    "Doll"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Enter] >>> If you are not the turn player, search your deck for a Doll resonator card and put it into the field, then shuffle your deck.",
+                                    "{Rest} or {2}: Put a water Doll regalia token with \"[Demise] >>> You lose 400 life.\" into the field under target player's control.",
+                                    "{Rest} or {U}: Destroy target Doll entity. If you do, draw a card."
+                                ],
+                                "artist": "Kusanagi Tyouen",
+                                "ATK": "400",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{1}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"When I need a skilled hand, I make it.\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-028",
+                                "name": "Hexed-Doll Maker",
+                                "race": [
+                                    "Doll",
+                                    "Human"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "[Rise]",
+                                    "Resonators must attack this card if able.",
+                                    "[Reunited] \"Valentina\"\n- Whenever a resonator you don't control attacks >>> Copy that resonator, except that the copy's DEF is 100 and it has \"This card must block if able.\". This ability triggers only once per turn.",
+                                    "[Demise] >>> Draw a card."
+                                ],
+                                "artist": "Kamijo Roro",
+                                "ATK": "0",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{U}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"I know you, demon that dwells in my mirror. But what I desire most is something you cannot offer me.\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-030",
+                                "name": "Laplacia, Demon-Doll in the Mirror",
+                                "race": [
+                                    "Demon",
+                                    "Doll"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Rise] (Whenever this card attacks >>> Foresee 1. Reveal the top card of your deck. If it is a water card or if it has [Rise], put two [+100/+100] counters on this card.)",
+                                    "[Enter] >>> Put a water Doll regalia token with \"[Demise] >>> You lose 400 life.\" into the field. If you do and you played this card, swap the control of target resonator your opponent controls and that regalia token."
+                                ],
+                                "artist": "Nanami Lusia",
+                                "ATK": "600",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{U}{1}",
+                                "DEF": "700",
+                                "divinity": "",
+                                "flavour": "\"My best creations: humans turned into puppets. Beautiful, isn't it? I don't expect you to understand art.\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-032",
+                                "name": "Puppet Soldier",
+                                "race": [
+                                    "Doll",
+                                    "Knight"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Rise]",
+                                    "[Eternal]",
+                                    "[Enter] >>> Target player gains control of this card.",
+                                    "Whenever damage is dealt to this card >>> It deals that much damage to you.",
+                                    "At end of turn >>> Rest this card.",
+                                    "{Rest}, {U}{U}: Trigger this card's [Enter] abilities."
+                                ],
+                                "artist": "Nekobayashi",
+                                "ATK": "300",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{1}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"Everyone sees us for what we appear to be. The more ragged we get, the easiest it is to harm others.\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-033",
+                                "name": "Ragged Doll",
+                                "race": [
+                                    "Doll"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "[Eternal]",
+                                    "[Aegis]",
+                                    "Whenever another player plays a spell or ability with a single target that targets an entity you control >>> Change the target of that spell or ability.",
+                                    "{Rest} or {U}{U}: Gain control of target resonator with total cost X+1 of less as long as this card is in the field, where X is the number of Key entities you control."
+                                ],
+                                "artist": "jitari",
+                                "ATK": "",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{U}{1}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Are we going to let her go?\" \"Yes. Her lie will unravel on its own now that she lost the key.\" \"She replaced Goddess Velmar!\" \"Hutriel, Nero is right on this. We must forgive.\" \"That's... heretic...!\" -Sol, Nero, and Hutriel",
+                                "fowID": "",
+                                "id": "QSK-034",
+                                "name": "The Mirage Key",
+                                "race": [
+                                    "Arcane Item",
+                                    "Key"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Choose up to X+1 J/resonators. Their controller expels them. Put a water doll regalia token with \"[Demise] >>> You lose 400 life.\" into the field under the control of each other player for each J/resonator they expelled this way.",
+                                    "[Solo Mode]",
+                                    "[Reunited] \"Valentina\"\n- If X is 7 or more, destroy each Doll entity you don't control."
+                                ],
+                                "artist": "sasaki kounosuke",
+                                "ATK": "",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{U}{X}",
+                                "DEF": "",
+                                "divinity": 2,
+                                "flavour": "\"People of Yomidgard! My puppets! Protect your Goddess!\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-035",
+                                "name": "The Overlord's Baptism",
+                                "race": [
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Chant",
+                                    "Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Untouchable]",
+                                    "[Reunited] \"Valentina\"\n- {U}, reveal this card from your hand: Put a [200/200] water Doll resonator token with \"[Demise] >>> You lose 400 life.\" into the field under each player's control.",
+                                    "Target two additions, regalia, or resonators with total cost X+2 or less. If they share a type, swap the control of those entities."
+                                ],
+                                "artist": "K2 Shoukai",
+                                "ATK": "",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{U}{X}",
+                                "DEF": "",
+                                "divinity": 3,
+                                "flavour": "\"A story of worshipping, deceit, terror, and, obviously, unexpected betrayals. It will be a great book to add to Scheherazade's private collection, when we finally find it. And we will.\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-036",
+                                "name": "The Tale of the False Goddess",
+                                "race": [
+                                    "Story"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Chant",
+                                    "Master Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Entities with total cost 1 or less entering the field under your opponent's control don't cause their own [Enter] abilities to trigger.",
+                                    "[Reunited] \"Matelda\"\n- [Demise] (When this card is put into a graveyard from the field.) >>> At end of turn >>> Put this card from a graveyard into the field under its owner's control."
+                                ],
+                                "artist": "Tsukumi",
+                                "ATK": "300",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{U}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"Sometimes I forget how being on the front lines, alongside my people, makes me feel alive.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-037",
+                                "name": "Unyielding Vanguard",
+                                "race": [
+                                    "Knight"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Magic stones you control become [800/800] wind Elemental resonators with [Eternal] until end of turn. They are still magic stones.",
+                                    "[Anathema] (This card has the following text in all zones as long as you control cards in your graveyard with four different card types.)\n- Recover each magic stone you control."
+                                ],
+                                "artist": "KONNO Takashi",
+                                "ATK": "",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{G}{2}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"My father entrusted me with finding and protecting the World Tree, but it is not in this dimension. Please, take me with you on your journey.\" -Xander",
+                                "fowID": "",
+                                "id": "QSK-038",
+                                "name": "Awakening of Outland's Forest",
+                                "race": [
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "You pay {X} less to play this card, where X is the number of different names among magic stones you don't control.",
+                                    "Choose one. If you control a J-ruler with \"Xander\" in its name, choose two instead;\n- Draw three cards. If you do, discard a card.\n- Search your deck for a resonator card with total cost X or less and put it into the field, then shuffle your deck."
+                                ],
+                                "artist": "KONNO Takashi",
+                                "ATK": "",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{3}",
+                                "DEF": "",
+                                "divinity": 4,
+                                "flavour": "\"Yomidgard has forgotten the people of Outland, but the people of Outland have not forgotten Yomidgard.\" -Xander",
+                                "fowID": "",
+                                "id": "QSK-039",
+                                "name": "Blues of a Forgotten Land",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Chant",
+                                    "Master Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "This spell or entity cannot be targeted by water spells or abilities.",
+                                    "When another player plays an automatic of a resonator >>> You may expel this card. If you do, replace the effect text of that ability with \"Expel this card.\".",
+                                    "<Encore> At the beginning of your main phase >>> Banish this card unless you pay {G} for each time you have played an <Encore> ability of this card this game."
+                                ],
+                                "artist": "Seichi Naruse",
+                                "ATK": "",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}",
+                                "DEF": "",
+                                "divinity": 8,
+                                "flavour": "\"Everything carries a melody, even if we cannot hear it. It is nature's music that protects us from all harm.\" -Xander",
+                                "fowID": "",
+                                "id": "QSK-041",
+                                "name": "Glyph of Eternal Sonata",
+                                "race": [
+                                    "Glyph"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Addition",
+                                    "Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Belligerence]",
+                                    "[Enter] >>> Destroy target addition you don't control.",
+                                    "Whenever another resonator enters the field >>> If it has or shares the highest ATK from among all resonators, draw a card."
+                                ],
+                                "artist": "gozz",
+                                "ATK": "400",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{G}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"There are still those who remember the great homeland of Outland. But I don't consider myself their prince.\" -Xander",
+                                "fowID": "",
+                                "id": "QSK-043",
+                                "name": "Magician of Outland",
+                                "race": [
+                                    "Human",
+                                    "Warlock"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Quickcast]",
+                                    "[Remnant]",
+                                    "Play this card only during a battle phase, after attackers have been declared, and before blockers have been declared.",
+                                    "Choose a player other than the turn player, a non-attacking rested resonator controlled by a player other than the turn player, or a warden. If you do, the chosen player, resonator, or warden becomes the attacked object during this attack."
+                                ],
+                                "artist": "BANAMONS*",
+                                "ATK": "",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{G}{1}",
+                                "DEF": "",
+                                "divinity": 1,
+                                "flavour": "\"Trust no one. Anyone can be an enemy.\" \"Why should we trust you, then?\" \"Don't. I wouldn't.\" -Xander and Nero",
+                                "fowID": "",
+                                "id": "QSK-044",
+                                "name": "Melody of the Furious Pursuit",
+                                "race": [
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Chant",
+                                    "Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Aegis]",
+                                    "At the beginning of the turn >>> If you are not the turn player and you control a J-ruler with \"Xander\" in its name, recover this card and put a [+100/+100] counter on it.",
+                                    "{Rest}: Produce {G} or one will of any attribute shared with a J/ruler or warden you control. Play this ability only once per turn."
+                                ],
+                                "artist": "KONNO Takashi",
+                                "ATK": "100",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"I may be no warlock, but my music calls nature to fight for me.\" -Xander",
+                                "fowID": "",
+                                "id": "QSK-045",
+                                "name": "Muse, Celestial of Music",
+                                "race": [
+                                    "Elemental",
+                                    "Spirit"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Enter] >>> Search your deck for an addition card, a chant card, and a warden card, reveal them and put them into your hand, then shuffle your deck.",
+                                    "At the beginning of your main phase >>> Produce {G}.",
+                                    "[Solo Mode]",
+                                    "Resonators you control gain [+300/0], [Enraging] (Whenever this card attacks >>> Target J/resonator must block this turn if able and it gains \"This card can block while rested.\" until end of turn.) and \"At end of turn >>> Recover this card.\"."
+                                ],
+                                "artist": "SAGAWA ASUKA",
+                                "ATK": "",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{2}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Feel free to take anything that might be useful.\" -Xander",
+                                "fowID": "",
+                                "id": "QSK-046",
+                                "name": "Outland's Treasure Room",
+                                "race": [
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Addition"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Overgrowth]",
+                                    "Counters on non-Fungus entities become [-100/-100] counters.",
+                                    "[Reunited] \"Eternal Pact with Belphegor\"\n- You may play Fungus resonator cards from your graveyard.\n- {Rest}, {G}: Put the top X cards of your deck into your graveyard."
+                                ],
+                                "artist": "Nanami Lusia",
+                                "ATK": "400",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{G}{X}",
+                                "DEF": "500",
+                                "divinity": "",
+                                "flavour": "\"It is impossible to contain putrefaction. It is a process more of life, but, maybe, less glamorous.\" -Belphegor",
+                                "fowID": "",
+                                "id": "QSK-047",
+                                "name": "Rootcoil Strangler of Belphegor",
+                                "race": [
+                                    "Demon",
+                                    "Dryad",
+                                    "Fungus"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "[Aegis]",
+                                    "At the end of your turn >>> Reveal cards from the top of your deck until you reveal a resonator card and a wind warden card. Put that resonator card into the field and that warden card into your ruler area, then put the rest on the bottom of your deck in any order."
+                                ],
+                                "artist": "Haruki Komai",
+                                "ATK": "",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{G}{G}{1}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"This key? Is this what you're searching for?\" \"Yes.\" \"I don't even remember what it opens.\" \"Because its power goes beyond the door it was made for.\" \"Then it's yours... provided you keep your word.\" -Xander and Nero",
+                                "fowID": "",
+                                "id": "QSK-048",
+                                "name": "The Melodic Key",
+                                "race": [
+                                    "Arcane Item",
+                                    "Key"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "+1: Put a [+100/+100] counter on target mono-attribute resonator you control, then double the number of [+100/+100] counters on that resonator.",
+                                    "0: You gain 500 life. You gain \"Whenever a warden card is put into your ruler area >>> Put a willpower counter on it.\" until end of game.",
+                                    "-3: You gain \"Resonators you control cannot attack.\" until end of turn. Perform the following effect two times - Recover a magic stone or resonator. All produced wills cease to exist.",
+                                    "[Judgment] {G}. Play this judgment process only if there are five willpower counters on this card."
+                                ],
+                                "artist": "KONNO Takashi",
+                                "ATK": "",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{G}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "",
+                                "fowID": "",
+                                "id": "QSK-049",
+                                "name": "The World Tree's Guardian",
+                                "race": [
+                                    "Human",
+                                    "Prince"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Paradoxical",
+                                    "Warden"
+                                ],
+                                "willpower": 5,
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "+1: Draw a card. This card deals damage equal to its ATK to up to one target J/resonator you don't control. Put this card into your ruler area with its warden side face up.",
+                                    "-4: If you control three magic stones, reveal cards from the top of your deck until you reveal a wind resonator card with total cost 3, 4, or 5 and put it into the field, then shuffle.",
+                                    "[Enraging] [Pierce] [Aegis]",
+                                    "You may play willpower abilities of this card any time you could play a card with [Quickcast]."
+                                ],
+                                "artist": "KONNO Takashi",
+                                "ATK": "1000",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "",
+                                "DEF": "1000",
+                                "divinity": "",
+                                "flavour": "",
+                                "fowID": "",
+                                "id": "QSK-049J",
+                                "name": "Xander, Last Survivor of Outland",
+                                "race": [
+                                    "Human",
+                                    "Prince"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Paradoxical",
+                                    "J-Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Harmony] (Whenever a player plays a light spell, a water spell, or a wind spell >>> Put a [+100/+100] counter on this card.)",
+                                    "{Rest}, {G}, banish this card: Your life becomes this card's DEF.",
+                                    "{G}, reveal this card from your hand and keep it revealed until end of turn: Reveal the top card of your deck. If it is a resonator or warden card, put it into your hand. Otherwise, put it on the bottom of your deck."
+                                ],
+                                "artist": "gozz",
+                                "ATK": "0",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{1}",
+                                "DEF": "1000",
+                                "divinity": "",
+                                "flavour": "\"The World Tree calls them, as it calls me, across dimensions.\" -Xander",
+                                "fowID": "",
+                                "id": "QSK-051",
+                                "name": "World Tree Protector",
+                                "race": [
+                                    "Elemental",
+                                    "Spirit"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "You can target entities with [Aegis] or [Barrier] with spells or abilities you control.",
+                                    "[Anathema] (This card has the following text in all zones as long as you control cards in your graveyard with four different card types.)\n- Whenever a J/resonator attacks you or a warden you control >>> Reveal the top card of your magic stone deck. If that card has the wind magic stone type, remove that J/resonator from battle, then shuffle your magic stone deck. This ability triggers only twice per turn."
+                                ],
+                                "artist": "Takumi Sugikawa",
+                                "ATK": "",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{G}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"As long as the music travels with me, Outland still exists.\" -Xander",
+                                "fowID": "",
+                                "id": "QSK-052",
+                                "name": "Yggnout, Flute of the Green Branch",
+                                "race": [
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Mono-attribute darkness rune spells you control cannot be canceled.",
+                                    "[Resonance] Darkness Magic Stone >>> Put a [100/100] darkness Rat resonator token into the field rested.",
+                                    "Whenever a [100/100] Rat resonator is destroyed >>> Put a [200/200] darkness Rat resonator token into the field rested. This ability triggers only once per turn.",
+                                    "{Rest}, discard a Key or Rat card: Draw a card.",
+                                    "[Judgment] {B}{B}{1}"
+                                ],
+                                "artist": "ComamitsuZaki",
+                                "ATK": "",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"The Goddess Velmar is a deception! There is only one goddess!\"",
+                                "fowID": "",
+                                "id": "QSK-053",
+                                "name": "Apostate Heretic, Saint Eclair",
+                                "race": [
+                                    "Knight",
+                                    "Saint"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Terrifying]",
+                                    "[Imperishable]",
+                                    "Mono-attribute rune spells you control cannot be canceled.",
+                                    "{Rest}, discard a Key or Rat card: Draw two cards. Put target Rat resonator card from your graveyard into the field.",
+                                    "[Solo Mode]",
+                                    "[Resonance] Darkness Magic Stone >>> Put two [100/100] darkness Rat resonator token into the field.",
+                                    "Whenever a [100/100] Rat resonator is destroyed >>> Put a [200/200] darkness Rat resonator token into the field."
+                                ],
+                                "artist": "ComamitsuZaki",
+                                "ATK": "1100",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "",
+                                "DEF": "900",
+                                "divinity": "",
+                                "flavour": "\"My goddess lives here, in the darkness.\"",
+                                "fowID": "",
+                                "id": "QSK-053J",
+                                "name": "Saint Eclair, Acolyte of the Rat Goddess",
+                                "race": [
+                                    "Angel",
+                                    "Punisher",
+                                    "Saint"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "J-Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Enter] >>> Each other player discards a card.",
+                                    "{Rest}, {B}, banish a Rat resonator without \u00abMythic\u00bb: Draw X cards, where X is the ATK of that resonator divided by 100.",
+                                    "Rest a J/ruler you control: Recover this card.",
+                                    "[Solo Mode]",
+                                    "[Demise] >>> If this card dealt battle damage this turn, put it from your graveyard into the field rested."
+                                ],
+                                "artist": "gozz",
+                                "ATK": "500",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{B}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"It's unpleasant to see one rat eat another. But it's also a twisted gesture of love.\" -Saint Eclair",
+                                "fowID": "",
+                                "id": "QSK-055",
+                                "name": "Cannibal Vermin",
+                                "race": [
+                                    "Rat"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Enter] or [Demise] (When this card is put into a graveyard from the field.) >>> Target player reveals X cards from their hand, where X is the number of Knight resonators you control. Choose a card from among them and they discard the chosen card.",
+                                    "Rest a J/ruler you control: Remove target card in a graveyard from the game."
+                                ],
+                                "artist": "Nakaba Higurashi",
+                                "ATK": "500",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{B}",
+                                "DEF": "500",
+                                "divinity": "",
+                                "flavour": "\"There are writings I am not allowed to read, and places I am not allowed to enter. I hate those laws.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-056",
+                                "name": "Censor of the Holy See",
+                                "race": [
+                                    "Knight"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "[Incarnation] (Non-\u00abMythic\u00bb Rat resonator)",
+                                    "Rat resonators gain \"[Demise] (When this card is put into a graveyard from the field.) >>> Each player who doesn't control an entity named \"Crown of the Rat King\" loses 100 life.\".",
+                                    "[Reunited] \"Saint Eclair\"\n- You may play this card from your graveyard."
+                                ],
+                                "artist": "Nagi-nyan",
+                                "ATK": "",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{B}{B}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"The crown allows its wearer to speak and control the rats.\" -Saint Eclair",
+                                "fowID": "",
+                                "id": "QSK-057",
+                                "name": "Crown of the Rat King",
+                                "race": [
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "[Blood Trail]",
+                                    "[Vileborn] (8)",
+                                    "You pay {B} or {1} less to play this card from your hand or graveyard for each Rat card you control in public zones.",
+                                    "[Demise] >>> Put up to three target Rat cards without \u00abMythic\u00bb from your graveyard into the field. Expel this card.",
+                                    "At end of turn >>> Trigger the [Enter] abilities of up to one target Rat resonator. Put a [200/200] darkness Rat resonator token into the field rested."
+                                ],
+                                "artist": "Kotakan",
+                                "ATK": "800",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{B}{B}{B}{4}",
+                                "DEF": "800",
+                                "divinity": "",
+                                "flavour": "\"Nature is sometimes abstract and hideous. But there is beauty in the chaos that a rat king represents.\" -Saint Eclair",
+                                "fowID": "",
+                                "id": "QSK-058",
+                                "name": "Dirsep, the Rat King",
+                                "race": [
+                                    "King",
+                                    "Nightmare",
+                                    "Rat"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Rat resonator cards you control gain [Blood Trail] and [Bane] in all zones.",
+                                    "[Enter] >>> You may destroy an addition, or regalia, or resonator you control. If you do, each other player destroys two entities they control that share a type with the entity destroyed this way."
+                                ],
+                                "artist": "Nanami Lusia",
+                                "ATK": "700",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{B}{B}",
+                                "DEF": "700",
+                                "divinity": "",
+                                "flavour": "\"In Yomidgard, even a scratch can spell death. Rats can transmit all kinds of diseases, but the worst disease of all is faith: it spreads like a plague in the minds of the weak.\" -Saint Eclair",
+                                "fowID": "",
+                                "id": "QSK-059",
+                                "name": "Diseased Rat",
+                                "race": [
+                                    "Rat"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Enter] >>> Target resonator gains [-500/500] until end of turn.",
+                                    "Whenever you play an activate ability of this card >>> Banish it.",
+                                    "[Anathema] (This card has the following text in all zones as long as you control cards in your graveyard with four different card types.)\n- Pay 400 life, banish a Rat resonator: Draw a card."
+                                ],
+                                "artist": "Nanami Lusia",
+                                "ATK": "",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{1}",
+                                "DEF": "",
+                                "divinity": 6,
+                                "flavour": "\"For every rat that dies, ten more appear. The Goddess provides me with an unlimited source of resources!\" -Saint Eclair",
+                                "fowID": "",
+                                "id": "QSK-060",
+                                "name": "Glyph of Endless Rats",
+                                "race": [
+                                    "Glyph"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Addition",
+                                    "Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Rise] (Whenever this card attacks >>> Foresee 1. Reveal the top card of your deck. If it is a darkness card or if it has [Rise], put two [+100/+100] counters on this card.)",
+                                    "<Overlook> Players must choose targets other than entities with an <Overlook> ability with spells or abilities, if able.",
+                                    "Automatic abilities of resonators you don't control don't trigger."
+                                ],
+                                "artist": "Sakai Yuuki",
+                                "ATK": "400",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{1}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"That is the fate of all the knights Eclair deceived: now they are shadows of their former selves.\" -Lionel",
+                                "fowID": "",
+                                "id": "QSK-061",
+                                "name": "Knight's Shade",
+                                "race": [
+                                    "Knight",
+                                    "Shade"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Reveal the top five cards of your deck. If you control a J/ruler with \"Saint Eclair\" in its name, put each Rat card from among them into your hand. Put a darkness card from among them into your hand, then shuffle your deck.",
+                                    "[Solo Mode]",
+                                    "[Reunited] \"Saint Eclair\"\n- Put a Rat resonator card without \u00abMythic\u00bb or a card named \"The Murine Key\" from your graveyard into the field."
+                                ],
+                                "artist": "Mayo",
+                                "ATK": "",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}",
+                                "DEF": "",
+                                "divinity": 2,
+                                "flavour": "\"I deserve love.\" -Saint Eclair",
+                                "fowID": "",
+                                "id": "QSK-062",
+                                "name": "Love, From the Other Side",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Chant",
+                                    "Master Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "You may have any number of copies of this card in your deck.",
+                                    "[Reunited] \"Saint Eclair\"\n- {B}, reveal this card from your hand and keep it revealed until end of turn: Destroy target non-magic stone light entity.",
+                                    "[Enter] >>> Put X [+100/+100] counters on this card, where X is the number of Rat resonator cards you control in public zones.",
+                                    "Rest a J/ruler you control: Search your deck for two Rat resonator cards and put them into your graveyard, then shuffle your deck."
+                                ],
+                                "artist": "Haruki Komai",
+                                "ATK": "200",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{1}",
+                                "DEF": "200",
+                                "divinity": "",
+                                "flavour": "\"One rat is followed by a hundred more. And all of them, every single one, hate all false goddesses.\" -Saint Eclair",
+                                "fowID": "",
+                                "id": "QSK-064",
+                                "name": "Rat Infestation",
+                                "race": [
+                                    "Nightmare",
+                                    "Rat"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Remnant]",
+                                    "You pay {2} more to play this card from a graveyard.",
+                                    "[Reunited] \"Saint Eclair\"\n- You may pay 200 life rather than pay {1} up to X times to play this card. You cannot pay more than 2000 life this way.",
+                                    "Target J/resonator gains [+X00/0] and [Terrifying] until end of turn."
+                                ],
+                                "artist": "Yuko Nagasaki",
+                                "ATK": "",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{B}{X}",
+                                "DEF": "",
+                                "divinity": 3,
+                                "flavour": "\"Your words are poison!\" \"We will feed on your bodies!\" \"Really? Let me show you how!\" -Lionel, Eclair, and Larinca",
+                                "fowID": "",
+                                "id": "QSK-066",
+                                "name": "Terrifying Aura",
+                                "race": [
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Chant",
+                                    "Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "{Rest}, {B}: Destroy target resonator. If you do, put X+1 [100/100] darkness Rat resonator tokens into the field, where X is the total cost of the chosen target.",
+                                    "[Anathema] (This card has the following text in all zones as long as you control cards in your graveyard with four different card types.)\n- Rat resonators you control gain [+200/+200]."
+                                ],
+                                "artist": "sasaki kounosuke",
+                                "ATK": "",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{B}{4}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Was it not me, but... the key... who was speaking? Of, for Velmar's sake... what... I have done many horrible things... I hope... Goggess Velmar would forgive me...\" -Last words of Saint Eclair",
+                                "fowID": "",
+                                "id": "QSK-067",
+                                "name": "The Murine Key",
+                                "race": [
+                                    "Arcane Item",
+                                    "Key",
+                                    "Rat"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Defiant] (1)",
+                                    "[Flying]",
+                                    "[Enter] >>> This card deals 500 damage to target player. You gain 500 life.",
+                                    "{W} or {R}: Shuffle all non-magic stone cards from target player's removed area into their deck. This card deals X00 damage to that player, where X is the number of cards moved this way."
+                                ],
+                                "artist": "Kelvin",
+                                "ATK": "500",
+                                "colour": [
+                                    "W",
+                                    "R"
+                                ],
+                                "cost": "{W}{R}",
+                                "DEF": "500",
+                                "divinity": "",
+                                "flavour": "\"They are fanatics, but sometimes... I think I understand them.\" -Hutriel",
+                                "fowID": "",
+                                "id": "QSK-068",
+                                "name": "Makatiel and Lahatiel, Avenging Archangels",
+                                "race": [
+                                    "Angel",
+                                    "Punisher",
+                                    "Saint",
+                                    "Valkyrie"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Vileborn] (4)",
+                                    "You pay {B} less to play this card if you are not the turn player.",
+                                    "As this card enters the field, name a card. Cards that share a name with the named card lose all non-will activate abilities and all named abilities in all areas as long as this card is in the field.",
+                                    "Resonators you don't control gain \"[Demise] >>> Remove this card ib a graveyard from the game.\"."
+                                ],
+                                "artist": "KEIICHIRO ITO",
+                                "ATK": "800",
+                                "colour": [
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{G}{B}{1}",
+                                "DEF": "900",
+                                "divinity": "",
+                                "flavour": "\"Stagehands work behind the scenes to ensure my plan runs flawlessly. Who do you think I got the key from?\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-077",
+                                "name": "Stagehand Doll",
+                                "race": [
+                                    "Doll"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Velmar\"\n- Other multi-attribute J/resonators you control with \"Velmar\" in their name gain [Harmony], [Enraging], and [Bane].\n- {Rest}, {G}{B}: Destroy target resonator. Produce {W}, {R}, {G}, or {B}."
+                                ],
+                                "artist": "Matsumoto Atsuya",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"Soon, the threat of Ragnarok resurfaced. Goddess Velmar greatly increased the defenses of Yomidgard, neglecting both her faithful and her angels.\" -Chronicles of Yomidgard, vol. XXI",
+                                "fowID": "",
+                                "id": "QSK-078",
+                                "name": "Courage, Velmar's Emotion",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Velmar\"\n- Other multi-attribute J/resonator cards you control with \"Velmar\" in their name gain [Quickcast] and \"[Enter] >>> Target a spell. Its controller expels it.\" in all zones.\n- {Rest}, {W}{B}: Target player discards a card. Produce {W}, {R}, {U}, or {B}."
+                                ],
+                                "artist": "ainoosaru",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"But, in time, the archangels' faith broke. They were the new rebels, and the keys she had given them ended up scattered throughout Yomidgard, in new hands.\" -Chronicles of Yomidgard, vol. XXII",
+                                "fowID": "",
+                                "id": "QSK-079",
+                                "name": "Euphoria, Velmar's Emotion",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Velmar\"\n- Other multi-attribute J/resonators you control with \"Velmar\" in their name gain \"[Enter] >>> You gain 1000 life.\".\n- {Rest}, {W}{R}: Destroy target addition or regalia. Produce {W}, {R}, {U}, or {G}."
+                                ],
+                                "artist": "Shirono Muku",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"Five of Velmar's emotions separated from her and became physical. But they were unstable, so they riven in pairs.\" -Chronicles of Yomidgard, vol. XVIII",
+                                "fowID": "",
+                                "id": "QSK-080",
+                                "name": "Kindness, Velmar's Emotion",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Velmar\"\n- Other multi-attribute J/resonators you control with \"Velmar\" in their name gain \"Whenever this card deals battle damage to a player >>> That player loses the game.\".\n- {Rest}, {R}{U}: Shuffle target resonator into its owner's deck. Produce {R}, {U}, {G}, or {B}."
+                                ],
+                                "artist": "RYUEMON",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"Seven keys were created, and with them the Goddess Velmar sealed the archway. For safekeeping, five were given to the archangels as a duty.\" -Chronicles of Yomidgard, vol. XIX",
+                                "fowID": "",
+                                "id": "QSK-081",
+                                "name": "Loneliness, Velmar's Emotion",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Velmar\"\n- Other multi-attribute J/resonators you control with \"Velmar\" in their name gain \"[Enter] >>> Draw two cards.\".\n- {Rest}, {U}{G}: Shuffle target resonator into its owner's deck. Produce {W}, {U}, {G}, or {B}."
+                                ],
+                                "artist": "Wednesday",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"The keys would open and close Yomidgard to visitors through an archway, preventing a new rebellion from happening, or so the Goddess Velmar believed.\" -Chronicles of Yomidgard, vol. XIX",
+                                "fowID": "",
+                                "id": "QSK-082",
+                                "name": "Optimism, Velmar's Emotion",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Velmar\"\n- [Quickcast] [Untouchable]",
+                                    "Choose up to one non-magic stone entity. Its controller expels it. Players gain \"For effects of Arcane Item addition entities, treat all Magic Lifeform resonator cards as High God resonator tokens in all areas.\" until end of game."
+                                ],
+                                "artist": "yua",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "",
+                                "divinity": 4,
+                                "flavour": "\"After placing her seal, the goddess Velmar attempted to prevent any other visitors from other dimensions from entering hers, but she had to discover how.\" -Chronicles of Yomidgard, vol. XIV",
+                                "fowID": "",
+                                "id": "QSK-084",
+                                "name": "Prismatic Beam",
+                                "race": [
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Chant",
+                                    "Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "You may have up to five copies of this card in your deck.",
+                                    "Search your deck for a multi-attribute Magic Lifeform resonator card and put it into the field, then shuffle your deck. If you do, for effects that check the amount of will spent to play that card, check the amount of will spent to play this card instead."
+                                ],
+                                "artist": "Matsurika Yoko",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "",
+                                "divinity": 4,
+                                "flavour": "\"The Goddess Velmar's decision was exemplary: she would close access to Yomidgard by sealing the archway, with the help of seven magical keys. To create them, she had to fragment her essence, offering corruptible pieces of herself.\" -Chronicles of Yomidgard, vol. XVII",
+                                "fowID": "",
+                                "id": "QSK-085",
+                                "name": "Prismatic Embodiment of Velmar's Emotions",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Chant",
+                                    "Master Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Divinity] (12)",
+                                    "You cannot have more than one copy of any card in your deck.",
+                                    "You may pay two wills in any combination of attributes rather than pay the cost of prismatic spells (spells with five attributes).",
+                                    "{Rest}: Produce {W}, {R}, {U}, {G}, or {B}. Spend this will only to play warden processes or prismatic spells. Play this ability only if you control two prismatic entities.",
+                                    "[Judgment] {W}{R}{U}{G}{B}"
+                                ],
+                                "artist": "ShiroYayoi",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"I didn't save Yomidgard to watch it burn in the hands of a demon.\"",
+                                "fowID": "",
+                                "id": "QSK-086",
+                                "name": "Prismatic Goddess of Yomidgard, Velmar",
+                                "race": [
+                                    "Angel",
+                                    "High God",
+                                    "Saint"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Divinity] (12)",
+                                    "[Untouchable]",
+                                    "[Flying]",
+                                    "[Eternal]",
+                                    "[Aegis]",
+                                    "You may pay two wills in any combination of attributes rather than pay the cost of prismatic spells, and {W}{R}{U}{G}{B} less to play activate abilities of prismatic entities you control.",
+                                    "[Enter] or whenever this card attacks >>> Choose a non-J-ruler entity. Its controller expels it. Search your deck, graveyard, and/or hand for a multi-attribute Magic Lifeform resonator card and put it into the field. If you searched your deck, shuffle it."
+                                ],
+                                "artist": "ShiroYayoi",
+                                "ATK": "1800",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "",
+                                "DEF": "1800",
+                                "divinity": "",
+                                "flavour": "\"I will not go where the other High Gods are as long as Yomidgard needs me. I will not abandon my faithful. Not me.\"",
+                                "fowID": "",
+                                "id": "QSK-086J",
+                                "name": "Velmar, Goddess of Truth and Justice",
+                                "race": [
+                                    "Angel",
+                                    "High God",
+                                    "Saint"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "J-Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Harmony]",
+                                    "[Pierce]",
+                                    "[Enter] >>> If you spent {W}{B} to play this card, put X [+100/+100] counters on target resonator, where X is the number of prismatic cards you control in public areas.",
+                                    "[Enter] >>> If you spent {R}{G} to play this card, destroy up to target additions or regalia you don't control."
+                                ],
+                                "artist": "Matsumoto Atsuya",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"The Murine Key, given to Kushiel, ended up in Velmardia, in the hands of the queen. Fearing it, she threw it into the sewers, where the key possessed the rats.\" -Chronicles of Yomidgard, vol. XXIII",
+                                "fowID": "",
+                                "id": "QSK-087",
+                                "name": "Riven Emotion: Bravery and Hesitation",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Precision]",
+                                    "[Drain]",
+                                    "[Enter] >>> If you spent {W}{R} to play this card, prevent all damage that would be dealt by non-prismatic sources until the beginning of your next main phase.",
+                                    "[Enter] >>> If you spent {U}{G} to play this card, you may return another addition, or regalia, or resonator to its owner's hand."
+                                ],
+                                "artist": "Shirono Muku",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"The Master Key, given to Rogziel, was forged to the inner side of a bracelet, presented to the Dragonoid dynasty. Soon, it became their most coveted object.\" -Chronicles of Yomidgard, vol. XXIV",
+                                "fowID": "",
+                                "id": "QSK-088",
+                                "name": "Riven Emotion: Compassion and Indifference",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Belligerence]",
+                                    "[Protect]",
+                                    "[Enter] >>> If you spent {W}{U} to play this card, you gain 1500 life.",
+                                    "[Enter] >>> If you spent {R}{G} to play this card, this card deals 1000 damage to target J/resonator, and 500 damage to target player."
+                                ],
+                                "artist": "Wednesday",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"Sol traveled to the farthest kingdom, Outland, where the Melodic Key was gifted to the newborn prince. But, soon, a civil war wiped the kingdom off the map.\" -Chronicles of Yomidgard, vol. XXV",
+                                "fowID": "",
+                                "id": "QSK-089",
+                                "name": "Riven Emotion: Confidence and Doubt",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Quickcast]",
+                                    "[Terrifying]",
+                                    "[Enter] >>> If you spent {W}{G} to play this card, cancel target spell, activate ability, or automatic ability unless its controller pays {2}.",
+                                    "[Enter] >>> If you spent {U}{B} to play this card, your opponent discards a card chosen at random."
+                                ],
+                                "artist": "ainoosaru",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"Hutriel, still loyal, fought the demon Mephistopheles and plunged the Mind Key into his head, just before the demon vanished into Slythmir's eternal storm.\" -Chronicles of Yomidgard, vol. XXVI",
+                                "fowID": "",
+                                "id": "QSK-090",
+                                "name": "Riven Emotion: Delight and Emptiness",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Overgrowth]",
+                                    "[Rise] (Whenever this card attacks >>> Foresee 1. Reveal the top card of your deck. If it is a card of any attribute or if it has [Rise], put two [+100/+100] counters on this card.)",
+                                    "[Enter] >>> If you spent {R}{U} to play this card, put target resonator you don't control on the bottom of its owner's deck.",
+                                    "[Enter] >>> If you spent {G}{B} to play this card, destroy target J/resonator you control and target J/resonator you don't control."
+                                ],
+                                "artist": "RYUEMON",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"Pusiel gave the Mirage Key to King Ramoja, trusting that no one would ever use it. But the king was weak, and was one of the first to make a pact with a demon.\" -Chronicles of Yomidgard, vol. XXVI",
+                                "fowID": "",
+                                "id": "QSK-091",
+                                "name": "Riven Emotion: Detachment and Melancholy",
+                                "race": [
+                                    "Magic Lifeform"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Flying]",
+                                    "[Drain]",
+                                    "[Reunited] \"Velmar\"\n- Entities you control cannot lose their abilities.",
+                                    "{Rest}, {W}{U}: Target entity becomes prismatic until end of turn. Activate abilities of the chosen target gain \"As an additional cost to play this ability, expel the source of this ability\" and \"Play this ability only during main timing.\" until end of turn."
+                                ],
+                                "artist": "311taro",
+                                "ATK": "500",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "500",
+                                "divinity": "",
+                                "flavour": "\"Shoftiel hid the Mending Key in the mountains, unwittingly absorbing its magic.\" -Chronicles of Yomidgard, vol. XXVII",
+                                "fowID": "",
+                                "id": "QSK-092",
+                                "name": "Shoftiel, Archangel of Diving Judgment",
+                                "race": [
+                                    "Angel",
+                                    "Punisher",
+                                    "Saint",
+                                    "Valkyrie"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Enter] >>> Search your deck, graveyard, and/or hand for a card named \"The Meridian Key\" and put it into the field. If you searched your deck, shuffle it.",
+                                    "{Rest}, {R}{B}: Reveal a card you own from outside the game and shuffle it into your deck."
+                                ],
+                                "artist": "mita kura",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Thus end the Chronicles of Yomidgard. To you who read these lines: find the keys. Open the archway. Close the wound that afflicts Yomidgard. The Quest of the Seven Keys is now yours.\" -Chronicles of Yomidgard, vol. XXX",
+                                "fowID": "",
+                                "id": "QSK-093",
+                                "name": "The Gate in the Center of the Demonic World",
+                                "race": [
+                                    "Demonic World"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Addition"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Velmar\"\n- Choose an attribute. Target non-magic stone entity gains the chosen attribute until end of turn.",
+                                    "Draw X cards, where X is the number of different attributes among entities you don't control. If X is 3 or more, put the top card of your magic stone deck into the field rested."
+                                ],
+                                "artist": "Haruichi Kido",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Velmar went to the source of all knowledge, seeking for answers. And what she found did not please her.\" -Chronicles of Yomidgard, vol. XV",
+                                "fowID": "",
+                                "id": "QSK-094",
+                                "name": "Whirlpool of Knowledge",
+                                "race": [
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Paradoxical",
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "[Eternal]",
+                                    "You pay {1} less to play this card for each Key entity you control.",
+                                    "At the beginning of your main phase >>> Put a Key regalia card that doesn't share a name with entities you control from your hand into the field. If you control seven Key regalia with different names and with \"Key\" in their name, you win the game."
+                                ],
+                                "artist": "Yuko Nagasaki",
+                                "ATK": "",
+                                "colour": [
+                                    "V"
+                                ],
+                                "cost": "{7}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"The last key, the Meridian Key, was kept by the Goddess Velmar herself, nailing it to the door in the center of Yomidgard. It is said that she guards it until someone gathers the other keys.\" -Chronicles of Yomidgard, vol. XXIX",
+                                "fowID": "",
+                                "id": "QSK-095",
+                                "name": "The Meridian Key",
+                                "race": [
+                                    "Arcane Item",
+                                    "Key"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Extension Rule]",
+                                    "You can start the game with this card in your extension rule area if your starting ruler has \"Eclair\" or \"Eisha\" in its name, you have seven cards with \"Hutriel\" in their name in your deck, at least three among them having the warden type, and you don't have cards with attributes other than light, water, or darkness in your deck or rune deck.",
+                                    "J/rulers you control have [Divinity] (7).",
+                                    "Whenever you play a warden process >>> Target player discards a card chosen at random.",
+                                    "At the end of your turn >>> Put a willpower counter on up to one target warden you control."
+                                ],
+                                "artist": "yua",
+                                "ATK": "",
+                                "colour": [
+                                    "V"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"It's impossible that Goddess Velmar allowed this to happen. I refuse to believe it.\" -Hutriel",
+                                "fowID": "",
+                                "id": "QSK-097",
+                                "name": "Velmardia After the Attack: Hutriel's Pact",
+                                "race": [
+                                ],
+                                "rarity": "XR",
+                                "type": [
+                                    "Extension Rule"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Extension Rule]",
+                                    "You can start the game with this card in your extension rule area if your starting ruler has \"Eclair\" or \"Reena\" in its name, you have seven cards with \"Lionel\" in their name in your deck, at least three among them having the warden type, and you don't have cards with attributes other than light, wind, or darkness in your deck or rune deck.",
+                                    "J/rulers you control have [Divinity] (8).",
+                                    "Whenever the ATK of a resonator with 700 or less becomes 800 or more >>> Put the top card of your magic stone into the field rested. This ability triggers only once per turn and only during your turn.",
+                                    "At the end of your turn >>> Put a [200/200] light Knight resonator token with [Harmony] into the field."
+                                ],
+                                "artist": "muranako",
+                                "ATK": "",
+                                "colour": [
+                                    "V"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"The only thing more powerful than hate is love.\" -Lionel",
+                                "fowID": "",
+                                "id": "QSK-098",
+                                "name": "Velmardia After the Attack: Lionel's Pact",
+                                "race": [
+                                ],
+                                "rarity": "XR",
+                                "type": [
+                                    "Extension Rule"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Extension Rule]",
+                                    "You can start the game with this card in your extension rule area if your starting ruler has \"Eisha\", \"Iris\", or \"Heiko\" in its name, you have seven cards with \"Sol\" in their name in your deck, at least three among them having the warden type, and you don't have cards with attributes other than light, fire, or water in your deck or rune deck.",
+                                    "J/rulers you control have [Divinity] (7).",
+                                    "At the beginning of the game >>> Search your deck for a warden card with \"Sol\" in its name, reveal it and put it into your hand, then shuffle your deck. Search your magic stone deck for a card with \"Velmardia\" in its name, reveal it, shuffle the rest of your magic stone deck and put the chosen card on top of it."
+                                ],
+                                "artist": "jitari",
+                                "ATK": "",
+                                "colour": [
+                                    "V"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Velmar's justice reaches even the most righteous. Beware the archangel Hutriel.\" -Sol",
+                                "fowID": "",
+                                "id": "QSK-099",
+                                "name": "Velmardia After the Attack: Sol's Pact",
+                                "race": [
+                                ],
+                                "rarity": "XR",
+                                "type": [
+                                    "Extension Rule"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "+1: You gain \"Whenever another player plays a non-resonator spell >>> Cancel it unless its controller pays {1}.\" until the beginning of your next main phase.",
+                                    "0: If this is the third or fourth time you play a willpower ability of a warden card this game, gain a light/fire/water/wind/darkness will coin token.",
+                                    "Players cannot play cards with total cost or abilities from sources whose total cost is higher than the number of magic stones they control, respectively.",
+                                    "[Judgment] {G}{1}. Play this judgment process only if there are four willpower counters on this card."
+                                ],
+                                "artist": "noki",
+                                "ATK": "",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "",
+                                "fowID": "",
+                                "id": "QSK Buy a Box",
+                                "name": "Teller of Neverending Stories, Scheherazade",
+                                "race": [
+                                    "Wanderer"
+                                ],
+                                "rarity": "",
+                                "type": [
+                                    "Warden"
+                                ],
+                                "willpower": 2,
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "+2: Remove target resonator you don't control and each entity that shares a name with it from the game. Put a resonator card with total cost 4 or less from your hand into the field.",
+                                    "-6: You win the game unless a player controls an entity, ruler, or warden with \"Gill Lapis, \"Ragnarok\", or \"Spectating\" in their name.",
+                                    "[Harmony] [Aegis]",
+                                    "[Enter] >>> Search your deck for a card and put it into your hand. Then shuffle your deck."
+                                ],
+                                "artist": "noki",
+                                "ATK": "800",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "",
+                                "DEF": "800",
+                                "divinity": "",
+                                "flavour": "",
+                                "fowID": "",
+                                "id": "QSK Buy a BoxJ",
+                                "name": "Scheherazade, Defender of Dimensions",
+                                "race": [
+                                    "Wanderer"
+                                ],
+                                "rarity": "",
+                                "type": [
+                                    "J-Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Velmar\"\n- [Enter] >>> Recover target J/ruler you control.\n- {Rest}, pay 100 life: Produce one will of any attribute.",
+                                    "God's Art \"Prismatic Yomidgard\" {Rest}, pay 200 life, expel this card: Produce one will of any attribute. Put the top card of your magic stone deck into the field rested."
+                                ],
+                                "artist": "mita kura",
+                                "ATK": "",
+                                "colour": [
+                                    "V"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "In the center of the Sea of Blood, lies the source of all divinity.",
+                                "fowID": "",
+                                "id": "QSK-100",
+                                "name": "Prisma Island, Center of Yomidgard",
+                                "race": [
+                                    "Overworld"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Special Magic Stone"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            }
+                        ],
+                        "code": "QSK",
+                        "name": "The Quest of the Seven Keys"
                     }
 				]
 			},

@@ -180583,6 +180583,1194 @@
     "ATK": "500",
     "DEF": "700"
   },
+  "QSK-011": {
+    "id": "QSK-011",
+    "name": "Call In the Professionals!",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Call In the Professionals!",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-011.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant - Master Rune",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-014": {
+    "id": "QSK-014",
+    "name": "Glyph of Irresistible Bribery",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Glyph of Irresistible Bribery",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-014.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Addition - Rune",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-015": {
+    "id": "QSK-015",
+    "name": "Hell Flame",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Hell Flame",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-015.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-016": {
+    "id": "QSK-016",
+    "name": "Hero's Bracelet",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Hero's Bracelet",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-016.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Paradoxical - Regalia",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-017": {
+    "id": "QSK-017",
+    "name": "Involuntary Bloody Tithe",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Involuntary Bloody Tithe",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-017.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-018": {
+    "id": "QSK-018",
+    "name": "Mr. Nameless, Covetous Troublemaker",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Mr. Nameless, Covetous Troublemaker",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-018.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-019": {
+    "id": "QSK-019",
+    "name": "Skraz, Fabre's Whiptail Executioner",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Skraz, Fabre's Whiptail Executioner",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-019.jpg",
+        "ATK": "600",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "500"
+  },
+  "QSK-020": {
+    "id": "QSK-020",
+    "name": "The Master Key",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Master Key",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-020.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-021": {
+    "id": "QSK-021",
+    "name": "Thornspine Wurm",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Thornspine Wurm",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-021.jpg",
+        "ATK": "500",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "500"
+  },
+  "QSK-024": {
+    "id": "QSK-024",
+    "name": "Close Ranks, Puppet Dolls!",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Close Ranks, Puppet Dolls!",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-024.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-025": {
+    "id": "QSK-025",
+    "name": "Doll Audience",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Doll Audience",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-025.jpg",
+        "ATK": "500",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "500"
+  },
+  "QSK-026": {
+    "id": "QSK-026",
+    "name": "False Goddess of Yomidgard, Valentina",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "False Goddess of Yomidgard, Valentina",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-026.jpg"
+      },
+      "back": {
+        "name": "Valentina, Overlord of Yomidgard",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-026J.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-027": {
+    "id": "QSK-027",
+    "name": "Gleipnir, Bleeding Knot",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "Gleipnir, Bleeding Knot",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-027.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-028": {
+    "id": "QSK-028",
+    "name": "Hexed-Doll Maker",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Hexed-Doll Maker",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-028.jpg",
+        "ATK": "400",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "600"
+  },
+  "QSK-030": {
+    "id": "QSK-030",
+    "name": "Laplacia, Demon-Doll in the Mirror",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Laplacia, Demon-Doll in the Mirror",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-030.jpg",
+        "ATK": "0",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "0",
+    "DEF": "600"
+  },
+  "QSK-032": {
+    "id": "QSK-032",
+    "name": "Puppet Soldier",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Puppet Soldier",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-032.jpg",
+        "ATK": "600",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "700"
+  },
+  "QSK-033": {
+    "id": "QSK-033",
+    "name": "Ragged Doll",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Ragged Doll",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-033.jpg",
+        "ATK": "300",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "400"
+  },
+  "QSK-034": {
+    "id": "QSK-034",
+    "name": "The Mirage Key",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Mirage Key",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-034.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-035": {
+    "id": "QSK-035",
+    "name": "The Overlord's Baptism",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "The Overlord's Baptism",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-035.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Chant - Rune",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-036": {
+    "id": "QSK-036",
+    "name": "The Tale of the False Goddess",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "The Tale of the False Goddess",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-036.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Chant - Master Rune",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-038": {
+    "id": "QSK-038",
+    "name": "Awakening of Outland's Forest",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Awakening of Outland's Forest",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-038.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-039": {
+    "id": "QSK-039",
+    "name": "Blues of a Forgotten Land",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Blues of a Forgotten Land",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-039.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Chant - Master Rune",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-041": {
+    "id": "QSK-041",
+    "name": "Glyph of Eternal Sonata",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Glyph of Eternal Sonata",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-041.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Addition - Rune",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-043": {
+    "id": "QSK-043",
+    "name": "Magician of Outland",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Magician of Outland",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-043.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "QSK-044": {
+    "id": "QSK-044",
+    "name": "Melody of the Furious Pursuit",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Melody of the Furious Pursuit",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-044.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Chant - Rune",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-045": {
+    "id": "QSK-045",
+    "name": "Muse, Celestial of Music",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Muse, Celestial of Music",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-045.jpg",
+        "ATK": "100",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "100",
+    "DEF": "400"
+  },
+  "QSK-046": {
+    "id": "QSK-046",
+    "name": "Outland's Treasure Room",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Outland's Treasure Room",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-046.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-048": {
+    "id": "QSK-048",
+    "name": "The Melodic Key",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Melodic Key",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-048.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-049": {
+    "id": "QSK-049",
+    "name": "The World Tree's Guardian",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "The World Tree's Guardian",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-049.jpg"
+      },
+      "back": {
+        "name": "Xander, Last Survivor of Outland",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-049J.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Warden",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-051": {
+    "id": "QSK-051",
+    "name": "World Tree Protector",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "World Tree Protector",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-051.jpg",
+        "ATK": "0",
+        "DEF": "1000"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "0",
+    "DEF": "1000"
+  },
+  "QSK-052": {
+    "id": "QSK-052",
+    "name": "Yggnout, Flute of the Green Branch",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "Yggnout, Flute of the Green Branch",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-052.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-053": {
+    "id": "QSK-053",
+    "name": "Apostate Heretic, Saint Eclair",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Apostate Heretic, Saint Eclair",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-053.jpg"
+      },
+      "back": {
+        "name": "Saint Eclair, Acolyte of the Rat Goddess",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-053J.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-055": {
+    "id": "QSK-055",
+    "name": "Cannibal Vermin",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Cannibal Vermin",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-055.jpg",
+        "ATK": "500",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "400"
+  },
+  "QSK-057": {
+    "id": "QSK-057",
+    "name": "Crown of the Rat King",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "Crown of the Rat King",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-057.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-058": {
+    "id": "QSK-058",
+    "name": "Dirsep, the Rat King",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Dirsep, the Rat King",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-058.jpg",
+        "ATK": "800",
+        "DEF": "800"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "800",
+    "DEF": "800"
+  },
+  "QSK-059": {
+    "id": "QSK-059",
+    "name": "Diseased Rat",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Diseased Rat",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-059.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "QSK-060": {
+    "id": "QSK-060",
+    "name": "Glyph of Endless Rats",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Glyph of Endless Rats",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-060.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Addition - Rune",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-061": {
+    "id": "QSK-061",
+    "name": "Knight's Shade",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Knight's Shade",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-061.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "QSK-062": {
+    "id": "QSK-062",
+    "name": "Love, From the Other Side",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Love, From the Other Side",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-062.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Chant - Master Rune",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-064": {
+    "id": "QSK-064",
+    "name": "Rat Infestation",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Rat Infestation",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-064.jpg",
+        "ATK": "200",
+        "DEF": "200"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "200",
+    "DEF": "200"
+  },
+  "QSK-066": {
+    "id": "QSK-066",
+    "name": "Terrifying Aura",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Terrifying Aura",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-066.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Chant - Rune",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-067": {
+    "id": "QSK-067",
+    "name": "The Murine Key",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Murine Key",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-067.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-084": {
+    "id": "QSK-084",
+    "name": "Prismatic Beam",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Prismatic Beam",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-084.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Chant - Rune",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-086": {
+    "id": "QSK-086",
+    "name": "Prismatic Goddess of Yomidgard, Velmar",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Prismatic Goddess of Yomidgard, Velmar",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-086.jpg"
+      },
+      "back": {
+        "name": "Velmar, Goddess of Truth and Justice",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-086J.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-100": {
+    "id": "QSK-100",
+    "name": "Prisma Island, Center of Yomidgard",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Prisma Island, Center of Yomidgard",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-100.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
   "MP03-001": {
     "id": "MP03-001",
     "name": "Hermes, Messenger of the Gods",
