@@ -180583,6 +180583,34 @@
     "ATK": "500",
     "DEF": "700"
   },
+  "QSK-009": {
+    "id": "QSK-009",
+    "name": "Armsmelter Militia",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Armsmelter Militia",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-009.jpg",
+        "ATK": "600",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "400"
+  },
   "QSK-011": {
     "id": "QSK-011",
     "name": "Call In the Professionals!",
@@ -180600,6 +180628,65 @@
       "R"
     ],
     "Card type": "Chant - Master Rune",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-012": {
+    "id": "QSK-012",
+    "name": "Dragonoid Doctor",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Dragonoid Doctor",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-012.jpg",
+        "ATK": "300",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "400"
+  },
+  "QSK-013": {
+    "id": "QSK-013",
+    "name": "Elitist Dragonoid Matriarch, Fabre",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Elitist Dragonoid Matriarch, Fabre",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-013.jpg"
+      },
+      "back": {
+        "name": "Fabre, Vile Eminence of the Alleys",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-013J.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Ruler",
     "Color identity": [
       "R"
     ],
@@ -181102,6 +181189,34 @@
     "isHorizontal": false,
     "cost": 0
   },
+  "QSK-037": {
+    "id": "QSK-037",
+    "name": "Unyielding Vanguard",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Unyielding Vanguard",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-037.jpg",
+        "ATK": "300",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "400"
+  },
   "QSK-038": {
     "id": "QSK-038",
     "name": "Awakening of Outland's Forest",
@@ -181278,6 +181393,34 @@
     "isHorizontal": false,
     "cost": 0
   },
+  "QSK-047": {
+    "id": "QSK-047",
+    "name": "Rootcoil Strangler of Belphegor",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Rootcoil Strangler of Belphegor",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-047.jpg",
+        "ATK": "400",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "500"
+  },
   "QSK-048": {
     "id": "QSK-048",
     "name": "The Melodic Key",
@@ -181443,6 +181586,34 @@
     "cost": 0,
     "ATK": "500",
     "DEF": "400"
+  },
+  "QSK-056": {
+    "id": "QSK-056",
+    "name": "Censor of the Holy See",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Censor of the Holy See",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-056.jpg",
+        "ATK": "500",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "500"
   },
   "QSK-057": {
     "id": "QSK-057",
@@ -181676,6 +181847,246 @@
     "isHorizontal": false,
     "cost": 0
   },
+  "QSK-068": {
+    "id": "QSK-068",
+    "name": "Makatiel and Lahatiel, Avenging Archangels",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Makatiel and Lahatiel, Avenging Archangels",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-068.jpg",
+        "ATK": "500",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "W",
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "500"
+  },
+  "QSK-077": {
+    "id": "QSK-077",
+    "name": "Stagehand Doll",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Stagehand Doll",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-077.jpg",
+        "ATK": "800",
+        "DEF": "900"
+      }
+    },
+    "Colors": [
+      "G",
+      "B"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "800",
+    "DEF": "900"
+  },
+  "QSK-078": {
+    "id": "QSK-078",
+    "name": "Courage, Velmar's Emotion",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Courage, Velmar's Emotion",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-078.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-079": {
+    "id": "QSK-079",
+    "name": "Euphoria, Velmar's Emotion",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Euphoria, Velmar's Emotion",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-079.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-080": {
+    "id": "QSK-080",
+    "name": "Kindness, Velmar's Emotion",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Kindness, Velmar's Emotion",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-080.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-081": {
+    "id": "QSK-081",
+    "name": "Loneliness, Velmar's Emotion",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Loneliness, Velmar's Emotion",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-081.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-082": {
+    "id": "QSK-082",
+    "name": "Optimism, Velmar's Emotion",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Optimism, Velmar's Emotion",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-082.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
   "QSK-084": {
     "id": "QSK-084",
     "name": "Prismatic Beam",
@@ -181697,6 +182108,38 @@
       "B"
     ],
     "Card type": "Chant - Rune",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-085": {
+    "id": "QSK-085",
+    "name": "Prismatic Embodiment of Velmar's Emotions",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Prismatic Embodiment of Velmar's Emotions",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-085.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Chant - Master Rune",
     "Color identity": [
       "W",
       "R",
@@ -181742,6 +182185,413 @@
       "U",
       "G",
       "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-087": {
+    "id": "QSK-087",
+    "name": "Riven Emotion: Bravery and Hesitation",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Riven Emotion: Bravery and Hesitation",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-087.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-088": {
+    "id": "QSK-088",
+    "name": "Riven Emotion: Compassion and Indifference",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Riven Emotion: Compassion and Indifference",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-088.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-089": {
+    "id": "QSK-089",
+    "name": "Riven Emotion: Confidence and Doubt",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Riven Emotion: Confidence and Doubt",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-089.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-090": {
+    "id": "QSK-090",
+    "name": "Riven Emotion: Delight and Emptiness",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Riven Emotion: Delight and Emptiness",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-090.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-091": {
+    "id": "QSK-091",
+    "name": "Riven Emotion: Detachment and Melancholy",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Riven Emotion: Detachment and Melancholy",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-091.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "QSK-092": {
+    "id": "QSK-092",
+    "name": "Shoftiel, Archangel of Diving Judgment",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Shoftiel, Archangel of Diving Judgment",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-092.jpg",
+        "ATK": "500",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "500"
+  },
+  "QSK-093": {
+    "id": "QSK-093",
+    "name": "The Gate in the Center of the Demonic World",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "The Gate in the Center of the Demonic World",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-093.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Paradoxical - Addition",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-094": {
+    "id": "QSK-094",
+    "name": "Whirlpool of Knowledge",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Whirlpool of Knowledge",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-094.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-095": {
+    "id": "QSK-095",
+    "name": "The Meridian Key",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Meridian Key",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-095.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "V"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-097": {
+    "id": "QSK-097",
+    "name": "Velmardia After the Attack: Hutriel's Pact",
+    "type": "Extension_Rule",
+    "face": {
+      "front": {
+        "name": "Velmardia After the Attack: Hutriel's Pact",
+        "type": "Extension_Rule",
+        "cost": 0,
+        "isHorizontal": true,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-097.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Extension Rule",
+    "Color identity": [
+      "V"
+    ],
+    "set": "qsk",
+    "isHorizontal": true,
+    "cost": 0
+  },
+  "QSK-098": {
+    "id": "QSK-098",
+    "name": "Velmardia After the Attack: Lionel's Pact",
+    "type": "Extension_Rule",
+    "face": {
+      "front": {
+        "name": "Velmardia After the Attack: Lionel's Pact",
+        "type": "Extension_Rule",
+        "cost": 0,
+        "isHorizontal": true,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-098.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Extension Rule",
+    "Color identity": [
+      "V"
+    ],
+    "set": "qsk",
+    "isHorizontal": true,
+    "cost": 0
+  },
+  "QSK-099": {
+    "id": "QSK-099",
+    "name": "Velmardia After the Attack: Sol's Pact",
+    "type": "Extension_Rule",
+    "face": {
+      "front": {
+        "name": "Velmardia After the Attack: Sol's Pact",
+        "type": "Extension_Rule",
+        "cost": 0,
+        "isHorizontal": true,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-099.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Extension Rule",
+    "Color identity": [
+      "V"
+    ],
+    "set": "qsk",
+    "isHorizontal": true,
+    "cost": 0
+  },
+  "QSK Buy a Box": {
+    "id": "QSK Buy a Box",
+    "name": "Teller of Neverending Stories, Scheherazade",
+    "type": "Warden",
+    "face": {
+      "front": {
+        "name": "Teller of Neverending Stories, Scheherazade",
+        "type": "Warden",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK Buy a Box.jpg"
+      },
+      "back": {
+        "name": "Scheherazade, Defender of Dimensions",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK Buy a BoxJ.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Warden",
+    "Color identity": [
+      "G"
     ],
     "set": "qsk",
     "isHorizontal": false,
