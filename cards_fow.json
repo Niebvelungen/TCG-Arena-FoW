@@ -180583,6 +180583,158 @@
     "ATK": "500",
     "DEF": "700"
   },
+  "QSK-001": {
+    "id": "QSK-001",
+    "name": "Clash of Velmar and Varkuzhal",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Clash of Velmar and Varkuzhal",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-001.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-002": {
+    "id": "QSK-002",
+    "name": "Don Quijote, the Wandering Knight",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Don Quijote, the Wandering Knight",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-002.jpg",
+        "ATK": "500",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "500"
+  },
+  "QSK-003": {
+    "id": "QSK-003",
+    "name": "Master Tactician of Velmardia",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Master Tactician of Velmardia",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-003.jpg",
+        "ATK": "300",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "700"
+  },
+  "QSK-004": {
+    "id": "QSK-004",
+    "name": "Protection of the Angels",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Protection of the Angels",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-004.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-005": {
+    "id": "QSK-005",
+    "name": "The Mending Key",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Mending Key",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-005.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "W"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-006": {
+    "id": "QSK-006",
+    "name": "Varkuzhal Becomes Whole Again",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Varkuzhal Becomes Whole Again",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-006.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
   "QSK-009": {
     "id": "QSK-009",
     "name": "Armsmelter Militia",
@@ -180610,6 +180762,34 @@
     "cost": 0,
     "ATK": "600",
     "DEF": "400"
+  },
+  "QSK-010": {
+    "id": "QSK-010",
+    "name": "Barust's Rage-Flame Igniter",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Barust's Rage-Flame Igniter",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-010.jpg",
+        "ATK": "300",
+        "DEF": "200"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "200"
   },
   "QSK-011": {
     "id": "QSK-011",
@@ -181033,6 +181213,30 @@
     "ATK": "400",
     "DEF": "600"
   },
+  "QSK-029": {
+    "id": "QSK-029",
+    "name": "Imperishable Crystallizing Glyph",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Imperishable Crystallizing Glyph",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-029.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Addition - Rune",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
   "QSK-030": {
     "id": "QSK-030",
     "name": "Laplacia, Demon-Doll in the Mirror",
@@ -181288,6 +181492,34 @@
     "set": "qsk",
     "isHorizontal": false,
     "cost": 0
+  },
+  "QSK-042": {
+    "id": "QSK-042",
+    "name": "Knight of the Green Banner",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Knight of the Green Banner",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-042.jpg",
+        "ATK": "300",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "300"
   },
   "QSK-043": {
     "id": "QSK-043",
@@ -181552,6 +181784,30 @@
       "B"
     ],
     "Card type": "Ruler",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-054": {
+    "id": "QSK-054",
+    "name": "Black Miasma",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Black Miasma",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-054.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical - Chant",
     "Color identity": [
       "B"
     ],
@@ -181876,6 +182132,95 @@
     "cost": 0,
     "ATK": "500",
     "DEF": "500"
+  },
+  "QSK-071": {
+    "id": "QSK-071",
+    "name": "Fleurety",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Fleurety",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-071.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "W",
+      "B"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "QSK-072": {
+    "id": "QSK-072",
+    "name": "Primordial Evil, Varkuzhal",
+    "type": "Warden",
+    "face": {
+      "front": {
+        "name": "Primordial Evil, Varkuzhal",
+        "type": "Warden",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-072.jpg"
+      },
+      "back": {
+        "name": "Varkuzhal, the Archenemy",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-072J.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "U"
+    ],
+    "Card type": "Warden",
+    "Color identity": [
+      "R",
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-075": {
+    "id": "QSK-075",
+    "name": "Heir to the Legacy of Time",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Heir to the Legacy of Time",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-075.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
   },
   "QSK-077": {
     "id": "QSK-077",
@@ -182470,8 +182815,8 @@
     "isHorizontal": false,
     "cost": 0
   },
-  "QSK-095": {
-    "id": "QSK-095",
+  "QSK-096": {
+    "id": "QSK-096",
     "name": "The Meridian Key",
     "type": "Regalia",
     "face": {
@@ -182480,7 +182825,7 @@
         "type": "Regalia",
         "cost": 0,
         "isHorizontal": false,
-        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-095.jpg"
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-096.jpg"
       }
     },
     "Colors": [

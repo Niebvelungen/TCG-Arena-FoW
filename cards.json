@@ -201402,6 +201402,176 @@
                         "cards": [
                             {
                                 "abilities": [
+                                    "This spell gains [Untouchable] as long as it is in the chase area and it was not awakened.",
+                                    "Remove each Angel or Demon resonator from the game. If this card was awakened, remove each magic stone with the \"Special\" general type from the game."
+                                ],
+                                "artist": "Takumi Sugikawa",
+                                "ATK": "",
+                                "colour": [
+                                    "W"
+                                ],
+                                "cost": "{W}{W}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"OUR CLASH WILL SHATTER THE VERY FOUNDATIONS OF YOMIDGARD!\" \"That won't happen.\" \"KNEEL TO THE GOD OF YOMIDGARD!\" \"Kneel? Me? No, thanks. Furthermore, I've found those who claim themselves a God can rarely match the title.\" -Varkuzhal and Goddess Velmar",
+                                "fowID": "",
+                                "id": "QSK-001",
+                                "name": "Clash of Velmar and Varkuzhal",
+                                "race": [
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "[Defiant] (1)",
+                                    "[Rise] (Whenever this card attacks >>> Foresee 1. Reveal the top card of your deck. If it is a light card or if it has [Rise], put two [+100/+100] counters on this card.)",
+                                    "Automatic abilities of other Knight resonators you control trigger an additional time each time they originally trigger.",
+                                    "[Enter] >>> Target non-J-ruler entity loses all non-will abilities until end of game. This ability cannot be canceled."
+                                ],
+                                "artist": "Rumie",
+                                "ATK": "500",
+                                "colour": [
+                                    "W"
+                                ],
+                                "cost": "{W}{1}",
+                                "DEF": "500",
+                                "divinity": "",
+                                "flavour": "\"Don Quijote taught me many important things: Recklessness isn't bravery. Among demons, some are worse than others. And, that among many bad men, there's often a good one.\" -Lionel",
+                                "fowID": "",
+                                "id": "QSK-002",
+                                "name": "Don Quijote, the Wandering Knight",
+                                "race": [
+                                    "Hero",
+                                    "Knight"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Enraging] (Whenever this card attacks >>> Target J/resonator must block this turn if able and it gains \"This card can block while rested.\" until end of turn.)",
+                                    "Knight resonators you control gain [+X00/0], where X is the number of Knight resonators you control.",
+                                    "[Reunited] \"Matelda\"\n- Banish a Knight resonator: Target resonator gains [Eternal] and [Barrier] until end of turn."
+                                ],
+                                "artist": "Hachi Takashi",
+                                "ATK": "300",
+                                "colour": [
+                                    "W"
+                                ],
+                                "cost": "{W}{W}{1}",
+                                "DEF": "700",
+                                "divinity": "",
+                                "flavour": "\"I have complete faith in my knights, for I know that, even in the darkest hour, they are all heroes.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-003",
+                                "name": "Master Tactician of Velmardia",
+                                "race": [
+                                    "Knight"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Quickcast]",
+                                    "Play this card only during your opponent's turn.",
+                                    "Target resonator gains [+800/+800] and [Barrier] until end of turn. Players cannot chase to this card."
+                                ],
+                                "artist": "Tatuki Mutou",
+                                "ATK": "",
+                                "colour": [
+                                    "W"
+                                ],
+                                "cost": "{W}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Perhaps the best way to defend ourselves against the deceptions of the False Goddess Velmar is with her own kind of magic.\" -Lionel",
+                                "fowID": "",
+                                "id": "QSK-004",
+                                "name": "Protection of the Angels",
+                                "race": [
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "[Barrier]",
+                                    "<Mender> {Rest}: If you are not the turn player, you may pay {W}{X}, where X is the number of times you have played a <Mender> ability this game. If you do, your life becomes your starting life.",
+                                    "[Solo Mode]",
+                                    "You gain [Barrier].",
+                                    "Entities you control cannot lose their abilities."
+                                ],
+                                "artist": "jitari",
+                                "ATK": "",
+                                "colour": [
+                                    "W"
+                                ],
+                                "cost": "{W}{W}{W}{W}{1}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"I made a promise, Siph. And I have to keep it.\" \"But Varkuzhal is a demon!\" \"Yes. But I'm not.\" -Nero and Siphone",
+                                "fowID": "",
+                                "id": "QSK-005",
+                                "name": "The Mending Key",
+                                "race": [
+                                    "Arcane Item",
+                                    "Key"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "Entities you control gain [Eternal] and you cannot lose life by effects or abilities you don't control until the end of your next turn. You may pay {W}. If you do, search your deck for a card named \"The Mending Key\" and put it into the field, then shuffle your deck."
+                                ],
+                                "artist": "Kazue Saitou",
+                                "ATK": "",
+                                "colour": [
+                                    "W"
+                                ],
+                                "cost": "{W}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"I am whole again... at last! Thank you, boy!\" \"Now, keep your promise, Varkuzhal!\" \"Promise? Which one?\" \"Tell me! Who is my father?\" \"BOY, SO CLEVER IN SOME THINGS, AND SO PAINFULLY FOOLISH IN OTHERS! WHY DO YOU THINK I CHOSE YOU?\" \"No... but... that... that's impossible!\" \"IT WAS ALWAYS ME. I AM YOUR FATHER, NERO!\" -Varkuzhal and Nero",
+                                "fowID": "",
+                                "id": "QSK-006",
+                                "name": "Varkuzhal Becomes Whole Again",
+                                "race": [
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
                                     "[Enraging] (Whenever this card attacks >>> Target J/resonator must block this turn if able and it gains \"This card can block while rested.\" until end of turn.)",
                                     "[Reunited] \"Matelda\"\n- {Rest}: Put a [200/200] fire Knight resonator token into the field.",
                                     "[Enter] or whenever a Knight resonator you control attacks >>> Remove target regalia you don't control from the game."
@@ -201427,6 +201597,34 @@
                                 ],
                                 "willpower": "",
                                 "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Eternal Pact with Barust\"\n- [Enter] >>> Your opponent banishes a magic stone, then puts the top card of their magic stone deck into the field. You gain \"You pay {R} less to play spells named \"Demonic Glyph of Searing Wrath\".\" until end of game.",
+                                    "[Demise] >>> Search your deck for a fire card and put it into your graveyard, then shuffle your deck."
+                                ],
+                                "artist": "Moopic",
+                                "ATK": "300",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}",
+                                "DEF": "200",
+                                "divinity": "",
+                                "flavour": "\"Anger is a flame that never goes out. It's a fire that, even if you don't feed it, keeps growing on the inside.\" -Barust",
+                                "fowID": "",
+                                "id": "QSK-010",
+                                "name": "Barust's Rage-Flame Igniter",
+                                "race": [
+                                    "Demon",
+                                    "Flame Spirit"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
                             },
                             {
                                 "abilities": [
@@ -201959,6 +202157,37 @@
                             },
                             {
                                 "abilities": [
+                                    "If an entity with ice counters on it would be recovered in any way, remove an ice counter from it instead.",
+                                    "[Enter] >>> Choose a non-magic stone entity. Put X+2 ice counters on it and rest it.",
+                                    "[Solo Mode]",
+                                    "This card has \"Brutal Majin\" in addition to its other names.",
+                                    "You gain [Aegis]."
+                                ],
+                                "artist": "Kazue Saitou",
+                                "ATK": "",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{X}",
+                                "DEF": "",
+                                "divinity": 6,
+                                "flavour": "\"My body! Finally!\" -Varkuzhal",
+                                "fowID": "",
+                                "id": "QSK-029",
+                                "name": "Imperishable Crystallizing Glyph",
+                                "race": [
+                                    "Glyph"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Addition",
+                                    "Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
                                     "\u00abMythic\u00bb",
                                     "[Rise]",
                                     "Resonators must attack this card if able.",
@@ -202245,6 +202474,36 @@
                                 ],
                                 "willpower": "",
                                 "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Harmony] (Whenever a player plays a light spell, a water spell, or a wind spell >>> Put a [+100/+100] counter on this card.)",
+                                    "Your opponent must target this card wil spells or abilities, if able.",
+                                    "[Enter] >>> You gain \"You cannot lose life by effects or abilities you don't control as long as you have three cards in your hand.\" until end of game. Draw X cards, where X is three minus the number of cards in your hand."
+                                ],
+                                "artist": "muranako",
+                                "ATK": "300",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{1}",
+                                "DEF": "300",
+                                "divinity": "",
+                                "flavour": "\"It's not just a banner, it's our symbol of hope.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-042",
+                                "name": "Knight of the Green Banner",
+                                "race": [
+                                    "Human",
+                                    "Warlock"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
                             },
                             {
                                 "abilities": [
@@ -202607,6 +202866,33 @@
                             },
                             {
                                 "abilities": [
+                                    "This card cannot be canceled.",
+                                    "Choose a race. Destroy each non-magic stone entity of the chosen race. Search your deck for a resonator or warden card with \"Varkuzhal\" in its name, reveal it and put it into your hand, then shuffle your deck."
+                                ],
+                                "artist": "kawaryu",
+                                "ATK": "",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{B}{1}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"How do we get close? Those gases are toxic!\" \"Not to me. I carry demonic blood.\" Are you sure?\" \"We have no choice.\" -Siphone and Nero",
+                                "fowID": "",
+                                "id": "QSK-054",
+                                "name": "Black Miasma",
+                                "race": [
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
                                     "[Enter] >>> Each other player discards a card.",
                                     "{Rest}, {B}, banish a Rat resonator without \u00abMythic\u00bb: Draw X cards, where X is the ATK of that resonator divided by 100.",
                                     "Rest a J/ruler you control: Recover this card.",
@@ -202962,10 +203248,138 @@
                             },
                             {
                                 "abilities": [
+                                    "[Quickcast]",
+                                    "[Flying]",
+                                    "You gain [Barrier].",
+                                    "Resonators you control gain \"[Demise] >>> Each other player loses 100 life. You gain 100 life.\".",
+                                    "[Enter] >>> Search your deck for an addition card with \"Altar\" in its name and put it into the field, then shuffle your deck."
+                                ],
+                                "artist": "ShiroYayoi",
+                                "ATK": "400",
+                                "colour": [
+                                    "W",
+                                    "B"
+                                ],
+                                "cost": "{W}{B}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"In the meantime, the Fleureties attempted to capture the demonic essences of the Deadly Sins, but only succeeded in capturing and sealing Lust on an altar.\" -Chronicles of Yomidgard, vol. XVI",
+                                "fowID": "",
+                                "id": "QSK-071",
+                                "name": "Fleurety",
+                                "race": [
+                                    "Fallen Angel",
+                                    "Valkyrie"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Paradoxical",
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "+2: Look at the top four cards of your deck. Put two cards from among them into your hand, then shuffle your deck. Each other player expels two cards from their hand.",
+                                    "-X: You may play an additional willpower ability of this card this turn. Perform the following effect X times - Choose a J/resonator. This card deals 600 damage to that J/resonator.",
+                                    "-4: Put the top six cards of your deck into your graveyard. Chant cards in your graveyard gain [Remnant] until end of turn. Produce six wills in any combination of {R} and/or {U}.",
+                                    "[Judgment] {R}{U}{1}. Play this judgment process only if there are six willpower counters on this card."
+                                ],
+                                "artist": "douzen",
+                                "ATK": "",
+                                "colour": [
+                                    "R",
+                                    "U"
+                                ],
+                                "cost": "{R}{U}{2}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "",
+                                "fowID": "",
+                                "id": "QSK-072",
+                                "name": "Primordial Evil, Varkuzhal",
+                                "race": [
+                                    "Demonic",
+                                    "Flame Spirit",
+                                    "God"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Warden"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "+4: This card becomes a [1800/1800] with \"Whenever this card deals damage to a player >>> That player gains \"You cannot gain life.\" until end of game.\" until end of turn.",
+                                    "-5: This card deals 1800 damage divided as you chose among any number of target players of J/resonators. You may discard your hand. If you do, draw three cards.",
+                                    "-9: Each other player with 2000 or less life loses the game.",
+                                    "[Blood Trail]",
+                                    "[Flying]",
+                                    "[Aegis]"
+                                ],
+                                "artist": "douzen",
+                                "ATK": "",
+                                "colour": [
+                                    "R",
+                                    "U"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "",
+                                "fowID": "",
+                                "id": "QSK-072J",
+                                "name": "Varkuzhal, the Archenemy",
+                                "race": [
+                                    "Archenemy",
+                                    "Demonic",
+                                    "God"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "J-Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
+                                    "[Aegis]",
+                                    "Release the [Seal] abilities of wind entities or spells you control.",
+                                    "The first time you would draw a card this turn, you may put a card from your graveyard into your hand instead.",
+                                    "{Rest} or {U}{G}: Draw a card. Gain a water/wind will coin token. Play this ability only once per turn."
+                                ],
+                                "artist": "haniwa",
+                                "ATK": "",
+                                "colour": [
+                                    "U",
+                                    "G"
+                                ],
+                                "cost": "{U}{G}{1}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"My essence was stolen from me. But now, I choose to give it to you.\" \"I'll keep my promise.\" \"Thank you, Nero.\" \"Thank you, Hollow. I mean, Flute! I'm sorry!\" \"Don't be. I am both, my friend. Forever.\" -Flute and Nero",
+                                "fowID": "",
+                                "id": "QSK-075",
+                                "name": "Heir to the Legacy of Time",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Addition"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
+                            },
+                            {
+                                "abilities": [
                                     "[Vileborn] (4)",
                                     "You pay {B} less to play this card if you are not the turn player.",
                                     "As this card enters the field, name a card. Cards that share a name with the named card lose all non-will activate abilities and all named abilities in all areas as long as this card is in the field.",
-                                    "Resonators you don't control gain \"[Demise] >>> Remove this card ib a graveyard from the game.\"."
+                                    "Resonators you don't control gain \"[Demise] >>> Remove this card in a graveyard from the game.\"."
                                 ],
                                 "artist": "KEIICHIRO ITO",
                                 "ATK": "800",
@@ -203109,7 +203523,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203139,7 +203553,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203374,7 +203788,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203440,7 +203854,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203476,7 +203890,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203508,7 +203922,7 @@
                                     "Addition"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203539,7 +203953,7 @@
                                     "Chant"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203558,7 +203972,7 @@
                                 "divinity": "",
                                 "flavour": "\"The last key, the Meridian Key, was kept by the Goddess Velmar herself, nailing it to the door in the center of Yomidgard. It is said that she guards it until someone gathers the other keys.\" -Chronicles of Yomidgard, vol. XXIX",
                                 "fowID": "",
-                                "id": "QSK-095",
+                                "id": "QSK-096",
                                 "name": "The Meridian Key",
                                 "race": [
                                     "Arcane Item",
@@ -203569,7 +203983,7 @@
                                     "Regalia"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
