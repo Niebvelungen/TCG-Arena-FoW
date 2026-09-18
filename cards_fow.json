@@ -182133,6 +182133,58 @@
     "ATK": "500",
     "DEF": "500"
   },
+  "QSK-069": {
+    "id": "QSK-069",
+    "name": "Warlock Duel in Dragonoid District",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Warlock Duel in Dragonoid District",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-069.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "U"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "W",
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-070": {
+    "id": "QSK-070",
+    "name": "Larinca and Lionel's Furtive Kiss",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Larinca and Lionel's Furtive Kiss",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-070.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "G"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W",
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
   "QSK-071": {
     "id": "QSK-071",
     "name": "Fleurety",
@@ -182196,6 +182248,58 @@
     "isHorizontal": false,
     "cost": 0
   },
+  "QSK-073": {
+    "id": "QSK-073",
+    "name": "Demonic Descending Flame",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Demonic Descending Flame",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-073.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "G"
+    ],
+    "Card type": "Chant - Rune",
+    "Color identity": [
+      "R",
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-074": {
+    "id": "QSK-074",
+    "name": "Hutriel's Fall into Wrath",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Hutriel's Fall into Wrath",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-074.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "B"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "R",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
   "QSK-075": {
     "id": "QSK-075",
     "name": "Heir to the Legacy of Time",
@@ -182217,6 +182321,32 @@
     "Color identity": [
       "U",
       "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-076": {
+    "id": "QSK-076",
+    "name": "Forbidden Summoning",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Forbidden Summoning",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-076.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "B"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U",
+      "B"
     ],
     "set": "qsk",
     "isHorizontal": false,
@@ -182431,6 +182561,38 @@
     "cost": 0,
     "ATK": "600",
     "DEF": "600"
+  },
+  "QSK-083": {
+    "id": "QSK-083",
+    "name": "Paradoxical Interdimensional Adventure",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Paradoxical Interdimensional Adventure",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-083.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "W",
+      "R",
+      "U",
+      "G",
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
   },
   "QSK-084": {
     "id": "QSK-084",
@@ -182810,6 +182972,30 @@
       "U",
       "G",
       "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "QSK-095": {
+    "id": "QSK-095",
+    "name": "Crystallization of Velmar's Emotion",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "Crystallization of Velmar's Emotion",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-095.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "V"
     ],
     "set": "qsk",
     "isHorizontal": false,

@@ -201424,7 +201424,7 @@
                                     "Chant"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -201456,7 +201456,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -201484,7 +201484,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -201543,7 +201543,7 @@
                                     "Regalia"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -201566,6 +201566,61 @@
                                 "rarity": "R",
                                 "type": [
                                     "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Harmony] (Whenever a player plays a light spell, a water spell, or a wind spell >>> Put a [+100/+100] counter on this card.)",
+                                    "[Enter] >>> Look at the top five cards of your deck. Reveal a Knight resonator card from among them and put it into your hand. Put the rest on the bottom of your deck in any order."
+                                ],
+                                "artist": "MARUYAMA RUI",
+                                "ATK": "300",
+                                "colour": [
+                                    "W"
+                                ],
+                                "cost": "{W}",
+                                "DEF": "300",
+                                "divinity": "",
+                                "flavour": "\"We need reliable soldiers, who don't run away when things get tough, but thrive in adversity.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-007",
+                                "name": "Velmardian Recruiter",
+                                "race": [
+                                    "Knight"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] \"Eternal Pact with Amon\"\n- Whenever a source you control deals damage to a resonator you control >>> That resonator gains [+200/0] until end of turn.",
+                                    "{Rest} or {R}: Destroy target damaged resonator. Play this ability only once per turn."
+                                ],
+                                "artist": "gozz",
+                                "ATK": "500",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{R}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"The fire within us is always quenched, but our scars are a symbol of our greatest strength.\" -Amon",
+                                "fowID": "",
+                                "id": "QSK-008",
+                                "name": "Amon's Beast of Dichroite",
+                                "race": [
+                                    "Beast",
+                                    "Demon"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
                                 ],
                                 "willpower": "",
                                 "wind_new": false
@@ -201624,7 +201679,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -201980,6 +202035,61 @@
                             },
                             {
                                 "abilities": [
+                                    "[Multi Strike]",
+                                    "[Enter] or [Demise] (When this card is put into a graveyard from the field.) >>> This card deals X00 damage to target resonator you don't control and to its controller, where X is the number of Knight resonators you control multiplied by two."
+                                ],
+                                "artist": "M ganzy",
+                                "ATK": "700",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}{2}",
+                                "DEF": "700",
+                                "divinity": "",
+                                "flavour": "\"Devotion and fanaticism are separated by a fine line, and unfortunately, it's very easy to cross it.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-022",
+                                "name": "Velmardian Crusader",
+                                "race": [
+                                    "Knight"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Harmony] (Whenever a player plays a light spell, a water spell, or a wind spell >>> Put a [+100/+100] counter on this card.)",
+                                    "Whenever a Knight resonator enters the field >>> Trigger this card's [Harmony] ability.",
+                                    "{Rest} or {U}: Look at the top card of your deck. If it is an Augur or Knight resonator card, you may play it."
+                                ],
+                                "artist": "hatarisu",
+                                "ATK": "400",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{2}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"They have survived countless battles by being prepared for any situation. Let's learn from them.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-023",
+                                "name": "Battle-Hardened Patrol",
+                                "race": [
+                                    "Knight"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
                                     "Choose up to two;\n- Put a card named \"The Road to the Princess of Love\" or \"The Mirage Key\" from your hand or graveyard into the field.\n- Put X [200/200] water Doll resonator tokens with \"[Demise] >>> You lose 400 life.\" into the field under each player's control.\n- Search your deck for a warden card with \"Morgana\" in its name and put it into your ruler area, then shuffle your deck. If you do, put X willpower counters on it."
                                 ],
                                 "artist": "Muraichi Suzume",
@@ -202219,6 +202329,36 @@
                             },
                             {
                                 "abilities": [
+                                    "[Aegis]",
+                                    "If an effect would increase ATK and/or DEF of J/resonators you don't control, it decreases that much instead.",
+                                    "[Reunited] \"Eternal Pact with Python\"\n- Entities targeted by spells or abilities you control this turn cannot be recovered in any way as long as this card is in the field.",
+                                    "{Rest}: Target resonator gains [-500/0] until end of turn. Rest it."
+                                ],
+                                "artist": "ishishou",
+                                "ATK": "400",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{U}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"She carries our will.\" -Lilith and Python",
+                                "fowID": "",
+                                "id": "QSK-031",
+                                "name": "Lilim Gea, Heir of Lilith and Python",
+                                "race": [
+                                    "Demon",
+                                    "Gorgon"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
                                     "[Rise] (Whenever this card attacks >>> Foresee 1. Reveal the top card of your deck. If it is a water card or if it has [Rise], put two [+100/+100] counters on this card.)",
                                     "[Enter] >>> Put a water Doll regalia token with \"[Demise] >>> You lose 400 life.\" into the field. If you do and you played this card, swap the control of target resonator your opponent controls and that regalia token."
                                 ],
@@ -202448,6 +202588,37 @@
                             },
                             {
                                 "abilities": [
+                                    "[Enraging] (Whenever this card attacks >>> Target J/resonator must block this turn if able and it gains \"This card can block while rested.\" until end of turn.)",
+                                    "[Aegis]",
+                                    "[Reunited] \"Eternal Pact with Moloch\"\n- Resonators must attack this card if able.",
+                                    "{3}: This card's ATK becomes 0 until end of turn. This ability can be played by any player."
+                                ],
+                                "artist": "Hugos",
+                                "ATK": "1000",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{G}{1}",
+                                "DEF": "800",
+                                "divinity": "",
+                                "flavour": "\"It is violent and territorial. I hate it, but it's good at controlling the Eternal Infestation, so I tolerate it.\" -Moloch",
+                                "fowID": "",
+                                "id": "QSK-040",
+                                "name": "Fungibian Wrangler of Moloch",
+                                "race": [
+                                    "Demon",
+                                    "Frog",
+                                    "Fungus"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
                                     "This spell or entity cannot be targeted by water spells or abilities.",
                                     "When another player plays an automatic of a resonator >>> You may expel this card. If you do, replace the effect text of that ability with \"Expel this card.\".",
                                     "<Encore> At the beginning of your main phase >>> Banish this card unless you pay {G} for each time you have played an <Encore> ability of this card this game."
@@ -202503,7 +202674,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -202739,6 +202910,33 @@
                                 "type": [
                                     "Paradoxical",
                                     "J-Ruler"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Resonators cannot attack or block this card if you control a magic stone with the wind magic stone type.",
+                                    "[Reunited] \"Matelda\"\n- Knight resonators you control gain \"{Rest}: Produce {W}, {R}, {U}, {G}, or {B}. Spend this will only to play Knight resonator spells.\"."
+                                ],
+                                "artist": "uekino aroe",
+                                "ATK": "300",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}{G}",
+                                "DEF": "300",
+                                "divinity": "",
+                                "flavour": "\"The scouts patrol our borders from the outside. Although they always return, one day, they may not.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-050",
+                                "name": "Velmardian Wayfinder",
+                                "race": [
+                                    "Knight"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
                                 ],
                                 "willpower": "",
                                 "wind_new": false
@@ -203126,6 +203324,33 @@
                             },
                             {
                                 "abilities": [
+                                    "[Reunited] \"Matelda\"\n- [Enter] >>> Copy this card, except that the copy doesn't trigger its [Enter] abilities.",
+                                    "[Anathema]\n- This card gains [+200/+200].\n- {Rest} or {B}: Each other player loses 300 life."
+                                ],
+                                "artist": "Yukue Roma",
+                                "ATK": "300",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}{1}",
+                                "DEF": "200",
+                                "divinity": "",
+                                "flavour": "\"I have troops ready even for dark purposes. I must have them, even if I don't like their methods.\" -Queen Matelda",
+                                "fowID": "",
+                                "id": "QSK-063",
+                                "name": "Nightwhisper Knights",
+                                "race": [
+                                    "Knight"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
                                     "You may have any number of copies of this card in your deck.",
                                     "[Reunited] \"Saint Eclair\"\n- {B}, reveal this card from your hand and keep it revealed until end of turn: Destroy target non-magic stone light entity.",
                                     "[Enter] >>> Put X [+100/+100] counters on this card, where X is the number of Rat resonator cards you control in public zones.",
@@ -203149,6 +203374,37 @@
                                 ],
                                 "rarity": "SR",
                                 "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Drain]",
+                                    "[Reunited] \"Eternal Pact with Beelzebub\"\n- {Rest}: Move all [-100/-100] counters from target resonator to another target resonator.",
+                                    "[Enter] >>> Put two [+100/+100] counters on this card."
+                                ],
+                                "artist": "Nolly Tokiwa",
+                                "ATK": "400",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"Spread yourselves across Yomidgard, my offspring!\" -Beelzebub",
+                                "fowID": "",
+                                "id": "QSK-065",
+                                "name": "Spawn of Beelzebub",
+                                "race": [
+                                    "Demon",
+                                    "Insect",
+                                    "Vampire"
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Paradoxical",
                                     "Resonator"
                                 ],
                                 "willpower": "",
@@ -203248,6 +203504,63 @@
                             },
                             {
                                 "abilities": [
+                                    "You cannot play resonator spells.",
+                                    "You pay {W}{R}{U}{G}{B} less to play mono-attribute chant spells.",
+                                    "Mono-attribute chant spells that share an attribute with a J/ruler or warden you control gain [Untouchable] in all zones.",
+                                    "Wardens you control gain \"You may play an additional willpower ability of this card this turn as though none of its willpower abilities have been played this turn.\"."
+                                ],
+                                "artist": "Nolly Tokiwa",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "U"
+                                ],
+                                "cost": "{W}{U}{U}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"You always secretly interfered in my magic duels, Threvn! Not anymore!\" \"You should have stayed dead, class rep!\" -Siphone and Threvn",
+                                "fowID": "",
+                                "id": "QSK-069",
+                                "name": "Warlock Duel in Dragonoid District",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Addition"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "If you control a J/ruler with \"Larinca\" in its name, put the top card of your magic stone deck into the field rested.",
+                                    "If you control a J-ruler or warden with \"Lionel\" in its name, put two willpower counters on it.",
+                                    "You gain \"Whenever a resonator enters the field under your control >>> Draw a card.\" until end of turn."
+                                ],
+                                "artist": "NEGI",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "G"
+                                ],
+                                "cost": "{W}{G}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"You always say the most beautiful things to me.\" \"I'm sorry... I didn't mean to make you uncomfortable.\" \"That's not it...\" \"Then what is it?\" \"Just shut up and kiss me, idiot!\" -Larinca and Lionel",
+                                "fowID": "",
+                                "id": "QSK-070",
+                                "name": "Larinca and Lionel's Furtive Kiss",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
                                     "[Quickcast]",
                                     "[Flying]",
                                     "You gain [Barrier].",
@@ -203277,7 +203590,7 @@
                                     "Resonator"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203309,7 +203622,7 @@
                                     "Warden"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203343,7 +203656,65 @@
                                     "J-Ruler"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Remnant]",
+                                    "This card cannot be canceled.",
+                                    "Choose up to five;\n- Destroy target addition.\n- Destroy target J-ruler.\n- Destroy target regalia.\n- Destroy target resonator.\n- Destroy target warden."
+                                ],
+                                "artist": "gekko",
+                                "ATK": "",
+                                "colour": [
+                                    "R",
+                                    "G"
+                                ],
+                                "cost": "{R}{R}{G}",
+                                "DEF": "",
+                                "divinity": 3,
+                                "flavour": "\"If this is the godly power hidden in my blood, then I will embrace it... if it means destroying you!\" -Nero",
+                                "fowID": "",
+                                "id": "QSK-073",
+                                "name": "Demonic Descending Flame",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Chant",
+                                    "Rune"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "[Quickcast]",
+                                    "Players cannot gain life.",
+                                    "[Enter] >>> Destroy each warden with \"Hutriel\" in its name. Remove each light addition, regalia, or resonator you don't control from the game.",
+                                    "God's Art \"Wrath of Barust\" {R}: Trigger this card's [Enter] abilities."
+                                ],
+                                "artist": "j-peg",
+                                "ATK": "",
+                                "colour": [
+                                    "R",
+                                    "B"
+                                ],
+                                "cost": "{R}{B}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"The Goddess never answers... and her chosen is not an angel... That's...\" \"Unfair?\" \"YES!\" \"Unleash your wrath, Hutriel! FALL!\" -Hutriel and Barust",
+                                "fowID": "",
+                                "id": "QSK-074",
+                                "name": "Hutriel's Fall into Wrath",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Addition"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203372,7 +203743,35 @@
                                     "Addition"
                                 ],
                                 "willpower": "",
-                                "wind_new": true
+                                "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "Search your deck for three Gorgon cards with different names, reveal them and put them into your hand, then shuffle your deck. Remove this card from the game as it resolves. If you do, it gains \"Gorgon resonators you control gain [+200/+200].\" as long as it is in your removed area.",
+                                    "[Reunited] (J-ruler with \"Valentina\" in its name)\n- Put up to three Gorgon cards with different names from your hand into the field."
+                                ],
+                                "artist": "ishishou",
+                                "ATK": "",
+                                "colour": [
+                                    "U",
+                                    "B"
+                                ],
+                                "cost": "{U}{U}{B}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"I have welcomed anyone who worshipped me. But for the inhabitants of Tar Swamp... I have a special place in my heart for them.\" -Valentina",
+                                "fowID": "",
+                                "id": "QSK-076",
+                                "name": "Forbidden Summoning",
+                                "race": [
+                                    "Mage Art"
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Chant"
+                                ],
+                                "willpower": "",
+                                "wind_new": false
                             },
                             {
                                 "abilities": [
@@ -203554,6 +203953,35 @@
                                 ],
                                 "willpower": "",
                                 "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "<Questing> [Enter] >>> If you control three multi-attribute entities, and the number of prismatic entities you control is equal to or higher than the number of prismatic entities your opponent controls, take an extra turn after this one. Each game, only one <Questing> ability triggers per player."
+                                ],
+                                "artist": "OJONPA",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "R",
+                                    "U",
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{W}{R}{U}{G}{B}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Are you ready to embark on the quest of your life?\" -Goddess Velmar",
+                                "fowID": "",
+                                "id": "QSK-083",
+                                "name": "Paradoxical Interdimensional Adventure",
+                                "race": [
+                                ],
+                                "rarity": "R",
+                                "type": [
+                                    "Addition"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
                             },
                             {
                                 "abilities": [
@@ -203954,6 +204382,33 @@
                                 ],
                                 "willpower": "",
                                 "wind_new": false
+                            },
+                            {
+                                "abilities": [
+                                    "This card cannot be canceled.",
+                                    "Counters on rulers become limited counters.",
+                                    "Cards you don't control in a deck, graveyard, magic stone deck, removed area, or sideboard cannot move to the chase area, to a hand, to the field, or to a ruler area unless they were put from the top of a deck into a hand by the effect of an extension rule card, drawn from a deck, or called from a magic stone deck."
+                                ],
+                                "artist": "Azami datto",
+                                "ATK": "",
+                                "colour": [
+                                    "V"
+                                ],
+                                "cost": "{1}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"To you, Nero, I give the essence of one of my emotions. May its light remind you, wherever you are, that you will never be alone.\" -Goddess Velmar",
+                                "fowID": "",
+                                "id": "QSK-095",
+                                "name": "Crystallization of Velmar's Emotion",
+                                "race": [
+                                ],
+                                "rarity": "N",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": "",
+                                "wind_new": true
                             },
                             {
                                 "abilities": [
