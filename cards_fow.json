@@ -180735,6 +180735,62 @@
     "isHorizontal": false,
     "cost": 0
   },
+  "QSK-007": {
+    "id": "QSK-007",
+    "name": "Velmardian Recruiter",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Velmardian Recruiter",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-007.jpg",
+        "ATK": "300",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "300"
+  },
+  "QSK-008": {
+    "id": "QSK-008",
+    "name": "Amon's Beast of Dichroite",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Amon's Beast of Dichroite",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-008.jpg",
+        "ATK": "500",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "400"
+  },
   "QSK-009": {
     "id": "QSK-009",
     "name": "Armsmelter Militia",
@@ -181078,6 +181134,62 @@
     "ATK": "500",
     "DEF": "500"
   },
+  "QSK-022": {
+    "id": "QSK-022",
+    "name": "Velmardian Crusader",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Velmardian Crusader",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-022.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "QSK-023": {
+    "id": "QSK-023",
+    "name": "Battle-Hardened Patrol",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Battle-Hardened Patrol",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-023.jpg",
+        "ATK": "400",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "600"
+  },
   "QSK-024": {
     "id": "QSK-024",
     "name": "Close Ranks, Puppet Dolls!",
@@ -181263,6 +181375,34 @@
     "isHorizontal": false,
     "cost": 0,
     "ATK": "0",
+    "DEF": "600"
+  },
+  "QSK-031": {
+    "id": "QSK-031",
+    "name": "Lilim Gea, Heir of Lilith and Python",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Lilim Gea, Heir of Lilith and Python",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-031.jpg",
+        "ATK": "400",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
     "DEF": "600"
   },
   "QSK-032": {
@@ -181468,6 +181608,34 @@
     "set": "qsk",
     "isHorizontal": false,
     "cost": 0
+  },
+  "QSK-040": {
+    "id": "QSK-040",
+    "name": "Fungibian Wrangler of Moloch",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Fungibian Wrangler of Moloch",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-040.jpg",
+        "ATK": "1000",
+        "DEF": "800"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1000",
+    "DEF": "800"
   },
   "QSK-041": {
     "id": "QSK-041",
@@ -181707,6 +181875,34 @@
     "set": "qsk",
     "isHorizontal": false,
     "cost": 0
+  },
+  "QSK-050": {
+    "id": "QSK-050",
+    "name": "Velmardian Wayfinder",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Velmardian Wayfinder",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-050.jpg",
+        "ATK": "300",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "300"
   },
   "QSK-051": {
     "id": "QSK-051",
@@ -182027,6 +182223,34 @@
     "isHorizontal": false,
     "cost": 0
   },
+  "QSK-063": {
+    "id": "QSK-063",
+    "name": "Nightwhisper Knights",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Nightwhisper Knights",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-063.jpg",
+        "ATK": "300",
+        "DEF": "200"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "200"
+  },
   "QSK-064": {
     "id": "QSK-064",
     "name": "Rat Infestation",
@@ -182054,6 +182278,34 @@
     "cost": 0,
     "ATK": "200",
     "DEF": "200"
+  },
+  "QSK-065": {
+    "id": "QSK-065",
+    "name": "Spawn of Beelzebub",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Spawn of Beelzebub",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-065.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "qsk",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
   },
   "QSK-066": {
     "id": "QSK-066",
