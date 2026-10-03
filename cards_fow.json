@@ -183404,6 +183404,451 @@
     "isHorizontal": false,
     "cost": 0
   },
+  "CPB-001": {
+    "id": "CPB-001",
+    "name": "Gem Blade Ruby",
+    "type": "Paradoxical Resonator",
+    "face": {
+      "front": {
+        "name": "Gem Blade Ruby",
+        "type": "Paradoxical Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-001.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R"
+    ],
+    "Card type": "Paradoxical Resonator",
+    "Color identity": [
+      "W",
+      "R"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-002": {
+    "id": "CPB-002",
+    "name": "Gloria's Castle Town",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Gloria's Castle Town",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-002.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "U"
+    ],
+    "Card type": "Paradoxical Addition",
+    "Color identity": [
+      "W",
+      "U"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-003": {
+    "id": "CPB-003",
+    "name": "Portal in the Woods",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Portal in the Woods",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-003.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Paradoxical Special Wind Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-004": {
+    "id": "CPB-004",
+    "name": "Schrödinger",
+    "type": "Sub_Ruler",
+    "face": {
+      "front": {
+        "name": "Schrödinger",
+        "type": "Sub_Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-004.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "B"
+    ],
+    "Card type": "Paradoxical Sub-Ruler",
+    "Color identity": [
+      "W",
+      "B"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-005": {
+    "id": "CPB-005",
+    "name": "Crossroad of Worlds",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Crossroad of Worlds",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-005.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "U"
+    ],
+    "Card type": "Paradoxical Addition",
+    "Color identity": [
+      "R",
+      "U"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-006": {
+    "id": "CPB-006",
+    "name": "Flying Cloud",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Flying Cloud",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-006.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "G"
+    ],
+    "Card type": "Paradoxical Addition",
+    "Color identity": [
+      "R",
+      "G"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-007": {
+    "id": "CPB-007",
+    "name": "Interdimensional Monarch, Gill Lapis",
+    "type": "Paradoxical Warden",
+    "face": {
+      "front": {
+        "name": "Interdimensional Monarch, Gill Lapis",
+        "type": "Paradoxical Warden",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-007.jpg"
+      },
+      "back": {
+        "name": "Gill Lapis, the Primogenitor",
+        "type": "Paradoxical J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-007J.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "B"
+    ],
+    "Card type": "Paradoxical Warden",
+    "Color identity": [
+      "R",
+      "B"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-008": {
+    "id": "CPB-008",
+    "name": "Invasion Ship, Golden Hind",
+    "type": "Paradoxical Regalia",
+    "face": {
+      "front": {
+        "name": "Invasion Ship, Golden Hind",
+        "type": "Paradoxical Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-008.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Paradoxical Regalia",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-009": {
+    "id": "CPB-009",
+    "name": "The Elegant Mikage Sisters",
+    "type": "Paradoxical Resonator",
+    "face": {
+      "front": {
+        "name": "The Elegant Mikage Sisters",
+        "type": "Paradoxical Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-009.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "B"
+    ],
+    "Card type": "Paradoxical Resonator",
+    "Color identity": [
+      "U",
+      "B"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-010": {
+    "id": "CPB-010",
+    "name": "Intervention of Reality",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Intervention of Reality",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-010.jpg"
+      }
+    },
+    "Colors": [
+      "G",
+      "B"
+    ],
+    "Card type": "Paradoxical Addition",
+    "Color identity": [
+      "G",
+      "B"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-011": {
+    "id": "CPB-011",
+    "name": "Sirocco, Lionel's Best Friend",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Sirocco, Lionel's Best Friend",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-011.jpg",
+        "ATK": "300",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "300"
+  },
+  "CPB-012": {
+    "id": "CPB-012",
+    "name": "Monarch's Abrading Spear",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Monarch's Abrading Spear",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-012.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-013": {
+    "id": "CPB-013",
+    "name": "Offerings at Kiki's Altar",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "Offerings at Kiki's Altar",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-013.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "U"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-014": {
+    "id": "CPB-014",
+    "name": "Kukunochi, Blade of Tsukuyomi",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Kukunochi, Blade of Tsukuyomi",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-014.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "CPB-015": {
+    "id": "CPB-015",
+    "name": "Yoh-Vombis Psychic Leeches",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Yoh-Vombis Psychic Leeches",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-015.jpg",
+        "ATK": "100",
+        "DEF": "200"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "100",
+    "DEF": "200"
+  },
+  "CPB-016": {
+    "id": "CPB-016",
+    "name": "World Ender",
+    "type": "Sub_Ruler",
+    "face": {
+      "front": {
+        "name": "World Ender",
+        "type": "Sub_Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-016.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical Sub-Ruler",
+    "Color identity": [
+      "B"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "CPB-017": {
+    "id": "CPB-017",
+    "name": "Black Moon's Memoria",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Black Moon's Memoria",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/CPB-017.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Paradoxical Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "cpb",
+    "isHorizontal": false,
+    "cost": 0
+  },
   "MP03-001": {
     "id": "MP03-001",
     "name": "Hermes, Messenger of the Gods",

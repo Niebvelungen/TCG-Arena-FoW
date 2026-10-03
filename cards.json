@@ -204614,6 +204614,548 @@
                         ],
                         "code": "QSK",
                         "name": "The Quest of the Seven Keys"
+                    },
+					{
+                        "cards": [
+                            {
+                                "abilities": [
+                                    "[Quickcast]",
+                                    "[Blood Trail]",
+                                    "[Reunited] \"Taegrus\"",
+                                    "- You may banish two gems rather than pay the cost of the first or second Panda spell you play this turn, or pay the cost of this card if it is played from your removed area.",
+                                    "- {R}, reveal this card from your hand: Put this card into the field. If you do, at end of turn >>> Remove it from the game.",
+                                    "[Enter] >>> Draw a card. Gain a gem of any attribute."
+                                ],
+                                "artist": "Misa Tsutsui",
+                                "ATK": "600",
+                                "colour": [
+                                    "W",
+                                    "R"
+                                ],
+                                "cost": "{W}{W}{R}",
+                                "DEF": "600",
+                                "divinity": "",
+                                "flavour": "\"Orunai? I like it. We could visit the panda kingdom of Sasaru.\" -Xander",
+                                "fowID": "",
+                                "id": "CPB-001",
+                                "name": "Gem Blade Ruby",
+                                "race": [
+                                    "Panda"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Resonator"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "[Quickcast]",
+                                    "[Barrier] (Total cost 2 or less)",
+                                    "Non-Human resonators you don't control gain [-500/0].",
+                                    "[Reunited] \"Charlotte\"",
+                                    "- Treat this entity as a J/ruler card with \"Charlotte\" in its name.",
+                                    "- When this card is discarded by an activate ability of a J/ruler you control >>> Cancel target non-Human resonator spell. If you do, put a [200/200] light Human resonator token into the field.",
+                                    "{Rest}: Draw a card, then discard a card."
+                                ],
+                                "artist": "Fushikaden K.K.",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "U"
+                                ],
+                                "cost": "{W}{U}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"I've been to Attoractia before. It's a dangerous, beautiful place.\" -Xander",
+                                "fowID": "",
+                                "id": "CPB-002",
+                                "name": "Gloria's Castle Town",
+                                "race": [
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Addition"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "[Reunited] (Elf J/ruler with \"Letoliel\" in its name)",
+                                    "- At end of turn >>> If you control three or less Elf resonator tokens, put a [100/100] wind Elf resonator token into the field.",
+                                    "Non-Human resonators you don't control gain [-500/0].",
+                                    "{Rest}: If you control an Elf J/ruler, produce {W}, {G}, or {M}. If you spend this will to play an Elf spell, it cannot be cancelled.",
+                                    "{Rest}, {M}: Draw two cards."
+                                ],
+                                "artist": "mita kura",
+                                "ATK": "",
+                                "colour": [
+                                    "V"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Lemuria is a good choice. Lady Ane Letoliel is a friend of mine.\" -Xander",
+                                "fowID": "",
+                                "id": "CPB-003",
+                                "name": "Portal in the Woods",
+                                "race": [
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Special Wind Magic Stone"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "[Aid] \"Dark Alice\" or \"Ecila\" or \"Girl in Twilight Garb\"",
+                                    "Extension Rules, J/rulers, or Sub-rulers cannot lose their abilities.",
+                                    "{Rest}: Put a darkness regalia token named \"Schr\u00f6dinger's Box\" with \u00abMythic\u00bb and \"{Rest}, banish this card: Produce {W} or {B}. Spend this will only to play activate abilities, judgment or warden processes, or Fairy Tale or Mage Art or Shadow spells.\" into the field rested."
+                                ],
+                                "artist": "Matsurika Yoko",
+                                "ATK": "",
+                                "colour": [
+                                    "W",
+                                    "B"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Well, well, well... where did you come from, kitty?\" -Ecila",
+                                "fowID": "",
+                                "id": "CPB-004",
+                                "name": "Schr\u00f6dinger",
+                                "race": [
+                                    "Cat",
+                                    "Shadow"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Sub-Ruler"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "This spell cannot be targeted by water spells.",
+                                    "Each other player pays {R} more to play spells they own from a non-hand area.",
+                                    "[Reunited] \"Alice\"",
+                                    "- While you are searching your deck, you may rest this card. If you do, you may play a card from your deck.",
+                                    "[Mastery] (Water J/ruler with \"Alice\" in its name)"
+                                ],
+                                "artist": "Nagi-nyan",
+                                "ATK": "",
+                                "colour": [
+                                    "R",
+                                    "U"
+                                ],
+                                "cost": "{R}{U}{U}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Even 3,000 years after her death, Alice's magic continues to distort the Dimensional Void. Is that a dragon?!\" -Scheherazade",
+                                "fowID": "",
+                                "id": "CPB-005",
+                                "name": "Crossroad of Worlds",
+                                "race": [
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Addition"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "Abilities or spells you control and this card cannot be targeted.",
+                                    "Wind J-rulers you control gain [+300/+300] and [Flying].",
+                                    "[Reunited] \"Monkey King\" or \"Sun Wukong\"",
+                                    "- [Mastery] \"Staff of the Monkey God\"",
+                                    "{Rest}, {R}: Search your deck or hand for a wind Myth card and put it into the field, then shuffle this card into its owner's deck."
+                                ],
+                                "artist": "Nagi-nyan",
+                                "ATK": "",
+                                "colour": [
+                                    "R",
+                                    "G"
+                                ],
+                                "cost": "{R}{R}{R}{G}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"The scenery is better from a flying perspective, even in this hideous place Lapis sent me to. It was called Millennia? Whatever.\" -Sun Wukong",
+                                "fowID": "",
+                                "id": "CPB-006",
+                                "name": "Flying Cloud",
+                                "race": [
+                                    "Myth"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Addition"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "+1: Remove two willpower counters from up to one warden or J-ruler. If you are the turn player, look at your opponent's hand and choose a card from among them. They remove the chosen card from the game.",
+                                    "-2: Choose a race. Remove each resonator you don't control of the chosen race with ATK 1000 or less and the top two cards of your opponent's deck from the game.",
+                                    "You may play the judgment or warden process of this card any time you could play a card with [Quickcast]. If you do, you may play willpower abilities of this card any time you could play a card with [Quickcast] this turn.",
+                                    "[Judgment] {R}{B}. Play this judgment process only if there are four willpower counters on this card."
+                                ],
+                                "artist": "Nem",
+                                "ATK": "",
+                                "colour": [
+                                    "R",
+                                    "B"
+                                ],
+                                "cost": "{R}{B}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "",
+                                "fowID": "",
+                                "id": "CPB-007",
+                                "name": "Interdimensional Monarch, Gill Lapis",
+                                "race": [
+                                    "Conqueror",
+                                    "Wanderer"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Warden"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "+1: This card deals 800 damage to up to two target players or J/resonators. If you control a dual-attribute Conqueror J/ruler without \"Gill Lapis\" in its name, produce {R} or {B}.",
+                                    "+1: Remove the top two cards of your opponent's deck from the game. If you are the turn player and you control a mono-attribute Conqueror J/ruler, they discard a card and you draw a card.",
+                                    "-9: Target player loses X00 life and you gain X00 life, where X is 12 plus the number of cards the chosen target controls in public areas. Players cannot gain life until end of turn.",
+                                    "You may play willpower abilities of this card any time you could play a card with [Quickcast] if this card entered the field this turn."
+                                ],
+                                "artist": "Nem",
+                                "ATK": "1000",
+                                "colour": [
+                                    "R",
+                                    "B"
+                                ],
+                                "cost": "",
+                                "DEF": "1000",
+                                "divinity": "",
+                                "flavour": "",
+                                "fowID": "",
+                                "id": "CPB-007J",
+                                "name": "Gill Lapis, the Primogenitor",
+                                "race": [
+                                    "Conqueror",
+                                    "Wanderer"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical J-Ruler"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "[Defiant] (2)",
+                                    "[Mobilize] (Explorer)",
+                                    "[Aegis]",
+                                    "This card gains [+200/+200] for each magic stone you control.",
+                                    "Remove a willpower counter from a J-ruler or warden you control: Mobilize this card.",
+                                    "[Solo Mode]",
+                                    "[Enter] >>> Rest all resonators you don't control. If your weather is thunderstorm, resonators cannot attack until the beginning of your next turn. This ability cannot be cancelled."
+                                ],
+                                "artist": "kakotomirai",
+                                "ATK": "400",
+                                "colour": [
+                                    "U",
+                                    "G"
+                                ],
+                                "cost": "{U}{G}{1}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"Aeterna is one of the safest dimensions. Even with pirates.\" -Xander",
+                                "fowID": "",
+                                "id": "CPB-008",
+                                "name": "Invasion Ship, Golden Hind",
+                                "race": [
+                                    "Explorer",
+                                    "Ship"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Regalia"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "\u00abMythic\u00bb",
+                                    "[Quickcast]",
+                                    "[Flying]",
+                                    "Activate abilities of Vampire J/rulers with \"Ally\" or \"Mikage\" in their name gain \"As you play this ability, copy it.\" in all zones.",
+                                    "[Reunited] \"Ally of the Black Moon\" or \"Mikage\"",
+                                    "- [Enter] or [Attack] >>> Destroy up to one target damaged resonator you don't control or cancel up to one target resonator spell with total cost 2 or less. If you do and it would be put into a graveyard, put it into the field under your control instead."
+                                ],
+                                "artist": "yuko",
+                                "ATK": "400",
+                                "colour": [
+                                    "U",
+                                    "B"
+                                ],
+                                "cost": "{U}{B}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"Vihnece? No. That's the dimension where vampires dwell.\" -Xander",
+                                "fowID": "",
+                                "id": "CPB-009",
+                                "name": "The Elegant Mikage Sisters",
+                                "race": [
+                                    "Vampire"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Resonator"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "[Enter] >>> Search your deck for a warden card with \"Teller\" in its name and put it into your ruler area, then shuffle.",
+                                    "[Legend] (1)",
+                                    "- You pay {G} less to play this card, Doll spells, or Story chant spells. If you do, it cannot be targeted by water spells.",
+                                    "[Legend] (3)",
+                                    "- If a chant card you control would be put into a graveyard, put it into your extra deck face down instead."
+                                ],
+                                "artist": "ShiroYayoi",
+                                "ATK": "",
+                                "colour": [
+                                    "G",
+                                    "B"
+                                ],
+                                "cost": "{G}{B}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"I'll cause a time-ending event to beat Lapis if I have to!\" -Scheherazade",
+                                "fowID": "",
+                                "id": "CPB-010",
+                                "name": "Intervention of Reality",
+                                "race": [
+                                    "Doll"
+                                ],
+                                "rarity": "MR",
+                                "type": [
+                                    "Paradoxical Addition"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "[Attack] >>> Remove target non-Lion resonator from the game. If you do, put it into the field from your removed area, or it gains \"You may play this card from your removed area.\" as long as it is in another player's removed area.",
+                                    "[Solo Mode]",
+                                    "[Quickcast]",
+                                    "[Harmony]",
+                                    "[Enter] >>> Search your deck for a warden card with \"Lionel\" in its name and put it into your ruler area, then shuffle."
+                                ],
+                                "artist": "",
+                                "ATK": "300",
+                                "colour": [
+                                    "W"
+                                ],
+                                "cost": "{W}{1}",
+                                "DEF": "300",
+                                "divinity": "",
+                                "flavour": "\"My mount is a lion, why would I go into battle on foot?\" -Lionel",
+                                "fowID": "",
+                                "id": "CPB-011",
+                                "name": "Sirocco, Lionel's Best Friend",
+                                "race": [
+                                    "Knight",
+                                    "Lion"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "[Quickcast]",
+                                    "[Remnant]",
+                                    "You pay {1} more to play this card from a graveyard.",
+                                    "This card deals 500 damage to each other player that controls spells in the chase area. You may pay {R}. If you do, draw a card.",
+                                    "[Solo Mode]",
+                                    "If your opponent controls a water or wind spell, spells or abilities that were in the chase area before this spell resolves cannot be targeted until end of turn."
+                                ],
+                                "artist": "",
+                                "ATK": "",
+                                "colour": [
+                                    "R"
+                                ],
+                                "cost": "{R}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "If subtlety isn't enough, magic must be dealt with using brute force.",
+                                "fowID": "",
+                                "id": "CPB-012",
+                                "name": "Monarch's Abrading Spear",
+                                "race": [
+                                    "Ancient Magic"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Chant"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "<Thorough Explorer> While revealing cards by an Exploration effect you control, you may reveal an additional card. You can only perform the effect of one <Thorough Explorer> ability each turn, only once per turn, and only if this card is in your removed area and was removed by an Exploration effect you performed.",
+                                    "{Rest}: If you control a Rogue J/ruler, you may play cards from your removed area until end of turn, then perform Exploration 2.",
+                                    "[Mastery] \"Kiki, Selesta's Partner\""
+                                ],
+                                "artist": "",
+                                "ATK": "",
+                                "colour": [
+                                    "U"
+                                ],
+                                "cost": "{U}{1}",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"As Kiki would have said if it could speak: this made my day!\" -Fierica",
+                                "fowID": "",
+                                "id": "CPB-013",
+                                "name": "Offerings at Kiki's Altar",
+                                "race": [
+                                    "Treasure"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Regalia"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "Cards named \"Chant of Tranquility\" gain [Remnant] in all zones.",
+                                    "[Reunited] \"Kuzunoha\"",
+                                    "- [Quickcast]",
+                                    "- This spell cannot be targeted by water spells or water abilities.",
+                                    "- {Rest}: Produce {W} or {G}. Spend this will only to play spells named \"Chant of Tranquility\" or dual-attribute light/wind spells.",
+                                    "[Enter] >>> Each player banishes an addition with total cost 1."
+                                ],
+                                "artist": "ishishou",
+                                "ATK": "400",
+                                "colour": [
+                                    "G"
+                                ],
+                                "cost": "{G}",
+                                "DEF": "400",
+                                "divinity": "",
+                                "flavour": "\"People dream with the chaos of R'lyeh, but they yearn for order.\" -Rikyu",
+                                "fowID": "",
+                                "id": "CPB-014",
+                                "name": "Kukunochi, Blade of Tsukuyomi",
+                                "race": [
+                                    "Shikigami",
+                                    "Yin-Yang Master"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "[Rise]",
+                                    "[Drain]",
+                                    "[Untouchable]",
+                                    "When a player draws their second card this turn >>> This card deals 200 damage to each player. Draw a card.",
+                                    "Force Resonance <Chaos> and Revolution",
+                                    "- [Enter] >>> Put the top two cards of your magic stone deck into the field. If you do, rest one of them, and they gain \"At the end of turn >>> This card's controller banishes it.\" until end of game."
+                                ],
+                                "artist": "gekko",
+                                "ATK": "100",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "{B}",
+                                "DEF": "200",
+                                "divinity": "",
+                                "flavour": "\"A part of me died in Yoh-Vombis. And that's... no lie.\" -Nyarlathotep",
+                                "fowID": "",
+                                "id": "CPB-015",
+                                "name": "Yoh-Vombis Psychic Leeches",
+                                "race": [
+                                    "Cthulhu",
+                                    "Insect"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Resonator"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "[Aid] \"Gill Lapis, Conqueror\"",
+                                    "Ignore all attribute restrictions of extension rule cards named \"Conquerors of All Dimensions\" during deck construction and setup, and instead you cannot have cards in your deck with attributes other than the attributes of your starting ruler and any other non-starting ruler you start the game with during deck construction and setup.",
+                                    "The Solo Mode of magic stones you control is engaged."
+                                ],
+                                "artist": "Kusanagi Tyouen",
+                                "ATK": "",
+                                "colour": [
+                                    "B"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"I crave for destruction. And you won't stop me anymore.\" -Gill Lapis",
+                                "fowID": "",
+                                "id": "CPB-016",
+                                "name": "World Ender",
+                                "race": [
+                                    "Arcane Item",
+                                    "Weapon"
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Paradoxical Sub-Ruler"
+                                ],
+                                "willpower": ""
+                            },
+                            {
+                                "abilities": [
+                                    "If a player controls a rune deck and an ability whose source is a magic stone would make them pay 100 or 200 life, they pay that much life +100 instead.",
+                                    "{Rest}, pay 200 life: Produce {W}, {R}, {U}, {G} or {B}.",
+                                    "[Solo Mode]",
+                                    "<Hex> Each other entity loses all <Hex> abilities. Each player pays {1} more to play the first rune spell they play this turn."
+                                ],
+                                "artist": "gozz",
+                                "ATK": "",
+                                "colour": [
+                                    "V"
+                                ],
+                                "cost": "",
+                                "DEF": "",
+                                "divinity": "",
+                                "flavour": "\"Enjoy my cursed gift. I've brought it especially for you.\" -Gill Lapis",
+                                "fowID": "",
+                                "id": "CPB-017",
+                                "name": "Black Moon's Memoria",
+                                "race": [
+                                ],
+                                "rarity": "SR",
+                                "type": [
+                                    "Paradoxical Special Magic Stone"
+                                ],
+                                "willpower": ""
+                            }
+                        ],
+                        "code": "CPB",
+                        "name": "Crossroads: The Path Beyond"
                     }
 				]
 			},
