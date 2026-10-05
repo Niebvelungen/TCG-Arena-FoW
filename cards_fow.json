@@ -461,6 +461,25 @@
     "cost": 0,
     "isToken": true
   },
+  "Darkness-Rat-100-100": {
+    "id": "Darkness-Rat-100-100",
+    "name": "Darkness Rat 100 100",
+    "type": "Token",
+    "face": {
+      "front": {
+        "name": "Darkness Rat 100 100",
+        "type": "Token",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Darkness_Rat_100_100.jpg"
+      }
+    },
+    "Card type": "Token",
+    "set": "token",
+    "isHorizontal": false,
+    "cost": 0,
+    "isToken": true
+  },
   "Darkness-Rat-200-200": {
     "id": "Darkness-Rat-200-200",
     "name": "Darkness Rat 200 200",
@@ -510,6 +529,25 @@
         "cost": 0,
         "isHorizontal": false,
         "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Darkness_Regalia.png"
+      }
+    },
+    "Card type": "Token",
+    "set": "token",
+    "isHorizontal": false,
+    "cost": 0,
+    "isToken": true
+  },
+  "Darkness-Regalia-Schrödingers-Box": {
+    "id": "Darkness-Regalia-Schrödingers-Box",
+    "name": "Darkness Regalia Schrödingers Box",
+    "type": "Token",
+    "face": {
+      "front": {
+        "name": "Darkness Regalia Schrödingers Box",
+        "type": "Token",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Darkness_Regalia_Schrödingers_Box.jpg"
       }
     },
     "Card type": "Token",
@@ -1658,6 +1696,25 @@
     "cost": 0,
     "isToken": true
   },
+  "Light-Bug-600-600": {
+    "id": "Light-Bug-600-600",
+    "name": "Light Bug 600 600",
+    "type": "Token",
+    "face": {
+      "front": {
+        "name": "Light Bug 600 600",
+        "type": "Token",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Light_Bug_600_600.jpg"
+      }
+    },
+    "Card type": "Token",
+    "set": "token",
+    "isHorizontal": false,
+    "cost": 0,
+    "isToken": true
+  },
   "Light-Bug-600-600-Flying-Drain": {
     "id": "Light-Bug-600-600-Flying-Drain",
     "name": "Light Bug 600 600 Flying Drain",
@@ -1962,6 +2019,25 @@
     "cost": 0,
     "isToken": true
   },
+  "Light-Human-200-200": {
+    "id": "Light-Human-200-200",
+    "name": "Light Human 200 200",
+    "type": "Token",
+    "face": {
+      "front": {
+        "name": "Light Human 200 200",
+        "type": "Token",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Light_Human_200_200.jpg"
+      }
+    },
+    "Card type": "Token",
+    "set": "token",
+    "isHorizontal": false,
+    "cost": 0,
+    "isToken": true
+  },
   "Light-Human-400-400": {
     "id": "Light-Human-400-400",
     "name": "Light Human 400 400",
@@ -2030,6 +2106,25 @@
         "cost": 0,
         "isHorizontal": false,
         "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Light_Knight_400_400.png"
+      }
+    },
+    "Card type": "Token",
+    "set": "token",
+    "isHorizontal": false,
+    "cost": 0,
+    "isToken": true
+  },
+  "Light-Knight-Harmony-200-200": {
+    "id": "Light-Knight-Harmony-200-200",
+    "name": "Light Knight Harmony 200 200",
+    "type": "Token",
+    "face": {
+      "front": {
+        "name": "Light Knight Harmony 200 200",
+        "type": "Token",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Light_Knight_Harmony_200_200.jpg"
       }
     },
     "Card type": "Token",
@@ -2144,6 +2239,25 @@
         "cost": 0,
         "isHorizontal": false,
         "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Light_Phantom_Beast_400_400.png"
+      }
+    },
+    "Card type": "Token",
+    "set": "token",
+    "isHorizontal": false,
+    "cost": 0,
+    "isToken": true
+  },
+  "Light-Priest-100-400": {
+    "id": "Light-Priest-100-400",
+    "name": "Light Priest 100 400",
+    "type": "Token",
+    "face": {
+      "front": {
+        "name": "Light Priest 100 400",
+        "type": "Token",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Light_Priest_100_400.jpg"
       }
     },
     "Card type": "Token",
@@ -2714,6 +2828,44 @@
         "cost": 0,
         "isHorizontal": false,
         "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Water_Darkness_Sea_Monster_X00_X00.png"
+      }
+    },
+    "Card type": "Token",
+    "set": "token",
+    "isHorizontal": false,
+    "cost": 0,
+    "isToken": true
+  },
+  "Water-Doll-200-200": {
+    "id": "Water-Doll-200-200",
+    "name": "Water Doll 200 200",
+    "type": "Token",
+    "face": {
+      "front": {
+        "name": "Water Doll 200 200",
+        "type": "Token",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Water_Doll_200_200.jpg"
+      }
+    },
+    "Card type": "Token",
+    "set": "token",
+    "isHorizontal": false,
+    "cost": 0,
+    "isToken": true
+  },
+  "Water-Doll-Regalia": {
+    "id": "Water-Doll-Regalia",
+    "name": "Water Doll Regalia",
+    "type": "Token",
+    "face": {
+      "front": {
+        "name": "Water Doll Regalia",
+        "type": "Token",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://niebvelungen.github.io/TCG-Arena-FoW/Images/Tokens/Water_Doll_Regalia.jpg"
       }
     },
     "Card type": "Token",
