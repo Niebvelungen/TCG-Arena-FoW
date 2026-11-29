@@ -187690,5 +187690,3793 @@
     "set": "mp03",
     "isHorizontal": false,
     "cost": 0
+  },
+  "ABC-SD12-000a": {
+    "id": "ABC-SD12-000a",
+    "name": "Arcana Alliance: Light",
+    "type": "Extension_Rule",
+    "face": {
+      "front": {
+        "name": "Arcana Alliance: Light",
+        "type": "Extension_Rule",
+        "cost": 0,
+        "isHorizontal": true,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-000a.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Extension Rule",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": true,
+    "cost": 0
+  },
+  "ABC-SD12-000b": {
+    "id": "ABC-SD12-000b",
+    "name": "Arcana Alliance: Fire",
+    "type": "Extension_Rule",
+    "face": {
+      "front": {
+        "name": "Arcana Alliance: Fire",
+        "type": "Extension_Rule",
+        "cost": 0,
+        "isHorizontal": true,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-000b.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Extension Rule",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": true,
+    "cost": 0
+  },
+  "ABC-SD12-000c": {
+    "id": "ABC-SD12-000c",
+    "name": "Arcana Alliance: Water",
+    "type": "Extension_Rule",
+    "face": {
+      "front": {
+        "name": "Arcana Alliance: Water",
+        "type": "Extension_Rule",
+        "cost": 0,
+        "isHorizontal": true,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-000c.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Extension Rule",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": true,
+    "cost": 0
+  },
+  "ABC-SD12-000d": {
+    "id": "ABC-SD12-000d",
+    "name": "Arcana Alliance: Wind",
+    "type": "Extension_Rule",
+    "face": {
+      "front": {
+        "name": "Arcana Alliance: Wind",
+        "type": "Extension_Rule",
+        "cost": 0,
+        "isHorizontal": true,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-000d.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Extension Rule",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": true,
+    "cost": 0
+  },
+  "ABC-SD12-000e": {
+    "id": "ABC-SD12-000e",
+    "name": "Arcana Alliance: Darkness",
+    "type": "Extension_Rule",
+    "face": {
+      "front": {
+        "name": "Arcana Alliance: Darkness",
+        "type": "Extension_Rule",
+        "cost": 0,
+        "isHorizontal": true,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-000e.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Extension Rule",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": true,
+    "cost": 0
+  },
+  "ABC-SD12-000f": {
+    "id": "ABC-SD12-000f",
+    "name": "Arcana Alliance: Void",
+    "type": "Extension_Rule",
+    "face": {
+      "front": {
+        "name": "Arcana Alliance: Void",
+        "type": "Extension_Rule",
+        "cost": 0,
+        "isHorizontal": true,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-000f.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Extension Rule",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": true,
+    "cost": 0
+  },
+  "ABC-SD12-001": {
+    "id": "ABC-SD12-001",
+    "name": "Arthur",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Arthur",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-001.jpg"
+      },
+      "back": {
+        "name": "Arthur, King of Machines",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-001J.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-002": {
+    "id": "ABC-SD12-002",
+    "name": "Zehn's Gears Titan, Einsberg",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Zehn's Gears Titan, Einsberg",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-002.jpg"
+      },
+      "back": {
+        "name": "Einsberg, Mechanized Invasion Leader",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-002J.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Paradoxical - Ruler",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-003": {
+    "id": "ABC-SD12-003",
+    "name": "Zwei, Councilor of the Royal Court",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Zwei, Councilor of the Royal Court",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-003.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-004": {
+    "id": "ABC-SD12-004",
+    "name": "Deus Ex Machina Enters the Game of Gods",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Deus Ex Machina Enters the Game of Gods",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-004.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-005": {
+    "id": "ABC-SD12-005",
+    "name": "Deus Ex Machina Enters the Game of Gods",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Deus Ex Machina Enters the Game of Gods",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-005.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-006": {
+    "id": "ABC-SD12-006",
+    "name": "Unity of the Machine Knights",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Unity of the Machine Knights",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-006.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-007": {
+    "id": "ABC-SD12-007",
+    "name": "Robo Maeda, Peak of Technology",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Robo Maeda, Peak of Technology",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-007.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "ABC-SD12-008": {
+    "id": "ABC-SD12-008",
+    "name": "Gearsification Facility of Solaris",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Gearsification Facility of Solaris",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-008.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-009": {
+    "id": "ABC-SD12-009",
+    "name": "Writhing Demoness, Python",
+    "type": "Warden",
+    "face": {
+      "front": {
+        "name": "Writhing Demoness, Python",
+        "type": "Warden",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-009.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Warden",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-010": {
+    "id": "ABC-SD12-010",
+    "name": "Arthur, Knight King of the Final Act",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Arthur, Knight King of the Final Act",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-010.jpg",
+        "ATK": "0",
+        "DEF": "0"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "0",
+    "DEF": "0"
+  },
+  "ABC-SD12-011": {
+    "id": "ABC-SD12-011",
+    "name": "Mechanized Water Soldier",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Mechanized Water Soldier",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-011.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "ABC-SD12-012": {
+    "id": "ABC-SD12-012",
+    "name": "Alastor, Wandering Amber-Eyed Wolf",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Alastor, Wandering Amber-Eyed Wolf",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-012.jpg",
+        "ATK": "400",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "600"
+  },
+  "ABC-SD12-013": {
+    "id": "ABC-SD12-013",
+    "name": "Deus Ex Machina, God of Machines",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Deus Ex Machina, God of Machines",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-013.jpg",
+        "ATK": "0",
+        "DEF": "0"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "0",
+    "DEF": "0"
+  },
+  "ABC-SD12-014": {
+    "id": "ABC-SD12-014",
+    "name": "Sniper Robot",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Sniper Robot",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-014.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "ABC-SD12-015": {
+    "id": "ABC-SD12-015",
+    "name": "Heavenly Gust",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Heavenly Gust",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-015.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-016": {
+    "id": "ABC-SD12-016",
+    "name": "Riding on the Storm",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Riding on the Storm",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-016.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-017": {
+    "id": "ABC-SD12-017",
+    "name": "For Every Forgotten Creature...!",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "For Every Forgotten Creature...!",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-017.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-018": {
+    "id": "ABC-SD12-018",
+    "name": "The Determination of the Machine Lord",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "The Determination of the Machine Lord",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-018.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-019": {
+    "id": "ABC-SD12-019",
+    "name": "Thousand Fractured Reflections",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Thousand Fractured Reflections",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-019.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Chant - Rune",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-020": {
+    "id": "ABC-SD12-020",
+    "name": "Defense Trooper of Eins",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Defense Trooper of Eins",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-020.jpg",
+        "ATK": "400",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "600"
+  },
+  "ABC-SD12-021": {
+    "id": "ABC-SD12-021",
+    "name": "Gearsification",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Gearsification",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-021.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-022": {
+    "id": "ABC-SD12-022",
+    "name": "Angel Statue of the Tower",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Angel Statue of the Tower",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-022.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-023": {
+    "id": "ABC-SD12-023",
+    "name": "Broken Seal of Yomidgard",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "Broken Seal of Yomidgard",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-023.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-024": {
+    "id": "ABC-SD12-024",
+    "name": "Seal of Wind and Water",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Seal of Wind and Water",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-024.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-025": {
+    "id": "ABC-SD12-025",
+    "name": "Dark Machina, Gliding Shadow",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Dark Machina, Gliding Shadow",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-025.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "ABC-SD12-026": {
+    "id": "ABC-SD12-026",
+    "name": "Ceaseless Hunger, Belphegor",
+    "type": "Warden",
+    "face": {
+      "front": {
+        "name": "Ceaseless Hunger, Belphegor",
+        "type": "Warden",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-026.jpg"
+      },
+      "back": {
+        "name": "Belphegor, Archdemon of Gluttony",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-026J.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Warden",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-027": {
+    "id": "ABC-SD12-027",
+    "name": "Wu Xiaohu, Hard Worker in Powersuit",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Wu Xiaohu, Hard Worker in Powersuit",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-027.jpg",
+        "ATK": "1000",
+        "DEF": "800"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1000",
+    "DEF": "800"
+  },
+  "ABC-SD12-028": {
+    "id": "ABC-SD12-028",
+    "name": "Jupiter, Warlock of the Wood Star",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Jupiter, Warlock of the Wood Star",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-028.jpg",
+        "ATK": "1000",
+        "DEF": "1200"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1000",
+    "DEF": "1200"
+  },
+  "ABC-SD12-029": {
+    "id": "ABC-SD12-029",
+    "name": "Trou, Giant of Destruction",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Trou, Giant of Destruction",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-029.jpg",
+        "ATK": "1000",
+        "DEF": "1800"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1000",
+    "DEF": "1800"
+  },
+  "ABC-SD12-030": {
+    "id": "ABC-SD12-030",
+    "name": "Paratrooper of Leginus",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Paratrooper of Leginus",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-030.jpg",
+        "ATK": "1200",
+        "DEF": "1200"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1200",
+    "DEF": "1200"
+  },
+  "ABC-SD12-031": {
+    "id": "ABC-SD12-031",
+    "name": "Chromovore Gears",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Chromovore Gears",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-031.jpg",
+        "ATK": "1000",
+        "DEF": "1000"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1000",
+    "DEF": "1000"
+  },
+  "ABC-SD12-032": {
+    "id": "ABC-SD12-032",
+    "name": "Rain of Comets",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Rain of Comets",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-032.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-033": {
+    "id": "ABC-SD12-033",
+    "name": "Schrödinger, the Fallen Black Cat",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "Schrödinger, the Fallen Black Cat",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-033.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-034": {
+    "id": "ABC-SD12-034",
+    "name": "The Light of the Unknown",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "The Light of the Unknown",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-034.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-035": {
+    "id": "ABC-SD12-035",
+    "name": "Donut Drone",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Donut Drone",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-035.jpg",
+        "ATK": "300",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "500"
+  },
+  "ABC-SD12-036": {
+    "id": "ABC-SD12-036",
+    "name": "The Essence of Deus Ex Machina's Power",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "The Essence of Deus Ex Machina's Power",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-036.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-037": {
+    "id": "ABC-SD12-037",
+    "name": "Repair Bug",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Repair Bug",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-037.jpg",
+        "ATK": "200",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "200",
+    "DEF": "400"
+  },
+  "ABC-SD12-038": {
+    "id": "ABC-SD12-038",
+    "name": "Disassembly Line",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Disassembly Line",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-038.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-039": {
+    "id": "ABC-SD12-039",
+    "name": "Sky Round Musketeer",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Sky Round Musketeer",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-039.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "ABC-SD12-040": {
+    "id": "ABC-SD12-040",
+    "name": "Workshop Assistant Researcher",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Workshop Assistant Researcher",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-040.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "ABC-SD12-041": {
+    "id": "ABC-SD12-041",
+    "name": "Communication Robot",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Communication Robot",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-041.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "G",
+      "U"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G",
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "ABC-SD12-042": {
+    "id": "ABC-SD12-042",
+    "name": "Machine Sympathizer",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Machine Sympathizer",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-042.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-043": {
+    "id": "ABC-SD12-043",
+    "name": "Reconnaissance",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Reconnaissance",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-043.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-044": {
+    "id": "ABC-SD12-044",
+    "name": "Power Supply Team",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Power Supply Team",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-044.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "ABC-SD12-045": {
+    "id": "ABC-SD12-045",
+    "name": "Linked Battle Robot",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Linked Battle Robot",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-045.jpg",
+        "ATK": "1400",
+        "DEF": "1500"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1400",
+    "DEF": "1500"
+  },
+  "ABC-SD12-046": {
+    "id": "ABC-SD12-046",
+    "name": "Sky Round Guardian",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Sky Round Guardian",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-046.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "ABC-SD12-047": {
+    "id": "ABC-SD12-047",
+    "name": "Mass Produced Giant Land Mine",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Mass Produced Giant Land Mine",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-047.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Paradoxical - Regalia",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-048": {
+    "id": "ABC-SD12-048",
+    "name": "Wheel Drone",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Wheel Drone",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-048.jpg",
+        "ATK": "1300",
+        "DEF": "1300"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1300",
+    "DEF": "1300"
+  },
+  "ABC-SD12-049": {
+    "id": "ABC-SD12-049",
+    "name": "The Knight's Castle in the SKy, Sky Round",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "The Knight's Castle in the SKy, Sky Round",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-049.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Paradoxical - Addition",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-050": {
+    "id": "ABC-SD12-050",
+    "name": "Moojdart, the Queen of Fantasy World",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Moojdart, the Queen of Fantasy World",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-050.jpg",
+        "ATK": "500",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "700"
+  },
+  "ABC-SD12-051": {
+    "id": "ABC-SD12-051",
+    "name": "Fiethsing, the Elvish Oracle",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Fiethsing, the Elvish Oracle",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-051.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "ABC-SD12-052": {
+    "id": "ABC-SD12-052",
+    "name": "Verdant Wizard",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Verdant Wizard",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-052.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "ABC-SD12-053": {
+    "id": "ABC-SD12-053",
+    "name": "Illusion Wizard",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Illusion Wizard",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-053.jpg",
+        "ATK": "500",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "700"
+  },
+  "ABC-SD12-054": {
+    "id": "ABC-SD12-054",
+    "name": "Bulwark Architect",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Bulwark Architect",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-054.jpg",
+        "ATK": "100",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "100",
+    "DEF": "500"
+  },
+  "ABC-SD12-055": {
+    "id": "ABC-SD12-055",
+    "name": "Exceed, the Ancient Magic",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Exceed, the Ancient Magic",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-055.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-056": {
+    "id": "ABC-SD12-056",
+    "name": "Magic Rebound",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Magic Rebound",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-056.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-057": {
+    "id": "ABC-SD12-057",
+    "name": "Magic Rebound",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Magic Rebound",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-057.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-058": {
+    "id": "ABC-SD12-058",
+    "name": "Cove of Disappearance",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Cove of Disappearance",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-058.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-059": {
+    "id": "ABC-SD12-059",
+    "name": "Flow of Time",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Flow of Time",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-059.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-060": {
+    "id": "ABC-SD12-060",
+    "name": "Soul-Catching Ivy Sprout",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Soul-Catching Ivy Sprout",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-060.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "G"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-061": {
+    "id": "ABC-SD12-061",
+    "name": "Artificial Moon",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Artificial Moon",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-061.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Paradoxical - Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-062": {
+    "id": "ABC-SD12-062",
+    "name": "Crown Stone of Moon Glow",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Crown Stone of Moon Glow",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-062.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-063": {
+    "id": "ABC-SD12-063",
+    "name": "External Wall of Avalon, Junkyard VLT-9",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "External Wall of Avalon, Junkyard VLT-9",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-063.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-064": {
+    "id": "ABC-SD12-064",
+    "name": "Little Red, the Pure Stone",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Little Red, the Pure Stone",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-064.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone - True Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-065": {
+    "id": "ABC-SD12-065",
+    "name": "Magic Stone of Deep Wood",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Magic Stone of Deep Wood",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-065.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-066": {
+    "id": "ABC-SD12-066",
+    "name": "Misty Wind Magic Stone",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Misty Wind Magic Stone",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-066.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-067": {
+    "id": "ABC-SD12-067",
+    "name": "Satellite Crystal",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Satellite Crystal",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-067.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-068": {
+    "id": "ABC-SD12-068",
+    "name": "Wind Moon Fragment",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Wind Moon Fragment",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-068.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD12-069": {
+    "id": "ABC-SD12-069",
+    "name": "Tower, Jadesteel Tree",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Tower, Jadesteel Tree",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-069.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd12",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-001": {
+    "id": "ABC-SD13-001",
+    "name": "Almerius",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Almerius",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-001.jpg"
+      },
+      "back": {
+        "name": "Almerius",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-001J.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-002": {
+    "id": "ABC-SD13-002",
+    "name": "Milest",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Milest",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-002.jpg"
+      },
+      "back": {
+        "name": "Milest",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-002J.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-003": {
+    "id": "ABC-SD13-003",
+    "name": "Grusbalesta",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Grusbalesta",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-003.jpg"
+      },
+      "back": {
+        "name": "Grusbalesta",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-003J.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-004": {
+    "id": "ABC-SD13-004",
+    "name": "Zero's Light Lightning",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Zero's Light Lightning",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-004.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-005": {
+    "id": "ABC-SD13-005",
+    "name": "The Awakening of Milest",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "The Awakening of Milest",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-005.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-006": {
+    "id": "ABC-SD13-006",
+    "name": "Symbol of Magical Fraying",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Symbol of Magical Fraying",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-006.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Addition - Rune",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-007": {
+    "id": "ABC-SD13-007",
+    "name": "The Witch of Quenched Fire",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "The Witch of Quenched Fire",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-007.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "ABC-SD13-008": {
+    "id": "ABC-SD13-008",
+    "name": "Putrefy",
+    "type": "Rune",
+    "face": {
+      "front": {
+        "name": "Putrefy",
+        "type": "Rune",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-008.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Rune",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-009": {
+    "id": "ABC-SD13-009",
+    "name": "A Duet of Light",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "A Duet of Light",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-009.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-010": {
+    "id": "ABC-SD13-010",
+    "name": "A Duet of Fire",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "A Duet of Fire",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-010.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-011": {
+    "id": "ABC-SD13-011",
+    "name": "A Duet of Darkness",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "A Duet of Darkness",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-011.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-012": {
+    "id": "ABC-SD13-012",
+    "name": "Knight of the Setting Sun, Lionel",
+    "type": "Warden",
+    "face": {
+      "front": {
+        "name": "Knight of the Setting Sun, Lionel",
+        "type": "Warden",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-012.jpg"
+      },
+      "back": {
+        "name": "Lionel, Heroic Knight of Velmardia",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-012J.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Warden",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-013": {
+    "id": "ABC-SD13-013",
+    "name": "Raven's Order's Professor, Morgana",
+    "type": "Warden",
+    "face": {
+      "front": {
+        "name": "Raven's Order's Professor, Morgana",
+        "type": "Warden",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-013.jpg"
+      },
+      "back": {
+        "name": "Morgana, Terrifying Passionate Professor",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-013J.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Warden",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-014": {
+    "id": "ABC-SD13-014",
+    "name": "Pyromancer of the Ebon Home",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Pyromancer of the Ebon Home",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-014.jpg",
+        "ATK": "700",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "500"
+  },
+  "ABC-SD13-015": {
+    "id": "ABC-SD13-015",
+    "name": "Frayla, Dark Huntress",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Frayla, Dark Huntress",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-015.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "ABC-SD13-016": {
+    "id": "ABC-SD13-016",
+    "name": "Sphinx of the Godlike Sands",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Sphinx of the Godlike Sands",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-016.jpg",
+        "ATK": "500",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "700"
+  },
+  "ABC-SD13-017": {
+    "id": "ABC-SD13-017",
+    "name": "The Awakening of Almerius",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "The Awakening of Almerius",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-017.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-018": {
+    "id": "ABC-SD13-018",
+    "name": "The Sixth Boon: Requiem, Jewel",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "The Sixth Boon: Requiem, Jewel",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-018.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "B"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "W",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-019": {
+    "id": "ABC-SD13-019",
+    "name": "Hugh, Queen's Left Hand",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Hugh, Queen's Left Hand",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-019.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "W",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "ABC-SD13-020": {
+    "id": "ABC-SD13-020",
+    "name": "Light of Raze and Revive",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Light of Raze and Revive",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-020.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W",
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-021": {
+    "id": "ABC-SD13-021",
+    "name": "Resurrected Epiphanic Priests",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Resurrected Epiphanic Priests",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-021.jpg",
+        "ATK": "600",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "W",
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "400"
+  },
+  "ABC-SD13-022": {
+    "id": "ABC-SD13-022",
+    "name": "Flame of Outer World",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Flame of Outer World",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-022.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "B"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-023": {
+    "id": "ABC-SD13-023",
+    "name": "Hideous Dealer of the Black Market",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Hideous Dealer of the Black Market",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-023.jpg",
+        "ATK": "0",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "R",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "0",
+    "DEF": "600"
+  },
+  "ABC-SD13-024": {
+    "id": "ABC-SD13-024",
+    "name": "Izanagi, Keeper of the Seal",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Izanagi, Keeper of the Seal",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-024.jpg",
+        "ATK": "1100",
+        "DEF": "1100"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1100",
+    "DEF": "1100"
+  },
+  "ABC-SD13-025": {
+    "id": "ABC-SD13-025",
+    "name": "Ultra Dragon, Shooting Star",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Ultra Dragon, Shooting Star",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-025.jpg",
+        "ATK": "1000",
+        "DEF": "1000"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1000",
+    "DEF": "1000"
+  },
+  "ABC-SD13-026": {
+    "id": "ABC-SD13-026",
+    "name": "Life Severing Blade",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Life Severing Blade",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-026.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-027": {
+    "id": "ABC-SD13-027",
+    "name": "Nighttime Raiders",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Nighttime Raiders",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-027.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-028": {
+    "id": "ABC-SD13-028",
+    "name": "Athena, the Guardian of Blaze",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Athena, the Guardian of Blaze",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-028.jpg",
+        "ATK": "800",
+        "DEF": "800"
+      }
+    },
+    "Colors": [
+      "W",
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "800",
+    "DEF": "800"
+  },
+  "ABC-SD13-029": {
+    "id": "ABC-SD13-029",
+    "name": "World Tree Phoenix",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "World Tree Phoenix",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-029.jpg",
+        "ATK": "1000",
+        "DEF": "1000"
+      }
+    },
+    "Colors": [
+      "W",
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1000",
+    "DEF": "1000"
+  },
+  "ABC-SD13-030": {
+    "id": "ABC-SD13-030",
+    "name": "Rusty, Phantom Ninja Genius",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Rusty, Phantom Ninja Genius",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-030.jpg",
+        "ATK": "1000",
+        "DEF": "1000"
+      }
+    },
+    "Colors": [
+      "W",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "1000",
+    "DEF": "1000"
+  },
+  "ABC-SD13-031": {
+    "id": "ABC-SD13-031",
+    "name": "Black Hole of the Spirit World",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Black Hole of the Spirit World",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-031.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "B"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "R",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-032": {
+    "id": "ABC-SD13-032",
+    "name": "Jharina, Ferocious Nightstalker",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Jharina, Ferocious Nightstalker",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-032.jpg",
+        "ATK": "800",
+        "DEF": "800"
+      }
+    },
+    "Colors": [
+      "R",
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "800",
+    "DEF": "800"
+  },
+  "ABC-SD13-033": {
+    "id": "ABC-SD13-033",
+    "name": "Dogra Magra",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Dogra Magra",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-033.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "B"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W",
+      "R",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-034": {
+    "id": "ABC-SD13-034",
+    "name": "Gathering of the Six Sages",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Gathering of the Six Sages",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-034.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Addition",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-035": {
+    "id": "ABC-SD13-035",
+    "name": "Awakening of the Magic Stones",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Awakening of the Magic Stones",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-035.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical - Addition",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-036": {
+    "id": "ABC-SD13-036",
+    "name": "Ghostflame",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Ghostflame",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-036.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-037": {
+    "id": "ABC-SD13-037",
+    "name": "Fiery Soldier of Milest",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Fiery Soldier of Milest",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-037.jpg",
+        "ATK": "200",
+        "DEF": "200"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "200",
+    "DEF": "200"
+  },
+  "ABC-SD13-038": {
+    "id": "ABC-SD13-038",
+    "name": "Almerius, the Magus of Light",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Almerius, the Magus of Light",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-038.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "ABC-SD13-039": {
+    "id": "ABC-SD13-039",
+    "name": "Milest, the Invisible Ghostly Flame",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Milest, the Invisible Ghostly Flame",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-039.jpg",
+        "ATK": "700",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "500"
+  },
+  "ABC-SD13-040": {
+    "id": "ABC-SD13-040",
+    "name": "Grusbalesta, the Keeper of Magic Stones",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Grusbalesta, the Keeper of Magic Stones",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-040.jpg",
+        "ATK": "400",
+        "DEF": "800"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "800"
+  },
+  "ABC-SD13-041": {
+    "id": "ABC-SD13-041",
+    "name": "Almerius, Summoner of Spirits",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Almerius, Summoner of Spirits",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-041.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "ABC-SD13-042": {
+    "id": "ABC-SD13-042",
+    "name": "Milest, the First Flame",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Milest, the First Flame",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-042.jpg",
+        "ATK": "400",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "700"
+  },
+  "ABC-SD13-043": {
+    "id": "ABC-SD13-043",
+    "name": "Grusbalesta, Magic Stone Researcher",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Grusbalesta, Magic Stone Researcher",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-043.jpg",
+        "ATK": "400",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "700"
+  },
+  "ABC-SD13-044": {
+    "id": "ABC-SD13-044",
+    "name": "Zero, the Flashing Mage-Warrior",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Zero, the Flashing Mage-Warrior",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-044.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "ABC-SD13-045": {
+    "id": "ABC-SD13-045",
+    "name": "Sparkling Boon of the Magic Stones",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Sparkling Boon of the Magic Stones",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-045.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "B"
+    ],
+    "Card type": "Paradoxical - Addition",
+    "Color identity": [
+      "R",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-046": {
+    "id": "ABC-SD13-046",
+    "name": "Rush of Spirits",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Rush of Spirits",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-046.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "W",
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-047": {
+    "id": "ABC-SD13-047",
+    "name": "Grusbalesta's Secret Technique",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Grusbalesta's Secret Technique",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-047.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "B"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "W",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-048": {
+    "id": "ABC-SD13-048",
+    "name": "Zero's Wrath",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Zero's Wrath",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-048.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "B"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "W",
+      "R",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-049": {
+    "id": "ABC-SD13-049",
+    "name": "Zero's Circle of Protection",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Zero's Circle of Protection",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-049.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "R",
+      "B"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "W",
+      "R",
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-050": {
+    "id": "ABC-SD13-050",
+    "name": "Rain of Light",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Rain of Light",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-050.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-051": {
+    "id": "ABC-SD13-051",
+    "name": "Invisible Flame",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Invisible Flame",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-051.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-052": {
+    "id": "ABC-SD13-052",
+    "name": "The Mysteries of Grusbalesta",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "The Mysteries of Grusbalesta",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-052.jpg"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-053": {
+    "id": "ABC-SD13-053",
+    "name": "Passionate Ninja Embalmer",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Passionate Ninja Embalmer",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-053.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "ABC-SD13-054": {
+    "id": "ABC-SD13-054",
+    "name": "Healing Grace",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Healing Grace",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-054.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-055": {
+    "id": "ABC-SD13-055",
+    "name": "Extraction Wizard",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Extraction Wizard",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-055.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "B"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "B"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "ABC-SD13-056": {
+    "id": "ABC-SD13-056",
+    "name": "Guardian Wizard",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Guardian Wizard",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-056.jpg",
+        "ATK": "",
+        "DEF": ""
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "",
+    "DEF": ""
+  },
+  "ABC-SD13-057": {
+    "id": "ABC-SD13-057",
+    "name": "Guardian Wizard",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Guardian Wizard",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-057.jpg",
+        "ATK": "",
+        "DEF": ""
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "",
+    "DEF": ""
+  },
+  "ABC-SD13-058": {
+    "id": "ABC-SD13-058",
+    "name": "Tactical Castling",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Tactical Castling",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-058.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-059": {
+    "id": "ABC-SD13-059",
+    "name": "Abrasive Roar",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Abrasive Roar",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-059.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-060": {
+    "id": "ABC-SD13-060",
+    "name": "Unprecedented Torture",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Unprecedented Torture",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-060.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-061": {
+    "id": "ABC-SD13-061",
+    "name": "Almerius, the Levitating Stone",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Almerius, the Levitating Stone",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-061.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone - True Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-062": {
+    "id": "ABC-SD13-062",
+    "name": "Amadeus, Holy Crystal",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Amadeus, Holy Crystal",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-062.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-063": {
+    "id": "ABC-SD13-063",
+    "name": "Fire Moon Fragment",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Fire Moon Fragment",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-063.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-064": {
+    "id": "ABC-SD13-064",
+    "name": "Grusbalesta, the Sealing Stone",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Grusbalesta, the Sealing Stone",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-064.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone - True Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-065": {
+    "id": "ABC-SD13-065",
+    "name": "Light Moon Fragment",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Light Moon Fragment",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-065.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-066": {
+    "id": "ABC-SD13-066",
+    "name": "Little Red, the Pure Stone",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Little Red, the Pure Stone",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-066.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone - True Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-067": {
+    "id": "ABC-SD13-067",
+    "name": "Milest, the Ghostly Flame Stone",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Milest, the Ghostly Flame Stone",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-067.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone - True Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-068": {
+    "id": "ABC-SD13-068",
+    "name": "Secret Stone of the Cat Moon",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Secret Stone of the Cat Moon",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-068.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ABC-SD13-069": {
+    "id": "ABC-SD13-069",
+    "name": "The Magic Stone of the Six Sages",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "The Magic Stone of the Six Sages",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-069.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "abc-sd13",
+    "isHorizontal": false,
+    "cost": 0
   }
 }
