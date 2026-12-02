@@ -183534,11 +183534,11 @@
   },
   "QSK-100": {
     "id": "QSK-100",
-    "name": "Prisma Island, Center of Yomidgard",
+    "name": "Prism Island, Center of Yomidgard",
     "type": "Magic_Stones",
     "face": {
       "front": {
-        "name": "Prisma Island, Center of Yomidgard",
+        "name": "Prism Island, Center of Yomidgard",
         "type": "Magic_Stones",
         "cost": 0,
         "isHorizontal": false,
