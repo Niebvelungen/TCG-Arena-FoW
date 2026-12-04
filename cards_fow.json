@@ -186900,12 +186900,12 @@
   },
   "AVL-002": {
     "id": "AVL-002",
-    "name": "Angel of Wisdom, Cherudim",
-    "type": "Paradoxical",
+    "name": "Angel of Wisdom, Cherudim [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Angel of Wisdom, Cherudim",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-002.jpg",
@@ -186952,12 +186952,12 @@
   },
   "AVL-004": {
     "id": "AVL-004",
-    "name": "Aratron, Angel of Knowledge",
-    "type": "Paradoxical",
+    "name": "Aratron, Angel of Knowledge [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Aratron, Angel of Knowledge",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-004.jpg",
@@ -187032,7 +187032,7 @@
   },
   "AVL-007": {
     "id": "AVL-007",
-    "name": "Book of Genesis",
+    "name": "Book of Genesis [Paradoxical]",
     "type": "Addition",
     "face": {
       "front": {
@@ -187111,7 +187111,7 @@
   },
   "AVL-010": {
     "id": "AVL-010",
-    "name": "Crystallization",
+    "name": "Crystallization [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -187166,12 +187166,12 @@
   },
   "AVL-012": {
     "id": "AVL-012",
-    "name": "Guardian Angel, Raphael",
-    "type": "Paradoxical",
+    "name": "Guardian Angel, Raphael [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Guardian Angel, Raphael",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-012.jpg",
@@ -187318,12 +187318,12 @@
   },
   "AVL-018": {
     "id": "AVL-018",
-    "name": "Protection of the Seraph",
-    "type": "Paradoxical",
+    "name": "Protection of the Seraph [Paradoxical]",
+    "type": "Regalia",
     "face": {
       "front": {
         "name": "Protection of the Seraph",
-        "type": "Paradoxical",
+        "type": "Regalia",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-018.jpg"
@@ -187370,12 +187370,12 @@
   },
   "AVL-020": {
     "id": "AVL-020",
-    "name": "Sacred Knight of the North",
-    "type": "Paradoxical",
+    "name": "Sacred Knight of the North [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Sacred Knight of the North",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-020.jpg",
@@ -187398,12 +187398,12 @@
   },
   "AVL-021": {
     "id": "AVL-021",
-    "name": "Sacred Knight of the South",
-    "type": "Paradoxical",
+    "name": "Sacred Knight of the South [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Sacred Knight of the South",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-021.jpg",
@@ -187713,7 +187713,7 @@
   },
   "AVL-033": {
     "id": "AVL-033",
-    "name": "Rapid Decay",
+    "name": "Rapid Decay [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -187761,12 +187761,12 @@
   },
   "AVL-035": {
     "id": "AVL-035",
-    "name": "Rukh",
-    "type": "Paradoxical",
+    "name": "Rukh [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Rukh",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-035.jpg",
@@ -187789,12 +187789,12 @@
   },
   "AVL-036": {
     "id": "AVL-036",
-    "name": "Rukh Egg",
-    "type": "Paradoxical",
+    "name": "Rukh Egg [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Rukh Egg",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-036.jpg",
@@ -188236,7 +188236,7 @@
   },
   "AVL-053": {
     "id": "AVL-053",
-    "name": "Shooting Star",
+    "name": "Shooting Star [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -188260,12 +188260,12 @@
   },
   "AVL-054": {
     "id": "AVL-054",
-    "name": "Stargazing Fortune Teller",
-    "type": "Paradoxical",
+    "name": "Stargazing Fortune Teller [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Stargazing Fortune Teller",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-054.jpg",
@@ -188288,12 +188288,12 @@
   },
   "AVL-055": {
     "id": "AVL-055",
-    "name": "Storytelling Bard",
-    "type": "Paradoxical",
+    "name": "Storytelling Bard [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Storytelling Bard",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-055.jpg",
@@ -188368,12 +188368,12 @@
   },
   "AVL-058": {
     "id": "AVL-058",
-    "name": "Dragonslayer",
-    "type": "Paradoxical",
+    "name": "Dragonslayer [Paradoxical]",
+    "type": "Regalia",
     "face": {
       "front": {
         "name": "Dragonslayer",
-        "type": "Paradoxical",
+        "type": "Regalia",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-058.jpg"
@@ -188392,12 +188392,12 @@
   },
   "AVL-059": {
     "id": "AVL-059",
-    "name": "Guardian of Tower",
-    "type": "Paradoxical",
+    "name": "Guardian of Tower [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Guardian of Tower",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-059.jpg",
@@ -188568,7 +188568,7 @@
   },
   "AVL-066": {
     "id": "AVL-066",
-    "name": "Pride of Knights",
+    "name": "Pride of Knights [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -188759,7 +188759,7 @@
   },
   "AVL-073": {
     "id": "AVL-073",
-    "name": "Devil's Advocate",
+    "name": "Devil's Advocate [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -188863,12 +188863,12 @@
   },
   "AVL-077": {
     "id": "AVL-077",
-    "name": "Kaim, Demon of Vice",
-    "type": "Paradoxical",
+    "name": "Kaim, Demon of Vice [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Kaim, Demon of Vice",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-077.jpg",
@@ -188891,12 +188891,12 @@
   },
   "AVL-078": {
     "id": "AVL-078",
-    "name": "Mephistopheles, the Abyssal Tyrant",
-    "type": "Paradoxical",
+    "name": "Mephistopheles, the Abyssal Tyrant [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Mephistopheles, the Abyssal Tyrant",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-078.jpg",
@@ -189309,12 +189309,12 @@
   },
   "AVL-093": {
     "id": "AVL-093",
-    "name": "Deployable Defense Device",
-    "type": "Paradoxical",
+    "name": "Deployable Defense Device [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Deployable Defense Device",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL-093.jpg",
@@ -189529,12 +189529,12 @@
   },
   "AVL Prerelease Party": {
     "id": "AVL Prerelease Party",
-    "name": "Guardian Angel, Raphael",
-    "type": "Paradoxical",
+    "name": "Guardian Angel, Raphael [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Guardian Angel, Raphael",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/AVL Prerelease Party.jpg",
@@ -189581,12 +189581,12 @@
   },
   "QSK-002": {
     "id": "QSK-002",
-    "name": "Don Quijote, the Wandering Knight",
-    "type": "Paradoxical",
+    "name": "Don Quijote, the Wandering Knight [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Don Quijote, the Wandering Knight",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-002.jpg",
@@ -189845,12 +189845,12 @@
   },
   "QSK-012": {
     "id": "QSK-012",
-    "name": "Dragonoid Doctor",
-    "type": "Paradoxical",
+    "name": "Dragonoid Doctor [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Dragonoid Doctor",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-012.jpg",
@@ -189952,12 +189952,12 @@
   },
   "QSK-016": {
     "id": "QSK-016",
-    "name": "Hero's Bracelet",
-    "type": "Paradoxical",
+    "name": "Hero's Bracelet [Paradoxical]",
+    "type": "Regalia",
     "face": {
       "front": {
         "name": "Hero's Bracelet",
-        "type": "Paradoxical",
+        "type": "Regalia",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-016.jpg"
@@ -190188,12 +190188,12 @@
   },
   "QSK-025": {
     "id": "QSK-025",
-    "name": "Doll Audience",
-    "type": "Paradoxical",
+    "name": "Doll Audience [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Doll Audience",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-025.jpg",
@@ -190379,12 +190379,12 @@
   },
   "QSK-032": {
     "id": "QSK-032",
-    "name": "Puppet Soldier",
-    "type": "Paradoxical",
+    "name": "Puppet Soldier [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Puppet Soldier",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-032.jpg",
@@ -190459,7 +190459,7 @@
   },
   "QSK-035": {
     "id": "QSK-035",
-    "name": "The Overlord's Baptism",
+    "name": "The Overlord's Baptism [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -190635,12 +190635,12 @@
   },
   "QSK-042": {
     "id": "QSK-042",
-    "name": "Knight of the Green Banner",
-    "type": "Paradoxical",
+    "name": "Knight of the Green Banner [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Knight of the Green Banner",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-042.jpg",
@@ -190663,12 +190663,12 @@
   },
   "QSK-043": {
     "id": "QSK-043",
-    "name": "Magician of Outland",
-    "type": "Paradoxical",
+    "name": "Magician of Outland [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Magician of Outland",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-043.jpg",
@@ -190715,12 +190715,12 @@
   },
   "QSK-045": {
     "id": "QSK-045",
-    "name": "Muse, Celestial of Music",
-    "type": "Paradoxical",
+    "name": "Muse, Celestial of Music [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Muse, Celestial of Music",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-045.jpg",
@@ -190819,19 +190819,19 @@
   },
   "QSK-049": {
     "id": "QSK-049",
-    "name": "The World Tree's Guardian",
-    "type": "Paradoxical",
+    "name": "The World Tree's Guardian [Paradoxical]",
+    "type": "Warden",
     "face": {
       "front": {
         "name": "The World Tree's Guardian",
-        "type": "Paradoxical",
+        "type": "Warden",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-049.jpg"
       },
       "back": {
         "name": "Xander, Last Survivor of Outland",
-        "type": "Paradoxical",
+        "type": "J-Ruler",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-049J.jpg"
@@ -190878,12 +190878,12 @@
   },
   "QSK-051": {
     "id": "QSK-051",
-    "name": "World Tree Protector",
-    "type": "Paradoxical",
+    "name": "World Tree Protector [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "World Tree Protector",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-051.jpg",
@@ -190961,7 +190961,7 @@
   },
   "QSK-054": {
     "id": "QSK-054",
-    "name": "Black Miasma",
+    "name": "Black Miasma [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -191093,12 +191093,12 @@
   },
   "QSK-059": {
     "id": "QSK-059",
-    "name": "Diseased Rat",
-    "type": "Paradoxical",
+    "name": "Diseased Rat [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Diseased Rat",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-059.jpg",
@@ -191145,12 +191145,12 @@
   },
   "QSK-061": {
     "id": "QSK-061",
-    "name": "Knight's Shade",
-    "type": "Paradoxical",
+    "name": "Knight's Shade [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Knight's Shade",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-061.jpg",
@@ -191253,12 +191253,12 @@
   },
   "QSK-065": {
     "id": "QSK-065",
-    "name": "Spawn of Beelzebub",
-    "type": "Paradoxical",
+    "name": "Spawn of Beelzebub [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Spawn of Beelzebub",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-065.jpg",
@@ -191411,12 +191411,12 @@
   },
   "QSK-071": {
     "id": "QSK-071",
-    "name": "Fleurety",
-    "type": "Paradoxical",
+    "name": "Fleurety [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Fleurety",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-071.jpg",
@@ -191578,12 +191578,12 @@
   },
   "QSK-077": {
     "id": "QSK-077",
-    "name": "Stagehand Doll",
-    "type": "Paradoxical",
+    "name": "Stagehand Doll [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Stagehand Doll",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/QSK-077.jpg",
@@ -192139,7 +192139,7 @@
   },
   "QSK-093": {
     "id": "QSK-093",
-    "name": "The Gate in the Center of the Demonic World",
+    "name": "The Gate in the Center of the Demonic World [Paradoxical]",
     "type": "Addition",
     "face": {
       "front": {
@@ -192171,7 +192171,7 @@
   },
   "QSK-094": {
     "id": "QSK-094",
-    "name": "Whirlpool of Knowledge",
+    "name": "Whirlpool of Knowledge [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -196688,12 +196688,12 @@
   },
   "ABC-SD12-002": {
     "id": "ABC-SD12-002",
-    "name": "Zehn's Gears Titan, Einsberg",
-    "type": "Paradoxical",
+    "name": "Zehn's Gears Titan, Einsberg [Paradoxical]",
+    "type": "Ruler",
     "face": {
       "front": {
         "name": "Zehn's Gears Titan, Einsberg",
-        "type": "Paradoxical",
+        "type": "Ruler",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-002.jpg"
@@ -196769,7 +196769,7 @@
   },
   "ABC-SD12-005": {
     "id": "ABC-SD12-005",
-    "name": "Deus Ex Machina Enters the Game of Gods",
+    "name": "Deus Ex Machina Enters the Game of Gods [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -197540,7 +197540,7 @@
   },
   "ABC-SD12-034": {
     "id": "ABC-SD12-034",
-    "name": "The Light of the Unknown",
+    "name": "The Light of the Unknown [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -197564,12 +197564,12 @@
   },
   "ABC-SD12-035": {
     "id": "ABC-SD12-035",
-    "name": "Donut Drone",
-    "type": "Paradoxical",
+    "name": "Donut Drone [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Donut Drone",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-035.jpg",
@@ -197592,7 +197592,7 @@
   },
   "ABC-SD12-036": {
     "id": "ABC-SD12-036",
-    "name": "The Essence of Deus Ex Machina's Power",
+    "name": "The Essence of Deus Ex Machina's Power [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -197616,12 +197616,12 @@
   },
   "ABC-SD12-037": {
     "id": "ABC-SD12-037",
-    "name": "Repair Bug",
-    "type": "Paradoxical",
+    "name": "Repair Bug [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Repair Bug",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-037.jpg",
@@ -197644,7 +197644,7 @@
   },
   "ABC-SD12-038": {
     "id": "ABC-SD12-038",
-    "name": "Disassembly Line",
+    "name": "Disassembly Line [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -197668,12 +197668,12 @@
   },
   "ABC-SD12-039": {
     "id": "ABC-SD12-039",
-    "name": "Sky Round Musketeer",
-    "type": "Paradoxical",
+    "name": "Sky Round Musketeer [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Sky Round Musketeer",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-039.jpg",
@@ -197696,12 +197696,12 @@
   },
   "ABC-SD12-040": {
     "id": "ABC-SD12-040",
-    "name": "Workshop Assistant Researcher",
-    "type": "Paradoxical",
+    "name": "Workshop Assistant Researcher [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Workshop Assistant Researcher",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-040.jpg",
@@ -197724,12 +197724,12 @@
   },
   "ABC-SD12-041": {
     "id": "ABC-SD12-041",
-    "name": "Communication Robot",
-    "type": "Paradoxical",
+    "name": "Communication Robot [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Communication Robot",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-041.jpg",
@@ -197754,7 +197754,7 @@
   },
   "ABC-SD12-042": {
     "id": "ABC-SD12-042",
-    "name": "Machine Sympathizer",
+    "name": "Machine Sympathizer [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -197778,7 +197778,7 @@
   },
   "ABC-SD12-043": {
     "id": "ABC-SD12-043",
-    "name": "Reconnaissance",
+    "name": "Reconnaissance [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -197804,12 +197804,12 @@
   },
   "ABC-SD12-044": {
     "id": "ABC-SD12-044",
-    "name": "Power Supply Team",
-    "type": "Paradoxical",
+    "name": "Power Supply Team [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Power Supply Team",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-044.jpg",
@@ -197834,12 +197834,12 @@
   },
   "ABC-SD12-045": {
     "id": "ABC-SD12-045",
-    "name": "Linked Battle Robot",
-    "type": "Paradoxical",
+    "name": "Linked Battle Robot [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Linked Battle Robot",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-045.jpg",
@@ -197864,12 +197864,12 @@
   },
   "ABC-SD12-046": {
     "id": "ABC-SD12-046",
-    "name": "Sky Round Guardian",
-    "type": "Paradoxical",
+    "name": "Sky Round Guardian [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Sky Round Guardian",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-046.jpg",
@@ -197894,12 +197894,12 @@
   },
   "ABC-SD12-047": {
     "id": "ABC-SD12-047",
-    "name": "Mass Produced Giant Land Mine",
-    "type": "Paradoxical",
+    "name": "Mass Produced Giant Land Mine [Paradoxical]",
+    "type": "Regalia",
     "face": {
       "front": {
         "name": "Mass Produced Giant Land Mine",
-        "type": "Paradoxical",
+        "type": "Regalia",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-047.jpg"
@@ -197918,12 +197918,12 @@
   },
   "ABC-SD12-048": {
     "id": "ABC-SD12-048",
-    "name": "Wheel Drone",
-    "type": "Paradoxical",
+    "name": "Wheel Drone [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Wheel Drone",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-048.jpg",
@@ -197946,7 +197946,7 @@
   },
   "ABC-SD12-049": {
     "id": "ABC-SD12-049",
-    "name": "The Knight's Castle in the SKy, Sky Round",
+    "name": "The Knight's Castle in the SKy, Sky Round [Paradoxical]",
     "type": "Addition",
     "face": {
       "front": {
@@ -197970,12 +197970,12 @@
   },
   "ABC-SD12-050": {
     "id": "ABC-SD12-050",
-    "name": "Moojdart, the Queen of Fantasy World",
-    "type": "Paradoxical",
+    "name": "Moojdart, the Queen of Fantasy World [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Moojdart, the Queen of Fantasy World",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-050.jpg",
@@ -197998,12 +197998,12 @@
   },
   "ABC-SD12-051": {
     "id": "ABC-SD12-051",
-    "name": "Fiethsing, the Elvish Oracle",
-    "type": "Paradoxical",
+    "name": "Fiethsing, the Elvish Oracle [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Fiethsing, the Elvish Oracle",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-051.jpg",
@@ -198026,12 +198026,12 @@
   },
   "ABC-SD12-052": {
     "id": "ABC-SD12-052",
-    "name": "Verdant Wizard",
-    "type": "Paradoxical",
+    "name": "Verdant Wizard [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Verdant Wizard",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-052.jpg",
@@ -198054,12 +198054,12 @@
   },
   "ABC-SD12-053": {
     "id": "ABC-SD12-053",
-    "name": "Illusion Wizard",
-    "type": "Paradoxical",
+    "name": "Illusion Wizard [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Illusion Wizard",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-053.jpg",
@@ -198082,12 +198082,12 @@
   },
   "ABC-SD12-054": {
     "id": "ABC-SD12-054",
-    "name": "Bulwark Architect",
-    "type": "Paradoxical",
+    "name": "Bulwark Architect [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Bulwark Architect",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD12-054.jpg",
@@ -198110,7 +198110,7 @@
   },
   "ABC-SD12-055": {
     "id": "ABC-SD12-055",
-    "name": "Exceed, the Ancient Magic",
+    "name": "Exceed, the Ancient Magic [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -198134,7 +198134,7 @@
   },
   "ABC-SD12-056": {
     "id": "ABC-SD12-056",
-    "name": "Magic Rebound",
+    "name": "Magic Rebound [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -198158,7 +198158,7 @@
   },
   "ABC-SD12-057": {
     "id": "ABC-SD12-057",
-    "name": "Magic Rebound",
+    "name": "Magic Rebound [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -198254,7 +198254,7 @@
   },
   "ABC-SD12-061": {
     "id": "ABC-SD12-061",
-    "name": "Artificial Moon",
+    "name": "Artificial Moon [Paradoxical]",
     "type": "Magic_Stones",
     "face": {
       "front": {
@@ -199375,7 +199375,7 @@
   },
   "ABC-SD13-034": {
     "id": "ABC-SD13-034",
-    "name": "Gathering of the Six Sages",
+    "name": "Gathering of the Six Sages [Paradoxical]",
     "type": "Addition",
     "face": {
       "front": {
@@ -199399,7 +199399,7 @@
   },
   "ABC-SD13-035": {
     "id": "ABC-SD13-035",
-    "name": "Awakening of the Magic Stones",
+    "name": "Awakening of the Magic Stones [Paradoxical]",
     "type": "Addition",
     "face": {
       "front": {
@@ -199423,7 +199423,7 @@
   },
   "ABC-SD13-036": {
     "id": "ABC-SD13-036",
-    "name": "Ghostflame",
+    "name": "Ghostflame [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -199447,12 +199447,12 @@
   },
   "ABC-SD13-037": {
     "id": "ABC-SD13-037",
-    "name": "Fiery Soldier of Milest",
-    "type": "Paradoxical",
+    "name": "Fiery Soldier of Milest [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Fiery Soldier of Milest",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-037.jpg",
@@ -199475,12 +199475,12 @@
   },
   "ABC-SD13-038": {
     "id": "ABC-SD13-038",
-    "name": "Almerius, the Magus of Light",
-    "type": "Paradoxical",
+    "name": "Almerius, the Magus of Light [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Almerius, the Magus of Light",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-038.jpg",
@@ -199503,12 +199503,12 @@
   },
   "ABC-SD13-039": {
     "id": "ABC-SD13-039",
-    "name": "Milest, the Invisible Ghostly Flame",
-    "type": "Paradoxical",
+    "name": "Milest, the Invisible Ghostly Flame [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Milest, the Invisible Ghostly Flame",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-039.jpg",
@@ -199531,12 +199531,12 @@
   },
   "ABC-SD13-040": {
     "id": "ABC-SD13-040",
-    "name": "Grusbalesta, the Keeper of Magic Stones",
-    "type": "Paradoxical",
+    "name": "Grusbalesta, the Keeper of Magic Stones [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Grusbalesta, the Keeper of Magic Stones",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-040.jpg",
@@ -199559,12 +199559,12 @@
   },
   "ABC-SD13-041": {
     "id": "ABC-SD13-041",
-    "name": "Almerius, Summoner of Spirits",
-    "type": "Paradoxical",
+    "name": "Almerius, Summoner of Spirits [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Almerius, Summoner of Spirits",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-041.jpg",
@@ -199587,12 +199587,12 @@
   },
   "ABC-SD13-042": {
     "id": "ABC-SD13-042",
-    "name": "Milest, the First Flame",
-    "type": "Paradoxical",
+    "name": "Milest, the First Flame [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Milest, the First Flame",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-042.jpg",
@@ -199615,12 +199615,12 @@
   },
   "ABC-SD13-043": {
     "id": "ABC-SD13-043",
-    "name": "Grusbalesta, Magic Stone Researcher",
-    "type": "Paradoxical",
+    "name": "Grusbalesta, Magic Stone Researcher [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Grusbalesta, Magic Stone Researcher",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-043.jpg",
@@ -199643,12 +199643,12 @@
   },
   "ABC-SD13-044": {
     "id": "ABC-SD13-044",
-    "name": "Zero, the Flashing Mage-Warrior",
-    "type": "Paradoxical",
+    "name": "Zero, the Flashing Mage-Warrior [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Zero, the Flashing Mage-Warrior",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-044.jpg",
@@ -199671,7 +199671,7 @@
   },
   "ABC-SD13-045": {
     "id": "ABC-SD13-045",
-    "name": "Sparkling Boon of the Magic Stones",
+    "name": "Sparkling Boon of the Magic Stones [Paradoxical]",
     "type": "Addition",
     "face": {
       "front": {
@@ -199697,7 +199697,7 @@
   },
   "ABC-SD13-046": {
     "id": "ABC-SD13-046",
-    "name": "Rush of Spirits",
+    "name": "Rush of Spirits [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -199723,7 +199723,7 @@
   },
   "ABC-SD13-047": {
     "id": "ABC-SD13-047",
-    "name": "Grusbalesta's Secret Technique",
+    "name": "Grusbalesta's Secret Technique [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -199749,7 +199749,7 @@
   },
   "ABC-SD13-048": {
     "id": "ABC-SD13-048",
-    "name": "Zero's Wrath",
+    "name": "Zero's Wrath [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -199777,7 +199777,7 @@
   },
   "ABC-SD13-049": {
     "id": "ABC-SD13-049",
-    "name": "Zero's Circle of Protection",
+    "name": "Zero's Circle of Protection [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -199805,7 +199805,7 @@
   },
   "ABC-SD13-050": {
     "id": "ABC-SD13-050",
-    "name": "Rain of Light",
+    "name": "Rain of Light [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -199829,7 +199829,7 @@
   },
   "ABC-SD13-051": {
     "id": "ABC-SD13-051",
-    "name": "Invisible Flame",
+    "name": "Invisible Flame [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -199853,7 +199853,7 @@
   },
   "ABC-SD13-052": {
     "id": "ABC-SD13-052",
-    "name": "The Mysteries of Grusbalesta",
+    "name": "The Mysteries of Grusbalesta [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -199929,12 +199929,12 @@
   },
   "ABC-SD13-055": {
     "id": "ABC-SD13-055",
-    "name": "Extraction Wizard",
-    "type": "Paradoxical",
+    "name": "Extraction Wizard [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Extraction Wizard",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-055.jpg",
@@ -199957,12 +199957,12 @@
   },
   "ABC-SD13-056": {
     "id": "ABC-SD13-056",
-    "name": "Guardian Wizard",
-    "type": "Paradoxical",
+    "name": "Guardian Wizard [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Guardian Wizard",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-056.jpg",
@@ -199985,12 +199985,12 @@
   },
   "ABC-SD13-057": {
     "id": "ABC-SD13-057",
-    "name": "Guardian Wizard",
-    "type": "Paradoxical",
+    "name": "Guardian Wizard [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Guardian Wizard",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ABC-SD13-057.jpg",
@@ -200301,19 +200301,19 @@
   },
   "ISD1-001": {
     "id": "ISD1-001",
-    "name": "Spirit Whisperer, Tiger Lily",
-    "type": "Paradoxical",
+    "name": "Spirit Whisperer, Tiger Lily [Paradoxical]",
+    "type": "Ruler",
     "face": {
       "front": {
         "name": "Spirit Whisperer, Tiger Lily",
-        "type": "Paradoxical",
+        "type": "Ruler",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-001.jpg"
       },
       "back": {
         "name": "Tiger Lily, Tribal Princess",
-        "type": "Paradoxical",
+        "type": "J-Ruler",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-001J.jpg"
@@ -200362,12 +200362,12 @@
   },
   "ISD1-003": {
     "id": "ISD1-003",
-    "name": "Seashore Fisherman",
-    "type": "Paradoxical",
+    "name": "Seashore Fisherman [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Seashore Fisherman",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-003.jpg",
@@ -200446,12 +200446,12 @@
   },
   "ISD1-006": {
     "id": "ISD1-006",
-    "name": "Watchman on the Coast",
-    "type": "Paradoxical",
+    "name": "Watchman on the Coast [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Watchman on the Coast",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-006.jpg",
@@ -200474,12 +200474,12 @@
   },
   "ISD1-007": {
     "id": "ISD1-007",
-    "name": "Spirit of Wind",
-    "type": "Paradoxical",
+    "name": "Spirit of Wind [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Spirit of Wind",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-007.jpg",
@@ -200534,12 +200534,12 @@
   },
   "ISD1-009": {
     "id": "ISD1-009",
-    "name": "Trish, Spirit of Autumn Wind",
-    "type": "Paradoxical",
+    "name": "Trish, Spirit of Autumn Wind [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Trish, Spirit of Autumn Wind",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-009.jpg",
@@ -200588,7 +200588,7 @@
   },
   "ISD1-011": {
     "id": "ISD1-011",
-    "name": "Tiger Charge",
+    "name": "Tiger Charge [Paradoxical]",
     "type": "Chant",
     "face": {
       "front": {
@@ -200638,7 +200638,7 @@
   },
   "ISD1-013": {
     "id": "ISD1-013",
-    "name": "Spirit Village",
+    "name": "Spirit Village [Paradoxical]",
     "type": "Addition",
     "face": {
       "front": {
@@ -200662,19 +200662,19 @@
   },
   "ISD1-014": {
     "id": "ISD1-014",
-    "name": "Gullwing, Dragon Spirit",
-    "type": "Paradoxical",
+    "name": "Gullwing, Dragon Spirit [Paradoxical]",
+    "type": "Warden",
     "face": {
       "front": {
         "name": "Gullwing, Dragon Spirit",
-        "type": "Paradoxical",
+        "type": "Warden",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-014.jpg"
       },
       "back": {
         "name": "Soul of Neverland, Gullwing",
-        "type": "Paradoxical",
+        "type": "J-Ruler",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-014J.jpg"
@@ -201193,7 +201193,7 @@
   },
   "NEV-006": {
     "id": "NEV-006",
-    "name": "Favorable Winds",
+    "name": "Favorable Winds [Paradoxical]",
     "type": "Addition",
     "face": {
       "front": {
@@ -201269,7 +201269,7 @@
   },
   "NEV-009": {
     "id": "NEV-009",
-    "name": "Gathering of Fairies",
+    "name": "Gathering of Fairies [Paradoxical]",
     "type": "Addition",
     "face": {
       "front": {
@@ -201404,12 +201404,12 @@
   },
   "NEV-015": {
     "id": "NEV-015",
-    "name": "Titania, Prideful Queen",
-    "type": "Paradoxical",
+    "name": "Titania, Prideful Queen [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Titania, Prideful Queen",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-015.jpg",
@@ -201961,12 +201961,12 @@
   },
   "NEV-083": {
     "id": "NEV-083",
-    "name": "Fairy of Neverland",
-    "type": "Paradoxical",
+    "name": "Fairy of Neverland [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Fairy of Neverland",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-083.jpg",
@@ -201991,12 +201991,12 @@
   },
   "NEV-087": {
     "id": "NEV-087",
-    "name": "Maritime Lookout",
-    "type": "Paradoxical",
+    "name": "Maritime Lookout [Paradoxical]",
+    "type": "Resonator",
     "face": {
       "front": {
         "name": "Maritime Lookout",
-        "type": "Paradoxical",
+        "type": "Resonator",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-087.jpg",
@@ -202047,12 +202047,12 @@
   },
   "NEV-091": {
     "id": "NEV-091",
-    "name": "Fairy Flower Extract",
-    "type": "Paradoxical",
+    "name": "Fairy Flower Extract [Paradoxical]",
+    "type": "Regalia",
     "face": {
       "front": {
         "name": "Fairy Flower Extract",
-        "type": "Paradoxical",
+        "type": "Regalia",
         "cost": 0,
         "isHorizontal": false,
         "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-091.jpg"

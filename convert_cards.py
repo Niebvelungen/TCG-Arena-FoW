@@ -12,6 +12,13 @@ FALLBACK_BASE_URL = "https://www.forceofwind.online/card/"
 PLACEHOLDER_IMAGE = "https://fowsim.s3.amazonaws.com/static/img/none.000fb66afe5c.png"
 SKIP_PREFIXES = ()
 
+#  A paradoxical card is a reprint carrying the same name as the original printing. TCG Arena
+#  matches a decklist entry by name and silently takes the first (oldest) card it finds, so the
+#  two have to be told apart by name here as well. The suffix must stay in step with
+#  CONS.TCGA_PARADOXICAL_SUFFIX in the fowsim export (tcga_list).
+PARADOXICAL_TYPE = "Paradoxical"
+PARADOXICAL_SUFFIX = " [Paradoxical]"
+
 def load_custom_cards(custom_file):
     """Load custom cards from file to prepend to output"""
     if os.path.exists(custom_file):
@@ -124,7 +131,25 @@ def get_image_url(card_id, cache, missing):
 def parse_cost(cost_str):
     return 0
 
+def is_paradoxical(types):
+    """Check if card is a paradoxical reprint"""
+    return PARADOXICAL_TYPE in types if types else False
+
+
+def paradoxical_name(name, types):
+    """The name TCG Arena should match on, kept unique against the original printing"""
+    if is_paradoxical(types) and not name.endswith(PARADOXICAL_SUFFIX):
+        return f"{name}{PARADOXICAL_SUFFIX}"
+    return name
+
+
 def get_card_type(types):
+    if not types:
+        return "Unknown"
+
+    #  'Paradoxical' is a marker, not a card type, and it is listed first - dropping it keeps
+    #  the fallback below from making a paradoxical Resonator or Regalia its own category
+    types = [card_type for card_type in types if card_type != PARADOXICAL_TYPE]
     if not types:
         return "Unknown"
 
@@ -243,6 +268,9 @@ def convert_cards(input_file, output_file, check_images=True):
                         if base_id in output:
                             # Add as backface to existing card (J-Ruler back face)
                             card_types = card.get('type', [])
+                            #  The marker is usually on the front side, but either half of a
+                            #  paradoxical ruler can carry it, so the front's name is marked too
+                            output[base_id]['name'] = paradoxical_name(output[base_id]['name'], card_types)
                             output[base_id]['face']['back'] = {
                                 'name': card.get('name', ''),
                                 'type': get_card_type(card_types),
@@ -268,7 +296,7 @@ def convert_cards(input_file, output_file, check_images=True):
 
                             card_entry = {
                                 'id': card_id,
-                                'name': card.get('name', ''),
+                                'name': paradoxical_name(card.get('name', ''), card_types),
                                 'type': card_type,
                                 'face': {
                                     'front': {
@@ -301,12 +329,19 @@ def convert_cards(input_file, output_file, check_images=True):
                         # Update main entry with split card naming
                         if base_id in output:
                             card_types = card.get('type', [])
-                            card_name_1 = output[base_id]['name']
+                            card_name_1 = output[base_id]['face']['front']['name']
                             card_name_2 = card.get('name', '')
                             card_type_1 = output[base_id]['Card type']
                             card_type_2 = ' - '.join(card_types) if card_types else ''
 
-                            output[base_id]['name'] = f"{card_name_1} // {card_name_2}"
+                            #  Either half carrying the marker makes the whole card a reprint,
+                            #  and the suffix belongs after both names rather than in the middle
+                            combined_types = card_types if is_paradoxical(card_types) else []
+                            if PARADOXICAL_TYPE in card_type_1:
+                                combined_types = [PARADOXICAL_TYPE]
+                            output[base_id]['name'] = paradoxical_name(
+                                f"{card_name_1} // {card_name_2}", combined_types
+                            )
                             output[base_id]['Card type'] = f"{card_type_1} // {card_type_2}"
 
                             # Add back face if it's a Sub-Ruler
@@ -327,7 +362,7 @@ def convert_cards(input_file, output_file, check_images=True):
 
                         card_entry = {
                             'id': card_id,
-                            'name': card.get('name', ''),
+                            'name': paradoxical_name(card.get('name', ''), card_types),
                             'type': card_type,
                             'face': {
                                 'front': {
