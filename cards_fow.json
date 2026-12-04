@@ -200298,5 +200298,1863 @@
     "set": "abc-sd13",
     "isHorizontal": false,
     "cost": 0
+  },
+  "ISD1-001": {
+    "id": "ISD1-001",
+    "name": "Spirit Whisperer, Tiger Lily",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Spirit Whisperer, Tiger Lily",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-001.jpg"
+      },
+      "back": {
+        "name": "Tiger Lily, Tribal Princess",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-001J.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "G"
+    ],
+    "Card type": "Paradoxical - Ruler",
+    "Color identity": [
+      "W",
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD1-002": {
+    "id": "ISD1-002",
+    "name": "Veilwalker Trainee",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Veilwalker Trainee",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-002.jpg",
+        "ATK": "300",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "300",
+    "DEF": "300"
+  },
+  "ISD1-003": {
+    "id": "ISD1-003",
+    "name": "Seashore Fisherman",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Seashore Fisherman",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-003.jpg",
+        "ATK": "400",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "600"
+  },
+  "ISD1-004": {
+    "id": "ISD1-004",
+    "name": "Protector of the Spirit Village",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Protector of the Spirit Village",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-004.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "ISD1-005": {
+    "id": "ISD1-005",
+    "name": "Shaman of the Fox Spirit",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Shaman of the Fox Spirit",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-005.jpg",
+        "ATK": "400",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "500"
+  },
+  "ISD1-006": {
+    "id": "ISD1-006",
+    "name": "Watchman on the Coast",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Watchman on the Coast",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-006.jpg",
+        "ATK": "400",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "500"
+  },
+  "ISD1-007": {
+    "id": "ISD1-007",
+    "name": "Spirit of Wind",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Spirit of Wind",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-007.jpg",
+        "ATK": "500",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "W",
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W",
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "500"
+  },
+  "ISD1-008": {
+    "id": "ISD1-008",
+    "name": "Toma, Veilwalker Great Chief",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Toma, Veilwalker Great Chief",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-008.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "W",
+      "G"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W",
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "ISD1-009": {
+    "id": "ISD1-009",
+    "name": "Trish, Spirit of Autumn Wind",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Trish, Spirit of Autumn Wind",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-009.jpg",
+        "ATK": "500",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "W",
+      "G"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W",
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "500"
+  },
+  "ISD1-010": {
+    "id": "ISD1-010",
+    "name": "Spirit Summoning",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Spirit Summoning",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-010.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD1-011": {
+    "id": "ISD1-011",
+    "name": "Tiger Charge",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Tiger Charge",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-011.jpg"
+      }
+    },
+    "Colors": [
+      "G"
+    ],
+    "Card type": "Paradoxical - Chant",
+    "Color identity": [
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD1-012": {
+    "id": "ISD1-012",
+    "name": "Oversoul!",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Oversoul!",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-012.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "G"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W",
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD1-013": {
+    "id": "ISD1-013",
+    "name": "Spirit Village",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Spirit Village",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-013.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Addition",
+    "Color identity": [
+      "W"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD1-014": {
+    "id": "ISD1-014",
+    "name": "Gullwing, Dragon Spirit",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Gullwing, Dragon Spirit",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-014.jpg"
+      },
+      "back": {
+        "name": "Soul of Neverland, Gullwing",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD1-014J.jpg"
+      }
+    },
+    "Colors": [
+      "W",
+      "G"
+    ],
+    "Card type": "Paradoxical - Warden",
+    "Color identity": [
+      "W",
+      "G"
+    ],
+    "set": "isd1",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD2-001": {
+    "id": "ISD2-001",
+    "name": "Captain James Bartholomew Hook",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Captain James Bartholomew Hook",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-001.jpg"
+      },
+      "back": {
+        "name": "Hook, Scourge of the Seas of Aeterna",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-001J.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "U"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "R",
+      "U"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD2-002": {
+    "id": "ISD2-002",
+    "name": "Monkey Pilferer",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Monkey Pilferer",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-002.jpg",
+        "ATK": "200",
+        "DEF": "200"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "200",
+    "DEF": "200"
+  },
+  "ISD2-003": {
+    "id": "ISD2-003",
+    "name": "Hook's Navigator",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Hook's Navigator",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-003.jpg",
+        "ATK": "200",
+        "DEF": "200"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "200",
+    "DEF": "200"
+  },
+  "ISD2-004": {
+    "id": "ISD2-004",
+    "name": "Pirate Raider",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Pirate Raider",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-004.jpg",
+        "ATK": "400",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "500"
+  },
+  "ISD2-005": {
+    "id": "ISD2-005",
+    "name": "Boatswain Starkey",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Boatswain Starkey",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-005.jpg",
+        "ATK": "400",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "500"
+  },
+  "ISD2-006": {
+    "id": "ISD2-006",
+    "name": "Plundering Scoundrel",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Plundering Scoundrel",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-006.jpg",
+        "ATK": "600",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "300"
+  },
+  "ISD2-007": {
+    "id": "ISD2-007",
+    "name": "Tick-Tock, Crocodile First Mate",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Tick-Tock, Crocodile First Mate",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-007.jpg",
+        "ATK": "600",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "R",
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R",
+      "U"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "400"
+  },
+  "ISD2-008": {
+    "id": "ISD2-008",
+    "name": "Aegir, the Stormlost Giant",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Aegir, the Stormlost Giant",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-008.jpg",
+        "ATK": "900",
+        "DEF": "900"
+      }
+    },
+    "Colors": [
+      "R",
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R",
+      "U"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "900",
+    "DEF": "900"
+  },
+  "ISD2-009": {
+    "id": "ISD2-009",
+    "name": "Cannon Barrage",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Cannon Barrage",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-009.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "U"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R",
+      "U"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD2-010": {
+    "id": "ISD2-010",
+    "name": "Cove of Disappearance",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Cove of Disappearance",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-010.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD2-011": {
+    "id": "ISD2-011",
+    "name": "Storm on the High Seas",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Storm on the High Seas",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-011.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD2-012": {
+    "id": "ISD2-012",
+    "name": "Pirate Captain's Golden Hook",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "Pirate Captain's Golden Hook",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-012.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "R"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD2-013": {
+    "id": "ISD2-013",
+    "name": "The Conqueror, Pirate Ship",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Conqueror, Pirate Ship",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-013.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "U"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "R",
+      "U"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "ISD2-014": {
+    "id": "ISD2-014",
+    "name": "Ben Gunn, the Prisoner",
+    "type": "Warden",
+    "face": {
+      "front": {
+        "name": "Ben Gunn, the Prisoner",
+        "type": "Warden",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-014.jpg"
+      },
+      "back": {
+        "name": "Captain Flint's Right Hand, Ben Gunn",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/ISD2-014J.jpg"
+      }
+    },
+    "Colors": [
+      "R",
+      "U"
+    ],
+    "Card type": "Warden",
+    "Color identity": [
+      "R",
+      "U"
+    ],
+    "set": "isd2",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-002": {
+    "id": "NEV-002",
+    "name": "Aurora Crown, Heir of Tyr Solais",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Aurora Crown, Heir of Tyr Solais",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-002.jpg",
+        "ATK": "900",
+        "DEF": "900"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "900",
+    "DEF": "900"
+  },
+  "NEV-003": {
+    "id": "NEV-003",
+    "name": "Blossomwaker Sprite",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Blossomwaker Sprite",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-003.jpg",
+        "ATK": "500",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "500",
+    "DEF": "600"
+  },
+  "NEV-004": {
+    "id": "NEV-004",
+    "name": "Escort of the Fairy Queen",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Escort of the Fairy Queen",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-004.jpg",
+        "ATK": "200",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "200",
+    "DEF": "300"
+  },
+  "NEV-005": {
+    "id": "NEV-005",
+    "name": "Fairy Dust Spiral",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Fairy Dust Spiral",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-005.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-006": {
+    "id": "NEV-006",
+    "name": "Favorable Winds",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Favorable Winds",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-006.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Addition",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-007": {
+    "id": "NEV-007",
+    "name": "Flaming Wasp Tornado",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Flaming Wasp Tornado",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-007.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-008": {
+    "id": "NEV-008",
+    "name": "Flutter Quill, Princess of Tyr Solais",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Flutter Quill, Princess of Tyr Solais",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-008.jpg",
+        "ATK": "400",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "500"
+  },
+  "NEV-009": {
+    "id": "NEV-009",
+    "name": "Gathering of Fairies",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Gathering of Fairies",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-009.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Addition",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-010": {
+    "id": "NEV-010",
+    "name": "Lingering Scent of Fairies",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Lingering Scent of Fairies",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-010.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-011": {
+    "id": "NEV-011",
+    "name": "Nightshade Dagger Sprite",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Nightshade Dagger Sprite",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-011.jpg",
+        "ATK": "400",
+        "DEF": "500"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "500"
+  },
+  "NEV-013": {
+    "id": "NEV-013",
+    "name": "Royal Guard of Tyr Solais",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Royal Guard of Tyr Solais",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-013.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "NEV-014": {
+    "id": "NEV-014",
+    "name": "Whimsical Fairy, Tinker Bell",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Whimsical Fairy, Tinker Bell",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-014.jpg"
+      },
+      "back": {
+        "name": "Tinker Bell, Princess of Tyr Solais",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-014J.jpg"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-015": {
+    "id": "NEV-015",
+    "name": "Titania, Prideful Queen",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Titania, Prideful Queen",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-015.jpg",
+        "ATK": "600",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "700"
+  },
+  "NEV-016": {
+    "id": "NEV-016",
+    "name": "Wasp Rider Cavalry",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Wasp Rider Cavalry",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-016.jpg",
+        "ATK": "200",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "W"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "W"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "200",
+    "DEF": "300"
+  },
+  "NEV-017": {
+    "id": "NEV-017",
+    "name": "Artificer's Golem Workshop",
+    "type": "Addition",
+    "face": {
+      "front": {
+        "name": "Artificer's Golem Workshop",
+        "type": "Addition",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-017.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Addition",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-018": {
+    "id": "NEV-018",
+    "name": "Cannons to Port!",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Cannons to Port!",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-018.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-019": {
+    "id": "NEV-019",
+    "name": "Hexhook, Magical Pillager",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Hexhook, Magical Pillager",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-019.jpg",
+        "ATK": "700",
+        "DEF": "800"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "800"
+  },
+  "NEV-020": {
+    "id": "NEV-020",
+    "name": "Jolly Scheming, \"Long\" Silver",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Jolly Scheming, \"Long\" Silver",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-020.jpg"
+      },
+      "back": {
+        "name": "\"Long\" Silver, Kind-Hearted Pirate",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-020J.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-021": {
+    "id": "NEV-021",
+    "name": "June and \"Hugs\", Cutests Explorers",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "June and \"Hugs\", Cutests Explorers",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-021.jpg",
+        "ATK": "800",
+        "DEF": "800"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Regalia - Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "800",
+    "DEF": "800"
+  },
+  "NEV-022": {
+    "id": "NEV-022",
+    "name": "Magic Energizer Marauder",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Magic Energizer Marauder",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-022.jpg",
+        "ATK": "600",
+        "DEF": "600"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "600",
+    "DEF": "600"
+  },
+  "NEV-023": {
+    "id": "NEV-023",
+    "name": "Malrowe, Coercive Golem Recruiter",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Malrowe, Coercive Golem Recruiter",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-023.jpg",
+        "ATK": "700",
+        "DEF": "700"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "700",
+    "DEF": "700"
+  },
+  "NEV-026": {
+    "id": "NEV-026",
+    "name": "Onboard Mechanic, Cinder Wrench",
+    "type": "Warden",
+    "face": {
+      "front": {
+        "name": "Onboard Mechanic, Cinder Wrench",
+        "type": "Warden",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-026.jpg"
+      },
+      "back": {
+        "name": "Cinder Wrench, Contraption Fairy",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-026J.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Warden",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-028": {
+    "id": "NEV-028",
+    "name": "Provisioning the Voyage",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Provisioning the Voyage",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-028.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-029": {
+    "id": "NEV-029",
+    "name": "Static Discharge",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Static Discharge",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-029.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-030": {
+    "id": "NEV-030",
+    "name": "The Bloody Monkey, Ghost Ship",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Bloody Monkey, Ghost Ship",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-030.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-031": {
+    "id": "NEV-031",
+    "name": "The Legacy, Royal Light Ship",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Legacy, Royal Light Ship",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-031.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-032": {
+    "id": "NEV-032",
+    "name": "Where Gold Flows...",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Where Gold Flows...",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-032.jpg"
+      }
+    },
+    "Colors": [
+      "R"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "R"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-033": {
+    "id": "NEV-033",
+    "name": "Aqua Rifle Mermaid",
+    "type": "Paradoxical Resonator",
+    "face": {
+      "front": {
+        "name": "Aqua Rifle Mermaid",
+        "type": "Paradoxical Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-033.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Paradoxical Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-037": {
+    "id": "NEV-037",
+    "name": "Gem Collector Mermaid",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Gem Collector Mermaid",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-037.jpg",
+        "ATK": "200",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "200",
+    "DEF": "300"
+  },
+  "NEV-038": {
+    "id": "NEV-038",
+    "name": "Kress, Waterfowl Rider",
+    "type": "Resonator",
+    "face": {
+      "front": {
+        "name": "Kress, Waterfowl Rider",
+        "type": "Resonator",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-038.jpg",
+        "ATK": "200",
+        "DEF": "300"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Resonator",
+    "Color identity": [
+      "U"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "200",
+    "DEF": "300"
+  },
+  "NEV-039": {
+    "id": "NEV-039",
+    "name": "Lone Skiff Adventurer, Jim",
+    "type": "Ruler",
+    "face": {
+      "front": {
+        "name": "Lone Skiff Adventurer, Jim",
+        "type": "Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-039.jpg"
+      },
+      "back": {
+        "name": "Jim, Frontier-Seeker Gunslinger",
+        "type": "J-Ruler",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-039J.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Ruler",
+    "Color identity": [
+      "U"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-044": {
+    "id": "NEV-044",
+    "name": "Seek the Guiding Stars",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Seek the Guiding Stars",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-044.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Chant",
+    "Color identity": [
+      "U"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-047": {
+    "id": "NEV-047",
+    "name": "The Treasure of the Sun, Explorer Skiff",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Treasure of the Sun, Explorer Skiff",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-047.jpg"
+      }
+    },
+    "Colors": [
+      "U"
+    ],
+    "Card type": "Regalia",
+    "Color identity": [
+      "U"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-083": {
+    "id": "NEV-083",
+    "name": "Fairy of Neverland",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Fairy of Neverland",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-083.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "W",
+      "B"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "W",
+      "B"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "NEV-087": {
+    "id": "NEV-087",
+    "name": "Maritime Lookout",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Maritime Lookout",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-087.jpg",
+        "ATK": "400",
+        "DEF": "400"
+      }
+    },
+    "Colors": [
+      "R",
+      "U"
+    ],
+    "Card type": "Paradoxical - Resonator",
+    "Color identity": [
+      "R",
+      "U"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0,
+    "ATK": "400",
+    "DEF": "400"
+  },
+  "NEV-089": {
+    "id": "NEV-089",
+    "name": "Jewel Aura",
+    "type": "Chant",
+    "face": {
+      "front": {
+        "name": "Jewel Aura",
+        "type": "Chant",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-089.jpg"
+      }
+    },
+    "Colors": [
+      "U",
+      "G"
+    ],
+    "Card type": "Paradoxical Chant",
+    "Color identity": [
+      "U",
+      "G"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-091": {
+    "id": "NEV-091",
+    "name": "Fairy Flower Extract",
+    "type": "Paradoxical",
+    "face": {
+      "front": {
+        "name": "Fairy Flower Extract",
+        "type": "Paradoxical",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-091.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Paradoxical - Regalia",
+    "Color identity": [
+      "V"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-095": {
+    "id": "NEV-095",
+    "name": "The Silverwind, Corsair Ship",
+    "type": "Regalia",
+    "face": {
+      "front": {
+        "name": "The Silverwind, Corsair Ship",
+        "type": "Regalia",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-095.jpg"
+      }
+    },
+    "Colors": [],
+    "Card type": "Regalia",
+    "Color identity": [],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-096": {
+    "id": "NEV-096",
+    "name": "Atlantis, Sunken Island",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Atlantis, Sunken Island",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-096.jpg"
+      }
+    },
+    "Colors": [],
+    "Card type": "Special Water Magic Stone",
+    "Color identity": [],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-099": {
+    "id": "NEV-099",
+    "name": "Tortuga, Pirate Island",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Tortuga, Pirate Island",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-099.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
+  },
+  "NEV-100": {
+    "id": "NEV-100",
+    "name": "Tyr Solais, Summercourt Island",
+    "type": "Magic_Stones",
+    "face": {
+      "front": {
+        "name": "Tyr Solais, Summercourt Island",
+        "type": "Magic_Stones",
+        "cost": 0,
+        "isHorizontal": false,
+        "image": "https://fowsim.s3.amazonaws.com/media/cards/NEV-100.jpg"
+      }
+    },
+    "Colors": [
+      "V"
+    ],
+    "Card type": "Special Magic Stone",
+    "Color identity": [
+      "V"
+    ],
+    "set": "nev",
+    "isHorizontal": false,
+    "cost": 0
   }
 }
