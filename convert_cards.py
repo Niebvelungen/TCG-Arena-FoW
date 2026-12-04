@@ -10,7 +10,7 @@ TOKENS_FILE = "tokens/tokens.json"
 S3_BASE_URL = "https://fowsim.s3.amazonaws.com/media/cards/"
 FALLBACK_BASE_URL = "https://www.forceofwind.online/card/"
 PLACEHOLDER_IMAGE = "https://fowsim.s3.amazonaws.com/static/img/none.000fb66afe5c.png"
-SKIP_PREFIXES = ("ABC-BG", "ABC-RD", "ABC-RG", "ABC-WD", "ABC-WB")
+SKIP_PREFIXES = ()
 
 def load_custom_cards(custom_file):
     """Load custom cards from file to prepend to output"""
